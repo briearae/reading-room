@@ -1,0 +1,294 @@
+{
+  "youtube": [
+    {
+      "type": "youtube",
+      "handle": "theconfessionalspodcast",
+      "channel_id": "UCumRoq4stXAAVsSo5Js1_sg",
+      "title": "The Confessionals",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCumRoq4stXAAVsSo5Js1_sg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "occultsymbolism",
+      "channel_id": "UCarMLPQCW856nx5mQoN_PEA",
+      "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCarMLPQCW856nx5mQoN_PEA",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "busoffwithjosie",
+      "channel_id": "UCpbxQVTmVJy_RIkYjS3uj-g",
+      "title": "Bus Off with Josie",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpbxQVTmVJy_RIkYjS3uj-g",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "1940scooking",
+      "channel_id": "UCPSS7VvY4fnlXZWOFtpjMFg",
+      "title": "1940s cooking and stories",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPSS7VvY4fnlXZWOFtpjMFg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "danielvitalishow",
+      "channel_id": null,
+      "title": null,
+      "feed_url": null,
+      "status": "unresolved",
+      "note": "https://www.youtube.com/@danielvitalishow returns 404. Tried variants (DanielVitaliShow, thedanielvitalishow, etc.); only @danielvitali resolves (channel 'Daniel Vitali', UC0b8YCkvrvbe06V-qF2Apww) but its feed is empty and it is not confirmed to be the same channel, so it was NOT recorded as a source. Ask Brianna for the correct handle."
+    },
+    {
+      "type": "youtube",
+      "handle": "calnewportmedia",
+      "channel_id": "UCIhJnsJ0IHlVNnYfp-gw_5Q",
+      "title": "Cal Newport",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIhJnsJ0IHlVNnYfp-gw_5Q",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "jaydyer",
+      "channel_id": "UCnt7Iy8GlmdPwy_Tzyx93bA",
+      "title": "Jay Dyer",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnt7Iy8GlmdPwy_Tzyx93bA",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "jenniferrowley",
+      "channel_id": "UCOEe77mPF7OedJS_LMJZNhQ",
+      "title": "Jennifer Rowley",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOEe77mPF7OedJS_LMJZNhQ",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "lady.of.the.library",
+      "channel_id": "UCRyUuHHvQesy1w3sQX-g4bA",
+      "title": "Lady of the Library",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRyUuHHvQesy1w3sQX-g4bA",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "ofthewildside",
+      "channel_id": "UCnGmLssIQT1zG36ZgYaHdDg",
+      "title": "Of The Wildside",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnGmLssIQT1zG36ZgYaHdDg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "oscarpatel",
+      "channel_id": "UC5WtdW9OUHFL-AcH1439lCw",
+      "title": "Oscar Patel",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5WtdW9OUHFL-AcH1439lCw",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "stevemeraofficial2024",
+      "channel_id": "UC0Otg_iqZiTI7RaiuqyF8Yw",
+      "title": "Steve Mera Official",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0Otg_iqZiTI7RaiuqyF8Yw",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "spaceweathernewsS0s",
+      "channel_id": "UCTiL1q9YbrVam5nP2xzFTWQ",
+      "title": "SpaceWeatherNews (S0)",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTiL1q9YbrVam5nP2xzFTWQ",
+      "status": "resolved",
+      "note": "Resolves as written to 'SpaceWeatherNews (S0)'. A different channel @spaceweathernews (UC_hHNZrFDHzKWLM5VexuQdw) also exists; kept the handle exactly as Brianna listed it."
+    },
+    {
+      "type": "youtube",
+      "handle": "hilarylayne",
+      "channel_id": "UCBmqEPwc_8yJB-nhLjm9krw",
+      "title": "The Second Story",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBmqEPwc_8yJB-nhLjm9krw",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "whatlurksbeneath",
+      "channel_id": "UCvwo7Z0eSMpbyMSBE4Iryrg",
+      "title": "What Lurks Beneath",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvwo7Z0eSMpbyMSBE4Iryrg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "collativelearning",
+      "channel_id": "UC9wMJIgU25UtMV3arDeHDyA",
+      "title": "Collative Learning",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9wMJIgU25UtMV3arDeHDyA",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "malamalife",
+      "channel_id": "UCDn5zbDIhRG97O2rqia9Gag",
+      "title": "Malama Life",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDn5zbDIhRG97O2rqia9Gag",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "freetherabbits",
+      "channel_id": "UCJSyeRhdMLvPgi4ZRg-BpSg",
+      "title": "Free The Rabbits",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJSyeRhdMLvPgi4ZRg-BpSg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "deathinthegarden",
+      "channel_id": "UCLepw_hASaLACJfAImve3dg",
+      "title": "Death in The Garden",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLepw_hASaLACJfAImve3dg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "jamiehanshaw4378",
+      "channel_id": "UCOGG3wN0LjqxzdfQ-IaJdGg",
+      "title": "Jamie Hanshaw Dyer",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOGG3wN0LjqxzdfQ-IaJdGg",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "brandoncopicwx",
+      "channel_id": "UCPqLI_AohMn1jnFg8ocMyHA",
+      "title": "Storm Chaser Brandon Copic",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPqLI_AohMn1jnFg8ocMyHA",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "lostartranch",
+      "channel_id": "UCSz96D0lYwuJQAa4smqRtYw",
+      "title": "Lost Art Ranch",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSz96D0lYwuJQAa4smqRtYw",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "mymoonstonekitchen",
+      "channel_id": "UCVouuFauL9KQnmPeEaJxcLw",
+      "title": "Haley Post",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVouuFauL9KQnmPeEaJxcLw",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "pkingsnorth",
+      "channel_id": "UCYXs7_8M-NcB6P-ADbGOnEQ",
+      "title": "Paul Kingsnorth",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYXs7_8M-NcB6P-ADbGOnEQ",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "socratesinthecity",
+      "channel_id": "UCYe6yKbuD1lOyDkYSaPO67w",
+      "title": "Socrates in the City",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYe6yKbuD1lOyDkYSaPO67w",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "thewaronbeauty",
+      "channel_id": "UCsvrqzHw3pr_RHEMNUWVBvA",
+      "title": "The War on Beauty",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsvrqzHw3pr_RHEMNUWVBvA",
+      "status": "resolved"
+    },
+    {
+      "type": "youtube",
+      "handle": "nathanreynolds",
+      "channel_id": "UCtdQbO-6u-HdST_4rK5MUzw",
+      "title": "Nathan Reynolds (The Linen Railroad)",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtdQbO-6u-HdST_4rK5MUzw",
+      "status": "resolved"
+    }
+  ],
+  "substack": [
+    {
+      "type": "substack",
+      "name": "thehilarylayne",
+      "title": "thehilarylayne",
+      "feed_url": "https://thehilarylayne.substack.com/feed",
+      "status": "resolved"
+    },
+    {
+      "type": "substack",
+      "name": "culturist",
+      "title": "culturist",
+      "feed_url": "https://culturist.substack.com/feed",
+      "status": "resolved"
+    },
+    {
+      "type": "substack",
+      "name": "thewisewolf",
+      "title": "The Wise Wolf",
+      "feed_url": "https://www.thewisewolf.club/feed",
+      "status": "resolved",
+      "note": "Custom domain for the Substack publication The Wise Wolf. https://www.thewisewolf.club/feed returns RSS (channel title The Wise Wolf, served by Substack)."
+    },
+    {
+      "type": "substack",
+      "name": "alilybit",
+      "title": "A Lily Bit",
+      "feed_url": "https://www.alilybit.com/feed",
+      "status": "resolved",
+      "note": "Custom domain for the Substack publication A Lily Bit. https://www.alilybit.com/feed returns RSS (channel title A Lily Bit, served by Substack)."
+    },
+    {
+      "type": "substack",
+      "name": "paulkingsnorth",
+      "title": "The Abbey of Misrule",
+      "feed_url": "https://paulkingsnorth.substack.com/feed",
+      "status": "resolved",
+      "note": "Paul Kingsnorth's Substack, The Abbey of Misrule. https://paulkingsnorth.substack.com/feed returns RSS (channel title The Abbey of Misrule)."
+    }
+  ],
+  "socials": [
+    {
+      "type": "social",
+      "platform": "x",
+      "handle": "AlpacaAurelius",
+      "title": "Carnivore Aurelius",
+      "profile_url": "https://x.com/AlpacaAurelius",
+      "status": "link_only",
+      "blurb": "Posts stay on X, so this card links to the profile instead.",
+      "note": "Profile link only. Public profile https://x.com/AlpacaAurelius. Posts are not fetched."
+    },
+    {
+      "type": "social",
+      "platform": "x",
+      "handle": "Lukewearechange",
+      "title": "Luke Rudkowski",
+      "profile_url": "https://x.com/Lukewearechange",
+      "status": "link_only",
+      "blurb": "Posts stay on X, so this card links to the profile instead.",
+      "note": "Public X profile verified at https://x.com/Lukewearechange (display name Luke Rudkowski, handle @Lukewearechange). Posts are not fetched."
+    },
+    {
+      "type": "social",
+      "platform": "instagram",
+      "handle": "noellekovary",
+      "title": "Noelle Kovary",
+      "profile_url": "https://www.instagram.com/noellekovary/",
+      "status": "link_only",
+      "note": "Profile link only. Public profile https://www.instagram.com/noellekovary/. Instagram does not offer a public feed without a sign-in.",
+      "blurb": "Instagram doesn't share posts without a sign-in, so this card links to the profile instead."
+    }
+  ]
+}
