@@ -13,6 +13,7 @@ import re
 import shutil
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -116,6 +117,85 @@ def sub_items(src, raw):
     return out
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Turn redirects into HTTPError responses so the status and Location can be read."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+_NO_REDIRECT = urllib.request.build_opener(_NoRedirect)
+
+
+def probe_short(video_id):
+    """Ask YouTube whether /shorts/<id> is a Short.
+
+    YouTube serves https://www.youtube.com/shorts/<id> directly (HTTP 200) when the
+    video is a Short, and redirects (HTTP 303) to /watch?v=<id> when it is a regular
+    video. Returns True (Short), False (regular video) or None (couldn't tell).
+    """
+    req = urllib.request.Request(
+        "https://www.youtube.com/shorts/" + video_id,
+        headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"},
+        method="HEAD",
+    )
+    try:
+        resp = _NO_REDIRECT.open(req, timeout=15)
+        code = resp.status
+        location = resp.headers.get("Location") or ""
+        resp.close()
+    except urllib.error.HTTPError as exc:
+        code = exc.code
+        location = (exc.headers.get("Location") if exc.headers else "") or ""
+    except Exception:
+        return None
+    if code == 200:
+        return True
+    if code in (301, 302, 303, 307, 308) and "/watch" in location:
+        return False
+    return None
+
+
+def classify_shorts(items, known):
+    """Fill `known` (video id -> True/False) for YouTube items not yet classified.
+
+    A link containing /shorts/ is a Short without any request. Definitive probe
+    results are cached in `known`; unknown results are not cached, so they are
+    retried on the next run and the video is kept in the meantime.
+    """
+    todo = []
+    for item in items:
+        vid = item.get("video_id")
+        if item.get("type") != "youtube" or not vid:
+            continue
+        if "/shorts/" in (item.get("url") or ""):
+            known[vid] = True
+        elif vid not in known and vid not in todo:
+            todo.append(vid)
+    if not todo:
+        return
+    import concurrent.futures as cf
+    with cf.ThreadPoolExecutor(8) as pool:
+        for vid, result in zip(todo, pool.map(probe_short, todo)):
+            if result is not None:
+                known[vid] = result
+    unknown = [vid for vid in todo if vid not in known]
+    if unknown:
+        print("  shorts check inconclusive for %d video(s); keeping them" % len(unknown))
+
+
+def is_short(item, known):
+    if item.get("type") != "youtube" or not item.get("video_id"):
+        return False
+    if "/shorts/" in (item.get("url") or ""):
+        return True
+    return known.get(item["video_id"]) is True
+
+
+def drop_shorts(items, known):
+    return [item for item in items if not is_short(item, known)]
+
+
 def load_json(path, default):
     try:
         return json.loads(path.read_text())
@@ -124,7 +204,11 @@ def load_json(path, default):
 
 
 def fetch(sources):
-    old = load_json(ROOT / "cache.json", {}).get("sources", {})
+    old_cache = load_json(ROOT / "cache.json", {})
+    old = old_cache.get("sources", {})
+    shorts = old_cache.get("shorts")
+    if not isinstance(shorts, dict):
+        shorts = {}
     srcs = []
     for entry in sources.get("youtube", []):
         srcs.append({
@@ -158,7 +242,9 @@ def fetch(sources):
             items.sort(key=lambda item: item["date"], reverse=True)
             return src["key"], {
                 "status": "ok",
-                "items": items[:MAXN],
+                # YouTube: keep every in-window upload for now; Shorts are removed
+                # and the list is trimmed to MAXN after the Shorts check below.
+                "items": items if src["kind"] == "youtube" else items[:MAXN],
                 "last_ok": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 "error": None,
             }
@@ -169,6 +255,16 @@ def fetch(sources):
     with cf.ThreadPoolExecutor(6) as pool:
         res = dict(pool.map(work, srcs))
 
+    # Classify YouTube uploads (including previously cached ones) as Shorts or not.
+    yt_candidates = []
+    for src in srcs:
+        if src["kind"] != "youtube":
+            continue
+        yt_candidates.extend(res[src["key"]].get("items") or [])
+        yt_candidates.extend(old.get(src["key"], {}).get("items") or [])
+    classify_shorts(yt_candidates, shorts)
+    shorts_removed = 0
+
     new = {}
     for src in srcs:
         key = src["key"]
@@ -177,11 +273,16 @@ def fetch(sources):
         if result["status"] == "failed":
             result = {
                 **result,
-                "items": within(prev.get("items", []))[:MAXN],
+                "items": within(prev.get("items", [])),
                 "last_ok": prev.get("last_ok"),
                 "stale": True,
             }
         result.setdefault("items", [])
+        if src["kind"] == "youtube":
+            kept = drop_shorts(result["items"], shorts)
+            shorts_removed += len(result["items"]) - len(kept)
+            result["items"] = kept
+        result["items"] = result["items"][:MAXN]
         result.update(title=src["title"], kind=src["kind"], handle=src.get("handle") or src.get("name"))
         new[key] = result
 
@@ -191,11 +292,16 @@ def fetch(sources):
         "refreshed_at_mt": now.astimezone(MT).strftime("%b %-d, %Y, %-I:%M %p %Z"),
         "days": DAYS,
         "max_per_source": MAXN,
+        "shorts": dict(sorted(
+            (vid, flag) for vid, flag in shorts.items()
+            if vid in {item.get("video_id") for item in yt_candidates}
+        )),
         "sources": new,
     }
     (ROOT / "cache.json").write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\n")
     total = sum(len(value["items"]) for value in new.values())
     print("refreshed", cache["refreshed_at_mt"], "| items:", total)
+    print("  shorts removed:", shorts_removed)
     for key, value in new.items():
         if value["status"] not in ("ok", "link_only"):
             print("  PROBLEM", key, value["status"], (value.get("error") or "")[:160])
@@ -331,10 +437,12 @@ def section_head(eyebrow, title, description, title_id):
 def render(sources, cache):
     videos = []
     essays = []
+    shorts = cache.get("shorts") if isinstance(cache.get("shorts"), dict) else {}
     for value in cache.get("sources", {}).values():
         for item in value.get("items") or []:
             if item.get("type") == "youtube" and item.get("video_id"):
-                videos.append(item)
+                if not is_short(item, shorts):
+                    videos.append(item)
             elif item.get("type") == "substack" and item.get("url"):
                 essays.append(item)
     videos.sort(key=lambda item: item["date"], reverse=True)
