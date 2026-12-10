@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-09T14:56:10+00:00",
-  "refreshed_at_mt": "Dec 9, 2026, 7:56 AM MST",
+  "refreshed_at": "2026-12-10T14:55:22+00:00",
+  "refreshed_at_mt": "Dec 10, 2026, 7:55 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -16,27 +16,29 @@
     "6JCqls_q7D4": false,
     "7EhqBXjY3ss": false,
     "7Em5qyZ1kWo": false,
+    "7GlXYVg3Z6k": true,
     "7yxVEVfFgWY": false,
     "8Q_mC9Scimw": true,
     "8eGSFioO8HI": true,
-    "8xt_mmAbIhA": true,
     "9IdApc6wxaw": false,
     "9XWx59sMmFo": false,
-    "A0EMzHsu6EE": true,
     "APSvrxyQXDw": false,
     "AYSjWU_fifM": true,
     "BOuK9E4JjDg": false,
     "CA1PWii1748": false,
     "CEEHQIqqdjM": true,
     "CVA15QIai58": true,
-    "DAJxx6XQr84": true,
     "DLVaXZh0Pvc": false,
     "EFTd28vyU7E": false,
+    "EGsUuYKUKYM": false,
+    "ERYBvKdEPj4": true,
     "EUUeq0pvYxY": true,
     "FPGKQZ_McSk": false,
+    "GkaU-Le1aBI": true,
     "Gr4yYm9KZOk": true,
     "GrMp-1F06WQ": false,
     "Hj5fsnAWmL8": false,
+    "Hj8cjQFXkQ0": false,
     "IFkEv5d7Qn8": false,
     "IOTYKxmh4AA": true,
     "ITxOqiG3Y68": true,
@@ -45,18 +47,17 @@
     "KD66XyO-FLk": true,
     "KGukbmWMukY": true,
     "Li1t_B3shIM": false,
-    "Lw9rW_DhLBM": true,
-    "M7heLXZLKZY": true,
     "MJmEq02Pniw": false,
+    "MnILv-7qDNI": false,
+    "NpeHS16AXMA": true,
     "OIYXkEPrMP4": true,
     "PfvLJFOiG7M": true,
-    "PlzqlDmTp3E": true,
     "PrHPUAN-qPA": false,
     "Q0IW41Otb3o": false,
-    "QNo9prDgKBs": false,
     "RdEU9MCIy0E": false,
     "RzLsSiH6wmg": true,
     "S2dbWxw8MvA": false,
+    "SCl0KPO3Tv8": false,
     "UIqeHQejugY": true,
     "UVOLV5ghbYA": false,
     "VA4NMMIpgVY": false,
@@ -65,14 +66,14 @@
     "WEM20niF_mQ": false,
     "WppgAcdM6QE": false,
     "X-nwA-qZkt8": false,
+    "XSRA0f_qMWk": false,
     "XZS15FhZaW4": true,
     "Y129I8xMPGc": false,
-    "Y9yv-lkZvZg": true,
     "YCLC3dWOD0c": true,
     "YI3pgfWGf9Q": true,
     "YVulYb17khY": true,
     "YrNbzp98Of8": true,
-    "Z4fe40CG6E8": true,
+    "Z25jkl8w2cw": false,
     "_SRmfanmY0M": true,
     "_tf27w7BL1U": false,
     "ampBH-e5kgc": false,
@@ -82,6 +83,7 @@
     "d4q3W5zEgqY": true,
     "dc-LniEvc4Q": false,
     "dqU1AA-uU6k": false,
+    "eAZDadU_AgM": true,
     "eEB1nrWrISA": true,
     "eH3feayxyWY": true,
     "eKTkRBSa9Go": false,
@@ -96,6 +98,8 @@
     "gqRJa_xLNyU": false,
     "hKvMaUkGczY": false,
     "iBmCiEZahR8": false,
+    "jVo9n6r7028": true,
+    "jjOjkUOIY-0": false,
     "jrl0uJlFsDo": false,
     "jylOaIC6EEI": false,
     "k7mACNQfC7g": true,
@@ -110,7 +114,7 @@
     "oStNQSZTZis": true,
     "pCP1-o7QMzA": true,
     "pjFZDcuvlbo": false,
-    "qX51I6YjKds": false,
+    "qFkU7iHRoZQ": true,
     "qvfUPMXPMtI": true,
     "r9sSVTItAWI": true,
     "rDqrLO4jEb8": false,
@@ -118,16 +122,19 @@
     "ruI93mx5fuw": false,
     "sBvLDWHlQeU": true,
     "sHRxJFi8V6o": false,
-    "tBdLpRoAoTs": true,
+    "sVxuiCm2_jg": false,
     "uNVsdXQ7eeM": true,
     "uOZgd4e7djU": true,
     "uOp4X73c0As": true,
+    "v3TJK8bSAdU": true,
     "v6wiPBnyQwQ": false,
     "vSJ49pLfQ44": false,
     "wtdKwYr7o5I": false,
     "wuK4hrOX38U": false,
     "x3VAJ379eE4": true,
+    "xAL_3ZubT6Q": false,
     "xNtpSTOhovo": false,
+    "xdmyig8UChM": false,
     "yEew9kPEVTs": false,
     "yKe1vbiJcJ8": true,
     "z3C0THU2l_8": true,
@@ -142,7 +149,7 @@
           "source": "The Confessionals",
           "source_key": "yt:theconfessionalspodcast",
           "type": "youtube",
-          "title": "The Coming Fake Alien Invasion (teleportation, false prophets, & a Muslim revival) w/Adam Thompson",
+          "title": "This Prophet Says God Is Raising a New Breed for the End Times w/ Adam Thompson",
           "date": "2026-12-08T17:00:08+00:00",
           "url": "https://www.youtube.com/watch?v=VK0_URBDa-0",
           "thumbnail": "https://i.ytimg.com/vi/VK0_URBDa-0/hqdefault.jpg",
@@ -172,7 +179,7 @@
           "video_id": "m86jwCl96tk"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -181,6 +188,17 @@
     "yt:occultsymbolism": {
       "status": "ok",
       "items": [
+        {
+          "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
+          "source_key": "yt:occultsymbolism",
+          "type": "youtube",
+          "title": "Tupac Tapes Conspiracy: FBI, Jay-Z, Diddy & The Illuminati- What Really Happened? *PATREON PREVIEW*",
+          "date": "2026-12-09T19:59:43+00:00",
+          "url": "https://www.youtube.com/watch?v=EGsUuYKUKYM",
+          "thumbnail": "https://i.ytimg.com/vi/EGsUuYKUKYM/hqdefault.jpg",
+          "excerpt": "https://www.patreon.com/illuminatiwatcher/posts/tupac-tapes-fbi-177758056?pr=true (*Unlock full 1 hr 20 min episode- plus hundreds of other bonus episodes, ad-free with early access!) On today's episode of the Occult Symbolism and Pop Culture with Isaac Weishaupt podcast we’ve got the December BONUS episode for the…",
+          "video_id": "EGsUuYKUKYM"
+        },
         {
           "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
           "source_key": "yt:occultsymbolism",
@@ -202,20 +220,9 @@
           "thumbnail": "https://i.ytimg.com/vi/wuK4hrOX38U/hqdefault.jpg",
           "excerpt": "Members \"Arnold\" and higher get early access- free feed drops 12/4 3:15PM EST! What if the encryption protecting your bank accounts, private messages, and even your Bitcoin could eventually be broken by artificial intelligence? • 11/2025 Satoshi Nakamoto Theory: Epstein Files, Gavin Andresen, Bitcoin & the CIA!…",
           "video_id": "wuK4hrOX38U"
-        },
-        {
-          "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
-          "source_key": "yt:occultsymbolism",
-          "type": "youtube",
-          "title": "Michael Caine, Charles Manson & Hollywood's Occult Underworld: The Celebrity Connections",
-          "date": "2026-12-02T23:00:23+00:00",
-          "url": "https://www.youtube.com/watch?v=gFdLTstAdu4",
-          "thumbnail": "https://i.ytimg.com/vi/gFdLTstAdu4/hqdefault.jpg",
-          "excerpt": "On today's episode of the Occult Symbolism and Pop Culture with Isaac Weishaupt podcast we cover the passing of Michael Caine! I’m going to walk you through many of his connections into the realm of the Occult! We’ll explore his friends and girlfriends that tie him into the dark world of the Charles Manson Family!…",
-          "video_id": "gFdLTstAdu4"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -224,7 +231,7 @@
     "yt:busoffwithjosie": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -233,7 +240,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -250,6 +257,17 @@
     "yt:calnewportmedia": {
       "status": "ok",
       "items": [
+        {
+          "source": "Cal Newport",
+          "source_key": "yt:calnewportmedia",
+          "type": "youtube",
+          "title": "The AI Resistance is Growing",
+          "date": "2026-12-10T11:00:14+00:00",
+          "url": "https://www.youtube.com/watch?v=sVxuiCm2_jg",
+          "thumbnail": "https://i.ytimg.com/vi/sVxuiCm2_jg/hqdefault.jpg",
+          "excerpt": "An overlooked storyline of the last six months is the growing movements of college students demanding that their schools force them to take tests without any possibility of consulting AI. They are resisting the sugar-high of cognitive offload that these tools offer to instead do the hard work of becoming smarter. In…",
+          "video_id": "sVxuiCm2_jg"
+        },
         {
           "source": "Cal Newport",
           "source_key": "yt:calnewportmedia",
@@ -282,20 +300,9 @@
           "thumbnail": "https://i.ytimg.com/vi/vSJ49pLfQ44/hqdefault.jpg",
           "excerpt": "Anthropic recently went public. A lot of coverage focused on the business elements of this event. But there’s a deeper issue that’s not being discussed enough. In this episode, Cal elaborates on his recent NYT op-ed about this overlooked concern. More from Cal Download Cal’s FREE guide to cultivating a deeper life…",
           "video_id": "vSJ49pLfQ44"
-        },
-        {
-          "source": "Cal Newport",
-          "source_key": "yt:calnewportmedia",
-          "type": "youtube",
-          "title": "Noah Kahan’s Lesson About Creating a Deep Life",
-          "date": "2026-11-26T11:12:58+00:00",
-          "url": "https://www.youtube.com/watch?v=zvszr6hecXw",
-          "thumbnail": "https://i.ytimg.com/vi/zvszr6hecXw/hqdefault.jpg",
-          "excerpt": "The singer/songwriter Noah Kahan recently gave an emotional speech to his audience after being snubbed by the Grammy Awards. Cal invites Brad Stulberg to help him extract the hidden lessons in this event about what it takes to cultivate a deep life. More from Cal Download Cal’s FREE guide to cultivating a deeper life…",
-          "video_id": "zvszr6hecXw"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -304,17 +311,6 @@
     "yt:jaydyer": {
       "status": "ok",
       "items": [
-        {
-          "source": "Jay Dyer",
-          "source_key": "yt:jaydyer",
-          "type": "youtube",
-          "title": "WINGER IT'S OVER! THEO VON MEMES, TOP MOVIES EVER, CRAZY REELS, PROTS & HOBO CRINGECORE",
-          "date": "2026-12-09T02:35:52+00:00",
-          "url": "https://www.youtube.com/watch?v=dc-LniEvc4Q",
-          "thumbnail": "https://i.ytimg.com/vi/dc-LniEvc4Q/hqdefault.jpg",
-          "excerpt": "Today we catch up on the crazy news as vindication continues as quantum FUD piles on AGAIN as B00mer tech and banks and the gubmint gets HACKED! We also cover evangelical nonsense as Mike Winger goes insane and melts down, and MORE! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq…",
-          "video_id": "dc-LniEvc4Q"
-        },
         {
           "source": "Jay Dyer",
           "source_key": "yt:jaydyer",
@@ -358,9 +354,20 @@
           "thumbnail": "https://i.ytimg.com/vi/eKTkRBSa9Go/hqdefault.jpg",
           "excerpt": "Jay and Pavel conclude the series with the liberal dominance of the Neo-conservatives and their approach to control through Trotskyite mania. Superchats at any time here: https://streamlabs.com/jaydyer/tip Sponsor: C60 - Use promo code JAY or click here for 20% off! Detox! https://c60.com/?ref=JAY Set up recurring…",
           "video_id": "eKTkRBSa9Go"
+        },
+        {
+          "source": "Jay Dyer",
+          "source_key": "yt:jaydyer",
+          "type": "youtube",
+          "title": "MEGA DEBATE REVIEW! Islam vs Christianity REVIEW (2 Vs 2) Shamoun, Jake, Etc.",
+          "date": "2026-12-01T00:43:26+00:00",
+          "url": "https://www.youtube.com/watch?v=wtdKwYr7o5I",
+          "thumbnail": "https://i.ytimg.com/vi/wtdKwYr7o5I/hqdefault.jpg",
+          "excerpt": "The much anticipated debate is now here! In this review you will see we were right. Full debate is here https://youtu.be/T8-U3CznyrM Superchats at any time here: https://streamlabs.com/jaydyer/tip Sponsor: C60 - Use promo code JAY or click here for 20% off! Detox! https://c60.com/?ref=JAY Set up recurring Choq…",
+          "video_id": "wtdKwYr7o5I"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -369,6 +376,17 @@
     "yt:jenniferrowley": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jennifer Rowley",
+          "source_key": "yt:jenniferrowley",
+          "type": "youtube",
+          "title": "Verdi: Songs in Tribute to Martina Arroyo - Jennifer Rowley, Soprano #verdi #operasinger",
+          "date": "2026-12-10T13:51:15+00:00",
+          "url": "https://www.youtube.com/watch?v=SCl0KPO3Tv8",
+          "thumbnail": "https://i.ytimg.com/vi/SCl0KPO3Tv8/hqdefault.jpg",
+          "excerpt": "This set of Verdi songs is dedicated with love and gratitude to my mentor, the legendary soprano Martina Arroyo. Martina was one of the most influential figures in my artistic journey. At a time when I was navigating the uncertainty of life after graduate school, her mentorship and her commitment to helping young…",
+          "video_id": "SCl0KPO3Tv8"
+        },
         {
           "source": "Jennifer Rowley",
           "source_key": "yt:jenniferrowley",
@@ -412,20 +430,9 @@
           "thumbnail": "https://i.ytimg.com/vi/v6wiPBnyQwQ/hqdefault.jpg",
           "excerpt": "No fake high notes here! Only fully vibrating and sparkly ones! Soprano, Clarice Beeput and Jennifer Rowley get together for a masterclass at the AJ Fletcher Opera Institute to work on Mozarts “Durch zärlichkeit” from the Abduction from the Seraglio! Thank you for the love on the short - now here’s the whole session!…",
           "video_id": "v6wiPBnyQwQ"
-        },
-        {
-          "source": "Jennifer Rowley",
-          "source_key": "yt:jenniferrowley",
-          "type": "youtube",
-          "title": "It’s officially the Holidays! Check out my Singers Holiday Gift Guide! - Jennifer Rowley, soprano",
-          "date": "2026-11-28T02:21:50+00:00",
-          "url": "https://www.youtube.com/watch?v=PrHPUAN-qPA",
-          "thumbnail": "https://i.ytimg.com/vi/PrHPUAN-qPA/hqdefault.jpg",
-          "excerpt": "Wondering what to get the singer on your shopping list this holiday season…or some goodies to treat yourself!? Welcome to my Singers Holiday Gift Guide LIVE! In this live, I take you through all of my favorite products for travel, my home studio, before and after performances, and products I use to keep my voice…",
-          "video_id": "PrHPUAN-qPA"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -457,7 +464,7 @@
           "video_id": "rDqrLO4jEb8"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -466,7 +473,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -475,7 +482,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -484,6 +491,17 @@
     "yt:stevemeraofficial2024": {
       "status": "ok",
       "items": [
+        {
+          "source": "Steve Mera Official",
+          "source_key": "yt:stevemeraofficial2024",
+          "type": "youtube",
+          "title": "UAP and Mysterious Beings - Who Were These People?",
+          "date": "2026-12-09T18:30:33+00:00",
+          "url": "https://www.youtube.com/watch?v=xAL_3ZubT6Q",
+          "thumbnail": "https://i.ytimg.com/vi/xAL_3ZubT6Q/hqdefault.jpg",
+          "excerpt": "Investigative researcher Steve Mera joins Andy and Abbie of the Alien8UK podcast to discuss the subject of UAPs and the numerous mysterious beings that have engaged people, such as strange Men in Black encounters, Phantom Social Workers, Phantom Photographers, and Black-Eyed Children. Steve also touches on the cadaver…",
+          "video_id": "xAL_3ZubT6Q"
+        },
         {
           "source": "Steve Mera Official",
           "source_key": "yt:stevemeraofficial2024",
@@ -529,7 +547,7 @@
           "video_id": "Q0IW41Otb3o"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -538,6 +556,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "Electric Sky - Injection from the Sun | S0 News Dec.10.2026",
+          "date": "2026-12-10T12:28:04+00:00",
+          "url": "https://www.youtube.com/watch?v=MnILv-7qDNI",
+          "thumbnail": "https://i.ytimg.com/vi/MnILv-7qDNI/hqdefault.jpg",
+          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://disastercycle.film Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest: https://heavensharvest.com/solar…",
+          "video_id": "MnILv-7qDNI"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -581,20 +610,9 @@
           "thumbnail": "https://i.ytimg.com/vi/7Em5qyZ1kWo/hqdefault.jpg",
           "excerpt": "Observer Ranch Store: https://observerranch.com/collections/all ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://disastercycle.film Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with…",
           "video_id": "7Em5qyZ1kWo"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Earth Glitched Again, Mars Pole Shift, Solar Brain Impact | S0 News Dec.5.2026",
-          "date": "2026-12-05T12:18:52+00:00",
-          "url": "https://www.youtube.com/watch?v=gqRJa_xLNyU",
-          "thumbnail": "https://i.ytimg.com/vi/gqRJa_xLNyU/hqdefault.jpg",
-          "excerpt": "10% OFF with Promo Code: SOLAR Heavens Harvest: https://heavensharvest.com/solar LIVE EVENTS: Dec 12 HOUSTON https://observerranch.ticketspice.com/state-of-the-earth-tour-houston Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES…",
-          "video_id": "gqRJa_xLNyU"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -615,7 +633,7 @@
           "video_id": "RdEU9MCIy0E"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -624,6 +642,17 @@
     "yt:whatlurksbeneath": {
       "status": "ok",
       "items": [
+        {
+          "source": "What Lurks Beneath",
+          "source_key": "yt:whatlurksbeneath",
+          "type": "youtube",
+          "title": "What These Witnesses Recorded Has Never Been EXPLAINED",
+          "date": "2026-12-10T01:00:03+00:00",
+          "url": "https://www.youtube.com/watch?v=xdmyig8UChM",
+          "thumbnail": "https://i.ytimg.com/vi/xdmyig8UChM/hqdefault.jpg",
+          "excerpt": "Last chance to shop Beam's extended Cyber Sale! Save up to 50% off sitewide with my exclusive code WLB: https://shopbeam.com/WLB This video is sponsored by Beam. Four encounters left behind more than a witness account. This compilation revisits the Sierra Sounds recordings, the Dover Demon sketches, the Big Muddy…",
+          "video_id": "xdmyig8UChM"
+        },
         {
           "source": "What Lurks Beneath",
           "source_key": "yt:whatlurksbeneath",
@@ -656,20 +685,9 @@
           "thumbnail": "https://i.ytimg.com/vi/GrMp-1F06WQ/hqdefault.jpg",
           "excerpt": "Six students went down in the same classroom within thirty seconds. Years earlier, a pastor walked into a garment factory where eight people were trying to hold one woman still. Then there’s Ira, who went looking for the reason his crew had cleared out of a mountainside worksite. 0:00 Intro 0:31 The classroom in…",
           "video_id": "GrMp-1F06WQ"
-        },
-        {
-          "source": "What Lurks Beneath",
-          "source_key": "yt:whatlurksbeneath",
-          "type": "youtube",
-          "title": "Only One Man Alive May See the Ark of the Covenant",
-          "date": "2026-11-26T01:00:04+00:00",
-          "url": "https://www.youtube.com/watch?v=Hj5fsnAWmL8",
-          "thumbnail": "https://i.ytimg.com/vi/Hj5fsnAWmL8/hqdefault.jpg",
-          "excerpt": "The Ark of the Covenant has been missing for more than 2,500 years. One man followed a Bible code beneath Jerusalem, another swore he’d already seen the Ark, and in Ethiopia, there’s a chapel where they’ll tell you it’s still under guard. I went through the accounts from all three searches to see what the people who…",
-          "video_id": "Hj5fsnAWmL8"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -699,20 +717,9 @@
           "thumbnail": "https://i.ytimg.com/vi/epj_4XYUNis/hqdefault.jpg",
           "excerpt": "Exploring how sci-fi movies have contributed to the unrealistic belief that humans will soon be travelling out to the cosmos and across our solar system WEBSITE: https://collativelearning.com PATREON https://www.patreon.com/RobAger FACEBOOK: https://en-gb.facebook.com/RobAgerpublic/ TWITTER…",
           "video_id": "epj_4XYUNis"
-        },
-        {
-          "source": "Collative Learning",
-          "source_key": "yt:collativelearning",
-          "type": "youtube",
-          "title": "GTA 6 - Why I'm not buying it. The reviewers lied. No humour. Dull story & characters etc. No thanks",
-          "date": "2026-11-25T20:56:52+00:00",
-          "url": "https://www.youtube.com/watch?v=oIOvSFqOv4M",
-          "thumbnail": "https://i.ytimg.com/vi/oIOvSFqOv4M/hqdefault.jpg",
-          "excerpt": "They said it's a 10 / 10 game, but the trailers and gameplay show otherwise. It could have been a lot better. Most of the development effort has gone into superficial graphics. Very little gameplay innovation. Abyssmal story and characters. Terrible voice acting for Jason. Very poor dialogue. #gta6boring…",
-          "video_id": "oIOvSFqOv4M"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -721,7 +728,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -730,7 +737,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -739,7 +746,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -748,6 +755,28 @@
     "yt:jamiehanshaw4378": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jamie Hanshaw Dyer",
+          "source_key": "yt:jamiehanshaw4378",
+          "type": "youtube",
+          "title": "Disney and Dark Secrets w/Paranoid American - Out of This World #115",
+          "date": "2026-12-10T03:34:54+00:00",
+          "url": "https://www.youtube.com/watch?v=Hj8cjQFXkQ0",
+          "thumbnail": "https://i.ytimg.com/vi/Hj8cjQFXkQ0/hqdefault.jpg",
+          "excerpt": "@ParanoidAmerican returns to talk about Walt Disney's \"Wish\" (2023), about the defeat of the patriarchy through Thelemic magic, \"Mr. Boogedy\" (1986) about the dangers of incel thinking, and the little known B movie \"Dark Secrets\" dubbed the missing link between \"50 Shades of Grey\" and the Epstein files.",
+          "video_id": "Hj8cjQFXkQ0"
+        },
+        {
+          "source": "Jamie Hanshaw Dyer",
+          "source_key": "yt:jamiehanshaw4378",
+          "type": "youtube",
+          "title": "The All Seeing A.I.",
+          "date": "2026-12-09T15:37:44+00:00",
+          "url": "https://www.youtube.com/watch?v=XSRA0f_qMWk",
+          "thumbnail": "https://i.ytimg.com/vi/XSRA0f_qMWk/hqdefault.jpg",
+          "excerpt": "Presentation with pictures! This is the talk I gave at all of our live events in Nashville, Orlando, Austin, Los Angeles and Las Vegas. We cover the outline of my forthcoming books beginning with the story of mankind's enslavement through sexual passions and technology.",
+          "video_id": "XSRA0f_qMWk"
+        },
         {
           "source": "Jamie Hanshaw Dyer",
           "source_key": "yt:jamiehanshaw4378",
@@ -780,31 +809,9 @@
           "thumbnail": "https://i.ytimg.com/vi/BOuK9E4JjDg/hqdefault.jpg",
           "excerpt": "@6gagenda joins to discuss \"Future Shock\", the idea that we are experiencing information overload, and the stress and disorientation that affects society when there is too much change in a short period of time. We begin with Sigmund Freud and his findings about abuse which let to Edward Bernays using psychology in his…",
           "video_id": "BOuK9E4JjDg"
-        },
-        {
-          "source": "Jamie Hanshaw Dyer",
-          "source_key": "yt:jamiehanshaw4378",
-          "type": "youtube",
-          "title": "Inwitchification - Out of This World #112",
-          "date": "2026-12-06T23:00:10+00:00",
-          "url": "https://www.youtube.com/watch?v=sHRxJFi8V6o",
-          "thumbnail": "https://i.ytimg.com/vi/sHRxJFi8V6o/hqdefault.jpg",
-          "excerpt": "Paul Hall returns to discuss Walt Disney's \"Hexed\" (2026) about the awakening of occult powers in a young girl who discovers she is actually a bloodline princess witch from another dimension who must rescue her mother from the real world by delving in to her psyche and healing her core personality so that she can…",
-          "video_id": "sHRxJFi8V6o"
-        },
-        {
-          "source": "Jamie Hanshaw Dyer",
-          "source_key": "yt:jamiehanshaw4378",
-          "type": "youtube",
-          "title": "Apocalypse of Hope Part 2: A Comfort in Crisis - Out of This World #111",
-          "date": "2026-11-29T01:15:10+00:00",
-          "url": "https://www.youtube.com/watch?v=7EhqBXjY3ss",
-          "thumbnail": "https://i.ytimg.com/vi/7EhqBXjY3ss/hqdefault.jpg",
-          "excerpt": "Father Vladimir Kaydanov and Veronika Androsova return with Lesson 2 from her book \"The Apocalypse - A Book of Hope: A Course in 12 Units\" (2021). We discuss some of the other books that could be considered to be in the genre of Revelation and the historical context of people who are gifted visions of hope in trying…",
-          "video_id": "7EhqBXjY3ss"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -845,20 +852,9 @@
           "thumbnail": "https://i.ytimg.com/vi/W7yKWA1AY_g/hqdefault.jpg",
           "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
           "video_id": "W7yKWA1AY_g"
-        },
-        {
-          "source": "Storm Chaser Brandon Copic",
-          "source_key": "yt:brandoncopicwx",
-          "type": "youtube",
-          "title": "We Spent All Evening Pulling Cars Out Of Ditches Outside Farmington, MO",
-          "date": "2026-11-26T06:54:14+00:00",
-          "url": "https://www.youtube.com/watch?v=6JCqls_q7D4",
-          "thumbnail": "https://i.ytimg.com/vi/6JCqls_q7D4/hqdefault.jpg",
-          "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
-          "video_id": "6JCqls_q7D4"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:17+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -871,12 +867,23 @@
           "source": "Lost Art Ranch",
           "source_key": "yt:lostartranch",
           "type": "youtube",
-          "title": "🔴Morning Prayer🔴Holy Spirit Hit 12.9",
-          "date": "2026-12-09T13:58:49+00:00",
-          "url": "https://www.youtube.com/watch?v=FPGKQZ_McSk",
-          "thumbnail": "https://i.ytimg.com/vi/FPGKQZ_McSk/hqdefault.jpg",
+          "title": "🔴Morning Prayer🔴Holy Spirit Hit 12.10",
+          "date": "2026-12-10T13:58:37+00:00",
+          "url": "https://www.youtube.com/watch?v=Z25jkl8w2cw",
+          "thumbnail": "https://i.ytimg.com/vi/Z25jkl8w2cw/hqdefault.jpg",
           "excerpt": "👉Patreon: https://www.patreon.com/cw/LostArtRanch MERCH DROP: https://www.bonfire.com/store/lost-art-ranch/ Join us every morning for a live time of prayer, praises, and encouragement! Submit your prayer requests and share your praises as we lift them up together. We’ll also explore a short, uplifting Bible snippet to…",
-          "video_id": "FPGKQZ_McSk"
+          "video_id": "Z25jkl8w2cw"
+        },
+        {
+          "source": "Lost Art Ranch",
+          "source_key": "yt:lostartranch",
+          "type": "youtube",
+          "title": "The Trojan Horse of Islam: It's Worse Than I Thought",
+          "date": "2026-12-10T13:00:15+00:00",
+          "url": "https://www.youtube.com/watch?v=jjOjkUOIY-0",
+          "thumbnail": "https://i.ytimg.com/vi/jjOjkUOIY-0/hqdefault.jpg",
+          "excerpt": "Patreon: https://www.patreon.com/cw/LostArtRanch Troy didn't drag that horse in as a trophy. They dragged it in to steal a blessing from a god that wasn't theirs. That's how America got here. A Muslim mayor in New York, a Muslim Lt. Governor in Virginia, empty sanctuaries on Sunday, and a streamer who went to…",
+          "video_id": "jjOjkUOIY-0"
         },
         {
           "source": "Lost Art Ranch",
@@ -910,20 +917,9 @@
           "thumbnail": "https://i.ytimg.com/vi/WEM20niF_mQ/hqdefault.jpg",
           "excerpt": "December 25th is not Jesus's birthday. The Bible never says it is. Jesus was probably born in spring through fall — Luke says shepherds were in the fields at night, and the first clear evidence for December 25th comes from Rome in 354. That same calendar lists the day as the birthday of Sol Invictus, the Invincible…",
           "video_id": "WEM20niF_mQ"
-        },
-        {
-          "source": "Lost Art Ranch",
-          "source_key": "yt:lostartranch",
-          "type": "youtube",
-          "title": "When A Warrior Falls, Christians Don't Know What To Do. WES HUFF.",
-          "date": "2026-11-29T13:00:09+00:00",
-          "url": "https://www.youtube.com/watch?v=Li1t_B3shIM",
-          "thumbnail": "https://i.ytimg.com/vi/Li1t_B3shIM/hqdefault.jpg",
-          "excerpt": "Wes Huff confessed to plagiarism. He called it sin. Now Christians don't know what to do with a warrior who's down — do we burn him at the stake, or cover for him because we like the results? Is the enemy glad Wes Huff is on the sidelines? 100%. But repentance isn't finished until a man makes amends clean, bears fruit…",
-          "video_id": "Li1t_B3shIM"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -944,7 +940,7 @@
           "video_id": "gHQ2Mkb71qI"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -953,7 +949,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -972,20 +968,9 @@
           "thumbnail": "https://i.ytimg.com/vi/CA1PWii1748/hqdefault.jpg",
           "excerpt": "Subscribe to Socrates in the City https://www.youtube.com/@socratesinthecity?sub_confirmation=1 Interested in attending a Socrates in the City event? Sign up for our newsletter https://socratesinthecity.com/sign-up/ In this episode of Socrates in the City's The Revolution, host Eric Metaxas is joined by author William…",
           "video_id": "CA1PWii1748"
-        },
-        {
-          "source": "Socrates in the City",
-          "source_key": "yt:socratesinthecity",
-          "type": "youtube",
-          "title": "Was the Russian Revolution a Lie? | Ignat Solzhenitsyn",
-          "date": "2026-11-26T13:00:28+00:00",
-          "url": "https://www.youtube.com/watch?v=MJmEq02Pniw",
-          "thumbnail": "https://i.ytimg.com/vi/MJmEq02Pniw/hqdefault.jpg",
-          "excerpt": "Subscribe to Socrates in the City https://www.youtube.com/@socratesinthecity?sub_confirmation=1 Interested in attending a Socrates in the City event? Sign up for our newsletter https://socratesinthecity.com/sign-up/ In this Socrates in the City conversation, host Eric Metaxas is joined by world renowned pianist Ignat…",
-          "video_id": "MJmEq02Pniw"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -1028,7 +1013,7 @@
           "video_id": "dqU1AA-uU6k"
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1037,7 +1022,7 @@
     "yt:nathanreynolds": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1190,7 +1175,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1211,7 +1196,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-09T14:56:05+00:00",
+      "last_ok": "2026-12-10T14:55:18+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
@@ -1230,17 +1215,6 @@
           "url": "https://paulkingsnorth.substack.com/p/the-point-of-the-spear",
           "thumbnail": null,
           "excerpt": "Unexplaining poetry",
-          "video_id": null
-        },
-        {
-          "source": "The Abbey of Misrule",
-          "source_key": "ss:paulkingsnorth",
-          "type": "substack",
-          "title": "Wild Saints & Green Men",
-          "date": "2026-11-26T08:02:23+00:00",
-          "url": "https://paulkingsnorth.substack.com/p/wild-saints-and-green-men",
-          "thumbnail": null,
-          "excerpt": "A unique writing and art course for 2027",
           "video_id": null
         }
       ],
