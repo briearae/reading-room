@@ -1,31 +1,29 @@
 {
-  "refreshed_at": "2026-12-12T14:26:24+00:00",
-  "refreshed_at_mt": "Dec 12, 2026, 7:26 AM MST",
+  "refreshed_at": "2026-12-13T14:26:56+00:00",
+  "refreshed_at_mt": "Dec 13, 2026, 7:26 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
     "-n8lVNxJaXM": false,
     "04gqscuPYtI": true,
-    "0DIYhH9WC5A": true,
     "1ghJHPZ1Ebc": false,
     "24X19bOBx5Y": false,
     "24wsrt4dCl4": true,
     "377sFNEYZdk": true,
-    "3pTuSqrr6GQ": false,
     "4LuopwjUCoc": true,
     "5QJoVUTumok": false,
     "5hnEcuhIYoY": false,
-    "7EhqBXjY3ss": false,
     "7Em5qyZ1kWo": false,
     "7GlXYVg3Z6k": true,
+    "7YtyI_nqKPg": false,
     "7yxVEVfFgWY": false,
     "8GlCMbSznUE": false,
     "8Q_mC9Scimw": true,
     "8YtSy-Bnhbw": false,
+    "8j2tYSzz80g": true,
     "9IdApc6wxaw": false,
     "9XWx59sMmFo": false,
     "AMghaWLptvw": true,
-    "APSvrxyQXDw": false,
     "AYSjWU_fifM": true,
     "BOuK9E4JjDg": false,
     "CA1PWii1748": false,
@@ -38,23 +36,20 @@
     "GCeypE4s0BI": true,
     "GkaU-Le1aBI": true,
     "Gr4yYm9KZOk": true,
-    "GrMp-1F06WQ": false,
     "H4TKZq5nbpI": true,
     "Hj8cjQFXkQ0": false,
     "IFkEv5d7Qn8": false,
-    "ITxOqiG3Y68": true,
     "IiQhQ3SlELg": false,
-    "JHXll3oMyrM": true,
     "JyoGKWhBPh0": false,
     "KD66XyO-FLk": true,
     "KGukbmWMukY": true,
-    "Li1t_B3shIM": false,
     "MnILv-7qDNI": false,
     "NpeHS16AXMA": true,
     "OIYXkEPrMP4": true,
     "Os-zY5qGnok": true,
     "PfvLJFOiG7M": true,
     "Q0IW41Otb3o": false,
+    "RcIsooGZTHw": true,
     "RdEU9MCIy0E": false,
     "RzLsSiH6wmg": true,
     "S2dbWxw8MvA": false,
@@ -75,16 +70,16 @@
     "YCLC3dWOD0c": true,
     "YI3pgfWGf9Q": true,
     "YVulYb17khY": true,
+    "ZWrnZMeMdF4": false,
     "_SRmfanmY0M": true,
     "_tf27w7BL1U": false,
     "ampBH-e5kgc": false,
     "bVCvjyNheEk": false,
     "c4qD-NHSBqk": false,
+    "crTAxk40HKM": true,
     "cuCA3VhY5BI": true,
     "d4q3W5zEgqY": true,
-    "dqU1AA-uU6k": false,
     "eAZDadU_AgM": true,
-    "eH3feayxyWY": true,
     "eKTkRBSa9Go": false,
     "eVc2J0ZBCrw": false,
     "eWD9bxaEJjY": false,
@@ -102,7 +97,6 @@
     "jrl0uJlFsDo": false,
     "jylOaIC6EEI": false,
     "k7mACNQfC7g": true,
-    "kEXd_nbXE98": true,
     "lQ7w23Y6zU0": false,
     "lZOtNtF907M": false,
     "lZfFCUhCiak": false,
@@ -113,11 +107,11 @@
     "oStNQSZTZis": true,
     "pCP1-o7QMzA": true,
     "pjFZDcuvlbo": false,
+    "prMWgyXqbOU": false,
     "qFkU7iHRoZQ": true,
     "qvfUPMXPMtI": true,
     "r9sSVTItAWI": true,
     "rDqrLO4jEb8": false,
-    "ruI93mx5fuw": false,
     "sBvLDWHlQeU": true,
     "sHRxJFi8V6o": false,
     "sVxuiCm2_jg": false,
@@ -127,10 +121,8 @@
     "uOZgd4e7djU": true,
     "uOp4X73c0As": true,
     "v3TJK8bSAdU": true,
-    "v6wiPBnyQwQ": false,
     "vSJ49pLfQ44": false,
     "wtdKwYr7o5I": false,
-    "wuK4hrOX38U": false,
     "x3VAJ379eE4": true,
     "xAL_3ZubT6Q": false,
     "xNtpSTOhovo": false,
@@ -138,8 +130,7 @@
     "yEew9kPEVTs": false,
     "yKe1vbiJcJ8": true,
     "yTAw0n7e9xs": false,
-    "z3C0THU2l_8": true,
-    "zTgPEcwLzl0": true
+    "z3C0THU2l_8": true
   },
   "sources": {
     "yt:theconfessionalspodcast": {
@@ -179,7 +170,7 @@
           "video_id": "5QJoVUTumok"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -211,7 +202,7 @@
           "video_id": "5hnEcuhIYoY"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -219,8 +210,20 @@
     },
     "yt:busoffwithjosie": {
       "status": "ok",
-      "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "items": [
+        {
+          "source": "Bus Off with Josie",
+          "source_key": "yt:busoffwithjosie",
+          "type": "youtube",
+          "title": "I drove my Tiny home to one of the most Remote Places on Earth!",
+          "date": "2026-12-13T12:30:28+00:00",
+          "url": "https://www.youtube.com/watch?v=ZWrnZMeMdF4",
+          "thumbnail": "https://i.ytimg.com/vi/ZWrnZMeMdF4/hqdefault.jpg",
+          "excerpt": "🌿 Use my link to join the Ffern ledger and receive a complimentary candle along with your fragrance: https://go.ffern.co/@busoffwithjosie A big thank you to Ffern for kindly sponsoring this film. 🙌 Well, apparently I live in a desert now… In this episode of my big road trip around Australia we’re heading into the…",
+          "video_id": "ZWrnZMeMdF4"
+        }
+      ],
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -229,7 +232,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -291,7 +294,7 @@
           "video_id": "vSJ49pLfQ44"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -304,7 +307,7 @@
           "source": "Jay Dyer",
           "source_key": "yt:jaydyer",
           "type": "youtube",
-          "title": "REALITY is SHIFTING! IS THIS REAL?",
+          "title": "NALA, Mike Winger, Cameron Bertuzzi & MORE NONSENSE!",
           "date": "2026-12-12T06:28:34+00:00",
           "url": "https://www.youtube.com/watch?v=8YtSy-Bnhbw",
           "thumbnail": "https://i.ytimg.com/vi/8YtSy-Bnhbw/hqdefault.jpg",
@@ -356,7 +359,7 @@
           "video_id": "pjFZDcuvlbo"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -365,6 +368,17 @@
     "yt:jenniferrowley": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jennifer Rowley",
+          "source_key": "yt:jenniferrowley",
+          "type": "youtube",
+          "title": "This voice left me SPEECHLESS! - Jennifer Rowley, soprano",
+          "date": "2026-12-12T22:21:58+00:00",
+          "url": "https://www.youtube.com/watch?v=7YtyI_nqKPg",
+          "thumbnail": "https://i.ytimg.com/vi/7YtyI_nqKPg/hqdefault.jpg",
+          "excerpt": "If you have been watching my videos for a while, you know that I am not often speechless! LOL! But a tenor from the Philippines did just that in a masterclass recently! Watch Nomher Nival and I get together for a masterclass in Manila with the Lyric Opera of the Philippines! You will not believe his Nessun Dorma from…",
+          "video_id": "7YtyI_nqKPg"
+        },
         {
           "source": "Jennifer Rowley",
           "source_key": "yt:jenniferrowley",
@@ -408,20 +422,9 @@
           "thumbnail": "https://i.ytimg.com/vi/UVOLV5ghbYA/hqdefault.jpg",
           "excerpt": "What if a simple training tool could get you so connected to your support, that it frees your sound and even allows you to better access the character? Mezzo-soprano Gyobin Park and Jennifer Rowley get together for a masterclass at the Korean Nation Opera Studio to work on Carmen’s Habanera! Thank you for the love on…",
           "video_id": "UVOLV5ghbYA"
-        },
-        {
-          "source": "Jennifer Rowley",
-          "source_key": "yt:jenniferrowley",
-          "type": "youtube",
-          "title": "Get off the jaw and onto the body! - Jennifer Rowley, soprano",
-          "date": "2026-12-02T02:07:39+00:00",
-          "url": "https://www.youtube.com/watch?v=_tf27w7BL1U",
-          "thumbnail": "https://i.ytimg.com/vi/_tf27w7BL1U/hqdefault.jpg",
-          "excerpt": "The jaw has NO place in your breath support! Soprano Bronwyn White and Jennifer Rowley get together for a masterclass at San Antonio Opera to work on Caro Nome from Verdi’s Rigoletto! Thank you for the love on the short - now here’s the whole session! Watch Jennifer and Bronwyn work on getting the coloratura onto the…",
-          "video_id": "_tf27w7BL1U"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -464,7 +467,7 @@
           "video_id": "rDqrLO4jEb8"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -473,7 +476,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -482,7 +485,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -547,7 +550,7 @@
           "video_id": "Q0IW41Otb3o"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -556,6 +559,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "Micronova Science, Solar Forcing, Huge Filament | S0 News Dec.13.2026",
+          "date": "2026-12-13T12:34:56+00:00",
+          "url": "https://www.youtube.com/watch?v=prMWgyXqbOU",
+          "thumbnail": "https://i.ytimg.com/vi/prMWgyXqbOU/hqdefault.jpg",
+          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://disastercycle.film Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest: https://heavensharvest.com/solar…",
+          "video_id": "prMWgyXqbOU"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -599,20 +613,9 @@
           "thumbnail": "https://i.ytimg.com/vi/lQ7w23Y6zU0/hqdefault.jpg",
           "excerpt": "SURVIVE - The Roadmap: https://observercourses.podia.com/the-roadmap 10% OFF with Promo Code: SOLAR at Heavens Harvest: https://heavensharvest.com/solar at Refuge Medical: https://www.refugemedical.com/solar ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://disastercycle.film…",
           "video_id": "lQ7w23Y6zU0"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Earth Vulnerability Grows, More \"First\" Events | S0 News Dec.8.2026",
-          "date": "2026-12-08T12:35:50+00:00",
-          "url": "https://www.youtube.com/watch?v=iBmCiEZahR8",
-          "thumbnail": "https://i.ytimg.com/vi/iBmCiEZahR8/hqdefault.jpg",
-          "excerpt": "THE EXPERIENCE: https://theexperiencearizona.com ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://disastercycle.film Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR…",
-          "video_id": "iBmCiEZahR8"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -633,7 +636,7 @@
           "video_id": "RdEU9MCIy0E"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -687,7 +690,7 @@
           "video_id": "EFTd28vyU7E"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -719,7 +722,7 @@
           "video_id": "epj_4XYUNis"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -728,7 +731,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -737,7 +740,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -746,7 +749,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -811,7 +814,7 @@
           "video_id": "BOuK9E4JjDg"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -843,7 +846,7 @@
           "video_id": "IFkEv5d7Qn8"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -908,7 +911,7 @@
           "video_id": "WEM20niF_mQ"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -929,7 +932,7 @@
           "video_id": "gHQ2Mkb71qI"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -938,7 +941,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -951,7 +954,7 @@
           "source": "Socrates in the City",
           "source_key": "yt:socratesinthecity",
           "type": "youtube",
-          "title": "Are Children Central to a Meaningful Life? | Mary Harrington and Catherine Pakaluk",
+          "title": "Why are Birth Rates Declining Around the World? | Mary Harrington and Catherine Pakaluk",
           "date": "2026-12-10T20:23:06+00:00",
           "url": "https://www.youtube.com/watch?v=ho_0YB8IXCo",
           "thumbnail": "https://i.ytimg.com/vi/ho_0YB8IXCo/hqdefault.jpg",
@@ -970,7 +973,7 @@
           "video_id": "CA1PWii1748"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -1002,7 +1005,7 @@
           "video_id": "24X19bOBx5Y"
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1011,7 +1014,7 @@
     "yt:nathanreynolds": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1097,17 +1100,6 @@
           "thumbnail": null,
           "excerpt": "The Everlasting Man, Week 2",
           "video_id": null
-        },
-        {
-          "source": "culturist",
-          "source_key": "ss:culturist",
-          "type": "substack",
-          "title": "Why Suffering Makes You Stronger",
-          "date": "2026-11-28T15:31:10+00:00",
-          "url": "https://www.theculturist.io/p/how-to-suffer-well",
-          "thumbnail": null,
-          "excerpt": "A classic lesson from Dostoevsky on pain and meaning",
-          "video_id": null
         }
       ],
       "last_ok": "2026-12-09T00:02:40+00:00",
@@ -1175,7 +1167,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:52+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1196,7 +1188,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-12T14:26:19+00:00",
+      "last_ok": "2026-12-13T14:26:51+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
