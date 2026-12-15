@@ -1,17 +1,17 @@
 {
-  "refreshed_at": "2026-12-14T14:55:10+00:00",
-  "refreshed_at_mt": "Dec 14, 2026, 7:55 AM MST",
+  "refreshed_at": "2026-12-15T14:50:57+00:00",
+  "refreshed_at_mt": "Dec 15, 2026, 7:50 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
     "-n8lVNxJaXM": false,
     "04gqscuPYtI": true,
+    "0y_Lzs-cosw": false,
     "1ghJHPZ1Ebc": false,
     "24X19bOBx5Y": false,
     "24wsrt4dCl4": true,
     "377sFNEYZdk": true,
     "4LuopwjUCoc": true,
-    "5QJoVUTumok": false,
     "5hnEcuhIYoY": false,
     "7Em5qyZ1kWo": false,
     "7GlXYVg3Z6k": true,
@@ -42,6 +42,7 @@
     "JyoGKWhBPh0": false,
     "KD66XyO-FLk": true,
     "KGukbmWMukY": true,
+    "L98PGqmZ7oM": false,
     "MnILv-7qDNI": false,
     "NpeHS16AXMA": true,
     "OIYXkEPrMP4": true,
@@ -50,13 +51,15 @@
     "Q0IW41Otb3o": false,
     "RcIsooGZTHw": true,
     "RdEU9MCIy0E": false,
-    "RzLsSiH6wmg": true,
     "S2dbWxw8MvA": false,
     "SCl0KPO3Tv8": false,
-    "UIqeHQejugY": true,
+    "SLRC6JCVWsA": false,
+    "U6uFy43YXWI": false,
     "UVOLV5ghbYA": false,
     "Uimw-P1j_4I": false,
     "VK0_URBDa-0": false,
+    "VVKfIoIUDms": false,
+    "WEGjK2FS89Q": true,
     "WEM20niF_mQ": false,
     "WppgAcdM6QE": false,
     "Ws7PPuc7tQo": false,
@@ -85,11 +88,10 @@
     "epj_4XYUNis": false,
     "fFbM0CeUMuE": true,
     "fFiRfVRSF2Y": false,
+    "fveukX3p5qo": true,
     "g3pqUvCVf8E": true,
-    "gHQ2Mkb71qI": false,
     "gO9Beoa7yOk": true,
     "gqRJa_xLNyU": false,
-    "hKvMaUkGczY": false,
     "haOegKV1r7k": false,
     "ho_0YB8IXCo": false,
     "hrrm4_qV3V4": false,
@@ -102,43 +104,53 @@
     "lQ7w23Y6zU0": false,
     "lZOtNtF907M": false,
     "lZfFCUhCiak": false,
-    "m_1Jmu_-LLU": true,
     "nPLuOOg4laU": false,
     "nipCwTftquc": false,
+    "o1tR4ZGKQk4": false,
     "oDZfPL_cbVY": true,
     "oStNQSZTZis": true,
     "pCP1-o7QMzA": true,
     "pWMC1Nd1oAo": false,
     "pjFZDcuvlbo": false,
+    "pmODBjrZaZ4": false,
     "prMWgyXqbOU": false,
     "qFkU7iHRoZQ": true,
-    "qvfUPMXPMtI": true,
     "r9sSVTItAWI": true,
     "rDqrLO4jEb8": false,
+    "r_Oysqcr2IU": true,
     "sBvLDWHlQeU": true,
     "sHRxJFi8V6o": false,
     "sVxuiCm2_jg": false,
     "tRVtzNrpiQg": true,
     "uFz7g7ya0ek": true,
     "uNVsdXQ7eeM": true,
-    "uOZgd4e7djU": true,
     "uOp4X73c0As": true,
     "uQ9bfWxvsQ8": false,
     "v3TJK8bSAdU": true,
-    "vSJ49pLfQ44": false,
-    "wtdKwYr7o5I": false,
     "xAL_3ZubT6Q": false,
     "xNtpSTOhovo": false,
     "xdmyig8UChM": false,
     "yEew9kPEVTs": false,
     "yKe1vbiJcJ8": true,
     "yTAw0n7e9xs": false,
+    "z-khGQmgh6o": false,
     "z3C0THU2l_8": true
   },
   "sources": {
     "yt:theconfessionalspodcast": {
       "status": "ok",
       "items": [
+        {
+          "source": "The Confessionals",
+          "source_key": "yt:theconfessionalspodcast",
+          "type": "youtube",
+          "title": "Dark Side of Psychic Mediums (tarot, dead loved ones, & Dolly Parton's reincarnation) w/Jenn Nizza",
+          "date": "2026-12-14T16:21:52+00:00",
+          "url": "https://www.youtube.com/watch?v=SLRC6JCVWsA",
+          "thumbnail": "https://i.ytimg.com/vi/SLRC6JCVWsA/hqdefault.jpg",
+          "excerpt": "What if the loved one who seems to speak through a psychic is really a demon wearing a familiar mask? Tony Merkel sits down with Jenn Nizza, a former professional psychic medium and author of Darkness in Disguise, to unpack her 25 years in divination. It starts at a tarot party her mom hosts, where a stranger with a…",
+          "video_id": "SLRC6JCVWsA"
+        },
         {
           "source": "The Confessionals",
           "source_key": "yt:theconfessionalspodcast",
@@ -162,7 +174,7 @@
           "video_id": "VK0_URBDa-0"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -194,7 +206,7 @@
           "video_id": "5hnEcuhIYoY"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -215,7 +227,7 @@
           "video_id": "ZWrnZMeMdF4"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:50+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -224,7 +236,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:50+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -286,7 +298,7 @@
           "video_id": "S2dbWxw8MvA"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -351,7 +363,7 @@
           "video_id": "nPLuOOg4laU"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:50+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -416,7 +428,7 @@
           "video_id": "UVOLV5ghbYA"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -459,7 +471,7 @@
           "video_id": "rDqrLO4jEb8"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -468,7 +480,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -477,7 +489,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:52+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -486,6 +498,17 @@
     "yt:stevemeraofficial2024": {
       "status": "ok",
       "items": [
+        {
+          "source": "Steve Mera Official",
+          "source_key": "yt:stevemeraofficial2024",
+          "type": "youtube",
+          "title": "UAP and NHI Contact - Biologics and the Conscious Connection",
+          "date": "2026-12-14T18:30:33+00:00",
+          "url": "https://www.youtube.com/watch?v=VVKfIoIUDms",
+          "thumbnail": "https://i.ytimg.com/vi/VVKfIoIUDms/hqdefault.jpg",
+          "excerpt": "Investigative researchers Steve Mera and Nathaniel Gillis give an overview of current affairs within the subjects of UAP and Non-Human Intelligence. Steve discusses the recent disclosures by Jay Stratton regarding his contact with NHI and how the phenomenon hitchhiked to his home causing some concern for his family…",
+          "video_id": "VVKfIoIUDms"
+        },
         {
           "source": "Steve Mera Official",
           "source_key": "yt:stevemeraofficial2024",
@@ -529,20 +552,9 @@
           "thumbnail": "https://i.ytimg.com/vi/7yxVEVfFgWY/hqdefault.jpg",
           "excerpt": "This episode bridges the gap between paranormal science and the study of NHI, investigating whether alien contact and mediumship are two sides of the same coin. We break down the evidence behind ghost apparitions, psychic phenomena, and the possibility that non-human intelligence utilizes deceptive tactics to…",
           "video_id": "7yxVEVfFgWY"
-        },
-        {
-          "source": "Steve Mera Official",
-          "source_key": "yt:stevemeraofficial2024",
-          "type": "youtube",
-          "title": "UAP Sentient Plasmoids - Interfacing with Humanity",
-          "date": "2026-11-30T18:15:39+00:00",
-          "url": "https://www.youtube.com/watch?v=Q0IW41Otb3o",
-          "thumbnail": "https://i.ytimg.com/vi/Q0IW41Otb3o/hqdefault.jpg",
-          "excerpt": "Investigative researcher Steve Mera talks with Kathy Cogliano of the Lady Listens podcast about UAP sentient plasmoids and their connection with paranormal disturbances. Could these sentient plasmoids represent a new form of intelligent life? Steve explains the similarities between these strange forms of UAP and what…",
-          "video_id": "Q0IW41Otb3o"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -551,6 +563,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "The 2027 Super Solar Flare Risk - Why Scientists are Worried",
+          "date": "2026-12-15T12:34:06+00:00",
+          "url": "https://www.youtube.com/watch?v=z-khGQmgh6o",
+          "thumbnail": "https://i.ytimg.com/vi/z-khGQmgh6o/hqdefault.jpg",
+          "excerpt": "LIVE EVENTS: Jan 8-10 THE EXPERIENCE: https://theexperiencearizona.com Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES https://observerranch.ticketspice.com/poleshift2 ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME…",
+          "video_id": "z-khGQmgh6o"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -594,20 +617,9 @@
           "thumbnail": "https://i.ytimg.com/vi/hrrm4_qV3V4/hqdefault.jpg",
           "excerpt": "LIVE EVENTS: Dec 12 HOUSTON https://observerranch.ticketspice.com/state-of-the-earth-tour-houston Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES https://observerranch.ticketspice.com/poleshift2 ALL LINKS…",
           "video_id": "hrrm4_qV3V4"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Electric Sky - Injection from the Sun | S0 News Dec.10.2026",
-          "date": "2026-12-10T12:28:04+00:00",
-          "url": "https://www.youtube.com/watch?v=MnILv-7qDNI",
-          "thumbnail": "https://i.ytimg.com/vi/MnILv-7qDNI/hqdefault.jpg",
-          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://disastercycle.film Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest: https://heavensharvest.com/solar…",
-          "video_id": "MnILv-7qDNI"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -615,20 +627,8 @@
     },
     "yt:hilarylayne": {
       "status": "ok",
-      "items": [
-        {
-          "source": "The Second Story",
-          "source_key": "yt:hilarylayne",
-          "type": "youtube",
-          "title": "Why They Hate The Greatest Christmas Movie - Home Alone And The Hero's Journey",
-          "date": "2026-11-30T21:16:51+00:00",
-          "url": "https://www.youtube.com/watch?v=RdEU9MCIy0E",
-          "thumbnail": "https://i.ytimg.com/vi/RdEU9MCIy0E/hqdefault.jpg",
-          "excerpt": "Have you ever wondered why Kevin McCallister remains one of the most iconic American heroes? What is it about Home Alone, of all Christmas movies, that still retains so much relevance and power? My website: www.hilarylayne.com Merry Christmas to all of you! And thank you for supporting me and my channel (and Otto)!…",
-          "video_id": "RdEU9MCIy0E"
-        }
-      ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "items": [],
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -637,6 +637,17 @@
     "yt:whatlurksbeneath": {
       "status": "ok",
       "items": [
+        {
+          "source": "What Lurks Beneath",
+          "source_key": "yt:whatlurksbeneath",
+          "type": "youtube",
+          "title": "I Investigated Mexico’s Viral “Pterodactyl” Videos",
+          "date": "2026-12-15T01:27:42+00:00",
+          "url": "https://www.youtube.com/watch?v=L98PGqmZ7oM",
+          "thumbnail": "https://i.ytimg.com/vi/L98PGqmZ7oM/hqdefault.jpg",
+          "excerpt": "Ready to be seen this year? 💪 Go to my sponsor https://zocdoc.com/beneath to take back control of your healthcare journey. It’s fast, easy, and free. 🥸 Papa Lurks (My Dad) Channel: https://www.youtube.com/channel/UC5wpvX82-n8s3MTkd2zF4hw 👉SUBSCRIBE https://bit.ly/Subscribe-To-WLB 👉SUBMIT YOUR STORIES TO…",
+          "video_id": "L98PGqmZ7oM"
+        },
         {
           "source": "What Lurks Beneath",
           "source_key": "yt:whatlurksbeneath",
@@ -669,20 +680,9 @@
           "thumbnail": "https://i.ytimg.com/vi/eWD9bxaEJjY/hqdefault.jpg",
           "excerpt": "A strange object appears over Anchorage, a doctor watches something descend over a Soviet city, and an Air Force crew tracks an unexplained return on radar. Tonight, we’re looking at four encounters and a former CIA officer’s claim that something could happen in 2027, with Mr. E Files joining us for the final story. 🥸…",
           "video_id": "eWD9bxaEJjY"
-        },
-        {
-          "source": "What Lurks Beneath",
-          "source_key": "yt:whatlurksbeneath",
-          "type": "youtube",
-          "title": "Mysterious Discoveries That Experts Still Can't Explain",
-          "date": "2026-12-01T01:00:13+00:00",
-          "url": "https://www.youtube.com/watch?v=EFTd28vyU7E",
-          "thumbnail": "https://i.ytimg.com/vi/EFTd28vyU7E/hqdefault.jpg",
-          "excerpt": "A strange signal appeared in the sky and kept changing in ways astronomers couldn’t explain. On the ground, an ancient discovery and two accounts of unexplained events raise questions of their own. Tonight, we’re looking at four mysteries and the people trying to make sense of them. 0:00 Four mysteries 0:30 The…",
-          "video_id": "EFTd28vyU7E"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -701,20 +701,9 @@
           "thumbnail": "https://i.ytimg.com/vi/Y129I8xMPGc/hqdefault.jpg",
           "excerpt": "In 1998 Isaac Asimov's son, David, was caught in possession of a large stash of illegal videos. He was let off with a plea bargain and served no jail sentence. This video digs deep, piecing together the scattered fragments of surviving info. 00:00 Intro 04:08 Background of David Asimov 08:26 Arrest & publicity 19:12…",
           "video_id": "Y129I8xMPGc"
-        },
-        {
-          "source": "Collative Learning",
-          "source_key": "yt:collativelearning",
-          "type": "youtube",
-          "title": "The Hollywood Space Travel Delusion in Alien, Star Trek: The Motion Picture, 2001: A Space Odyssey",
-          "date": "2026-11-30T19:07:50+00:00",
-          "url": "https://www.youtube.com/watch?v=epj_4XYUNis",
-          "thumbnail": "https://i.ytimg.com/vi/epj_4XYUNis/hqdefault.jpg",
-          "excerpt": "Exploring how sci-fi movies have contributed to the unrealistic belief that humans will soon be travelling out to the cosmos and across our solar system WEBSITE: https://collativelearning.com PATREON https://www.patreon.com/RobAger FACEBOOK: https://en-gb.facebook.com/RobAgerpublic/ TWITTER…",
-          "video_id": "epj_4XYUNis"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -723,7 +712,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -732,7 +721,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -741,7 +730,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -750,6 +739,17 @@
     "yt:jamiehanshaw4378": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jamie Hanshaw Dyer",
+          "source_key": "yt:jamiehanshaw4378",
+          "type": "youtube",
+          "title": "Future Shock w/Andrew 6G Agenda - Out of This World #114",
+          "date": "2026-12-15T01:00:10+00:00",
+          "url": "https://www.youtube.com/watch?v=BOuK9E4JjDg",
+          "thumbnail": "https://i.ytimg.com/vi/BOuK9E4JjDg/hqdefault.jpg",
+          "excerpt": "@6gagenda joins to discuss \"Future Shock\", the idea that we are experiencing information overload, and the stress and disorientation that affects society when there is too much change in a short period of time. We begin with Sigmund Freud and his findings about abuse which let to Edward Bernays using psychology in his…",
+          "video_id": "BOuK9E4JjDg"
+        },
         {
           "source": "Jamie Hanshaw Dyer",
           "source_key": "yt:jamiehanshaw4378",
@@ -793,20 +793,9 @@
           "thumbnail": "https://i.ytimg.com/vi/-n8lVNxJaXM/hqdefault.jpg",
           "excerpt": "Mother Gaia is the \"Big Brother\" of the New World Order, however there has never been a purely matriarchal civilization. Historically, worship of a goddess did not improve circumstances for human woman at any level. Actual practices involved forced prostitution, human trafficking, ritual sacrifice of human and animal…",
           "video_id": "-n8lVNxJaXM"
-        },
-        {
-          "source": "Jamie Hanshaw Dyer",
-          "source_key": "yt:jamiehanshaw4378",
-          "type": "youtube",
-          "title": "Future Shock w/Andrew 6G Agenda - Out of This World #114",
-          "date": "2026-12-07T04:29:47+00:00",
-          "url": "https://www.youtube.com/watch?v=BOuK9E4JjDg",
-          "thumbnail": "https://i.ytimg.com/vi/BOuK9E4JjDg/hqdefault.jpg",
-          "excerpt": "@6gagenda joins to discuss \"Future Shock\", the idea that we are experiencing information overload, and the stress and disorientation that affects society when there is too much change in a short period of time. We begin with Sigmund Freud and his findings about abuse which let to Edward Bernays using psychology in his…",
-          "video_id": "BOuK9E4JjDg"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -838,7 +827,7 @@
           "video_id": "IFkEv5d7Qn8"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -851,12 +840,23 @@
           "source": "Lost Art Ranch",
           "source_key": "yt:lostartranch",
           "type": "youtube",
-          "title": "🔴Morning Prayer🔴Holy Spirit Hit 12.14",
-          "date": "2026-12-14T13:58:29+00:00",
-          "url": "https://www.youtube.com/watch?v=haOegKV1r7k",
-          "thumbnail": "https://i.ytimg.com/vi/haOegKV1r7k/hqdefault.jpg",
+          "title": "🔴Morning Prayer🔴Holy Spirit Hit 12.15",
+          "date": "2026-12-15T13:58:52+00:00",
+          "url": "https://www.youtube.com/watch?v=o1tR4ZGKQk4",
+          "thumbnail": "https://i.ytimg.com/vi/o1tR4ZGKQk4/hqdefault.jpg",
           "excerpt": "👉Patreon: https://www.patreon.com/cw/LostArtRanch MERCH DROP: https://www.bonfire.com/store/lost-art-ranch/ Join us every morning for a live time of prayer, praises, and encouragement! Submit your prayer requests and share your praises as we lift them up together. We’ll also explore a short, uplifting Bible snippet to…",
-          "video_id": "haOegKV1r7k"
+          "video_id": "o1tR4ZGKQk4"
+        },
+        {
+          "source": "Lost Art Ranch",
+          "source_key": "yt:lostartranch",
+          "type": "youtube",
+          "title": "You Can Win Your 20s, But You Won't Like It",
+          "date": "2026-12-15T13:00:12+00:00",
+          "url": "https://www.youtube.com/watch?v=0y_Lzs-cosw",
+          "thumbnail": "https://i.ytimg.com/vi/0y_Lzs-cosw/hqdefault.jpg",
+          "excerpt": "I learned how to win your 20s, but you won't like it. If you're in your 20s right now, you feel behind. Everyone looks further along, and your phone makes sure you see it every day. This is 5 moves that will still matter when you're my age — with a kid and a mortgage. No hustle hype. Real life lessons forged in…",
+          "video_id": "0y_Lzs-cosw"
         },
         {
           "source": "Lost Art Ranch",
@@ -890,20 +890,9 @@
           "thumbnail": "https://i.ytimg.com/vi/9XWx59sMmFo/hqdefault.jpg",
           "excerpt": "Patreon: https://www.patreon.com/cw/LostArtRanch When do Christians stand up? When do we stop watching and start pushing back? I'm going to show you why swinging right now will cost you the strength you'll need later, what history says about the fall of Rome, Sparta, and the Berlin Wall, and 3 things you can do this…",
           "video_id": "9XWx59sMmFo"
-        },
-        {
-          "source": "Lost Art Ranch",
-          "source_key": "yt:lostartranch",
-          "type": "youtube",
-          "title": "Islam & Socialism. The Playbook for the US but the Pilgrims already Tried.",
-          "date": "2026-12-04T13:00:31+00:00",
-          "url": "https://www.youtube.com/watch?v=bVCvjyNheEk",
-          "thumbnail": "https://i.ytimg.com/vi/bVCvjyNheEk/hqdefault.jpg",
-          "excerpt": "New York City just swore in a democratic socialist mayor who is also the city's first Muslim mayor. One man, two systems, same promise: give us control and we will take care of you. In this video we go back to what the Pilgrims actually wrote down when they tried forced sharing, what Jesus said in the parable of the…",
-          "video_id": "bVCvjyNheEk"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -911,8 +900,20 @@
     },
     "yt:mymoonstonekitchen": {
       "status": "ok",
-      "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "items": [
+        {
+          "source": "Haley Post",
+          "source_key": "yt:mymoonstonekitchen",
+          "type": "youtube",
+          "title": "Turning My Kitchen into a Holiday Cafe 🌲 5 festive drink recipes",
+          "date": "2026-12-14T19:23:08+00:00",
+          "url": "https://www.youtube.com/watch?v=U6uFy43YXWI",
+          "thumbnail": "https://i.ytimg.com/vi/U6uFy43YXWI/hqdefault.jpg",
+          "excerpt": "Join me as I turn my kitchen into a Holiday Cafe!! In this video, I’ll be sharing 5 drinks inspired by winter flavors and holiday treats—plus a bonus tea blend recipe that’s perfect for handmade holiday gifting. Enjoy!! 🌲 JOIN OUR PATREON COMMUNITY: https://www.patreon.com/c/HaleyPost 🌙 THINGS I MENTIONED IN THIS…",
+          "video_id": "U6uFy43YXWI"
+        }
+      ],
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -921,7 +922,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -930,6 +931,17 @@
     "yt:socratesinthecity": {
       "status": "ok",
       "items": [
+        {
+          "source": "Socrates in the City",
+          "source_key": "yt:socratesinthecity",
+          "type": "youtube",
+          "title": "John Lennox: Could AI Achieve Human Consciousness?",
+          "date": "2026-12-14T19:00:30+00:00",
+          "url": "https://www.youtube.com/watch?v=pmODBjrZaZ4",
+          "thumbnail": "https://i.ytimg.com/vi/pmODBjrZaZ4/hqdefault.jpg",
+          "excerpt": "Watch the full interview with Professor Lennox https://youtu.be/KIo9qL2LD90 Subscribe to Socrates in the City https://www.youtube.com/@socratesinthecity?sub_confirmation=1 Interested in attending a Socrates in the City event? Sign up for our newsletter https://socratesinthecity.com/sign-up/",
+          "video_id": "pmODBjrZaZ4"
+        },
         {
           "source": "Socrates in the City",
           "source_key": "yt:socratesinthecity",
@@ -953,7 +965,7 @@
           "video_id": "CA1PWii1748"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:52+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -985,7 +997,7 @@
           "video_id": "24X19bOBx5Y"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1006,7 +1018,7 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1159,7 +1171,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1180,7 +1192,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-14T14:55:05+00:00",
+      "last_ok": "2026-12-15T14:50:51+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
