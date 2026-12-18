@@ -277,6 +277,8 @@ a { color: inherit; }
   aspect-ratio: 16 / 9;
   background: var(--thumb);
   border-bottom: 1px solid var(--gold-700);
+  overflow: hidden;
+  isolation: isolate;
 }
 
 .play {
@@ -328,6 +330,64 @@ a { color: inherit; }
 .play:hover .play-icon,
 .play:focus-visible .play-icon {
   background: rgba(28, 18, 12, 0.5);
+}
+
+/* Thumbnail tint: settle every video thumbnail into the room's warm
+   walnut, sepia and gold palette so bright thumbnails feel calmer.
+   The image is softened and warmed, a sepia-brown layer recolours it
+   (mix-blend-mode: color), and a faint warm wash evens out the tone.
+   The overlays sit on the play button, so they disappear together with
+   the thumbnail once the video starts playing (and never cover the
+   embedded player). */
+.thumb > img,
+.play img {
+  filter: grayscale(0.8) sepia(0.5) saturate(0.85) contrast(0.9) brightness(0.9);
+  transition: filter 360ms ease;
+}
+
+.play::before,
+.play::after,
+.thumb:not(:has(.play, .embed))::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 360ms ease;
+}
+
+/* Sepia-brown colour wash in the page's thumbnail brown. */
+.play::after,
+.thumb:not(:has(.play, .embed))::after {
+  background: #5a3d26;
+  mix-blend-mode: color;
+  opacity: 0.7;
+}
+
+/* Faint gold-to-walnut wash to soften highlights and edges. */
+.play::before {
+  background: linear-gradient(180deg, rgba(201, 169, 97, 0.10), rgba(42, 27, 18, 0.22));
+}
+
+.play-icon { z-index: 2; }
+
+/* Hover / keyboard focus: a gentle lift, a little clearer and warmer,
+   but still tinted rather than back to full colour. */
+.play:hover img,
+.play:focus-visible img,
+.thumb:hover > img {
+  filter: grayscale(0.55) sepia(0.38) saturate(0.95) contrast(0.94) brightness(0.97);
+}
+
+.play:hover::after,
+.play:focus-visible::after,
+.thumb:hover:not(:has(.play))::after {
+  opacity: 0.5;
+}
+
+.play:hover::before,
+.play:focus-visible::before {
+  opacity: 0.6;
 }
 
 .card-body {
@@ -655,4 +715,9 @@ a { color: inherit; }
   html { scroll-behavior: auto; }
   .play:hover .play-icon,
   .play:focus-visible .play-icon { background: rgba(28, 18, 12, 0.55); }
+  .thumb > img,
+  .play img,
+  .play::before,
+  .play::after,
+  .thumb:not(:has(.play, .embed))::after { transition: none; }
 }
