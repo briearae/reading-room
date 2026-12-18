@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-18T00:42:31+00:00",
-  "refreshed_at_mt": "Dec 17, 2026, 5:42 PM MST",
+  "refreshed_at": "2026-12-18T13:49:23+00:00",
+  "refreshed_at_mt": "Dec 18, 2026, 6:49 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -11,7 +11,6 @@
     "24X19bOBx5Y": false,
     "377sFNEYZdk": true,
     "5cKKRss_lwI": false,
-    "5hnEcuhIYoY": false,
     "6JDsHqRKfUw": false,
     "7Em5qyZ1kWo": false,
     "7GlXYVg3Z6k": true,
@@ -37,11 +36,11 @@
     "H4TKZq5nbpI": true,
     "Hj1EB9zEuK8": false,
     "Hj8cjQFXkQ0": false,
-    "IFkEv5d7Qn8": false,
     "IQti2ZUQf3E": true,
     "JyoGKWhBPh0": false,
     "L55jQSun2Kk": false,
     "L98PGqmZ7oM": false,
+    "MITLYfNQ7yE": false,
     "MnILv-7qDNI": false,
     "N7S085rF9oE": true,
     "NERGs6h6_3Y": false,
@@ -74,9 +73,7 @@
     "ZWrnZMeMdF4": false,
     "_SRmfanmY0M": true,
     "ampBH-e5kgc": false,
-    "bVCvjyNheEk": false,
     "bVLkJOE_xhU": false,
-    "c4qD-NHSBqk": false,
     "cuCA3VhY5BI": true,
     "cy3JGIr2Jd4": true,
     "d0AGNZO0qyI": true,
@@ -182,7 +179,7 @@
           "video_id": "VK0_URBDa-0"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -225,7 +222,7 @@
           "video_id": "EGsUuYKUKYM"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -246,7 +243,7 @@
           "video_id": "ZWrnZMeMdF4"
         }
       ],
-      "last_ok": "2026-12-18T00:42:25+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -255,7 +252,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:25+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -304,20 +301,9 @@
           "thumbnail": "https://i.ytimg.com/vi/X-nwA-qZkt8/hqdefault.jpg",
           "excerpt": "When was the last time you brainstormed about something important using paper and pencil? This used to be a ubiquitous activity, but now more and more people outsource such conversations to LLM-powered chatbots. In this episode, Cal explains why this is a problem, arguing that paper combined with the human brain and…",
           "video_id": "X-nwA-qZkt8"
-        },
-        {
-          "source": "Cal Newport",
-          "source_key": "yt:calnewportmedia",
-          "type": "youtube",
-          "title": "This Movie is a Middle Finger to the AI Bros",
-          "date": "2026-12-04T11:00:15+00:00",
-          "url": "https://www.youtube.com/watch?v=S2dbWxw8MvA",
-          "thumbnail": "https://i.ytimg.com/vi/S2dbWxw8MvA/hqdefault.jpg",
-          "excerpt": "The new movie “Wildwood” is not only a visual masterpiece, but a reminder about all that AI leaders like Dario Amodei want to take from us, and why we shouldn’t simply acquiesce. More from Cal Download Cal’s FREE guide to cultivating a deeper life: calnewport.com/ideas Learn more about Cal’s books…",
-          "video_id": "S2dbWxw8MvA"
         }
       ],
-      "last_ok": "2026-12-18T00:42:25+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -382,7 +368,7 @@
           "video_id": "Uimw-P1j_4I"
         }
       ],
-      "last_ok": "2026-12-18T00:42:25+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -447,7 +433,7 @@
           "video_id": "jylOaIC6EEI"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -490,7 +476,7 @@
           "video_id": "nipCwTftquc"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -499,7 +485,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:25+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -508,7 +494,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:25+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -573,7 +559,7 @@
           "video_id": "yEew9kPEVTs"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -582,6 +568,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "Where Were The Magnetic Poles?",
+          "date": "2026-12-18T12:36:29+00:00",
+          "url": "https://www.youtube.com/watch?v=MITLYfNQ7yE",
+          "thumbnail": "https://i.ytimg.com/vi/MITLYfNQ7yE/hqdefault.jpg",
+          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest…",
+          "video_id": "MITLYfNQ7yE"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -625,20 +622,9 @@
           "thumbnail": "https://i.ytimg.com/vi/fFiRfVRSF2Y/hqdefault.jpg",
           "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews Century of Super Aurora in 3 Years: https://zenodo.org/records/25162298 STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF…",
           "video_id": "fFiRfVRSF2Y"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Micronova Science, Solar Forcing, Huge Filament | S0 News Dec.13.2026",
-          "date": "2026-12-13T12:34:56+00:00",
-          "url": "https://www.youtube.com/watch?v=prMWgyXqbOU",
-          "thumbnail": "https://i.ytimg.com/vi/prMWgyXqbOU/hqdefault.jpg",
-          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest…",
-          "video_id": "prMWgyXqbOU"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -647,7 +633,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -712,7 +698,7 @@
           "video_id": "eWD9bxaEJjY"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -744,7 +730,7 @@
           "video_id": "Y129I8xMPGc"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -753,7 +739,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -762,7 +748,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -771,7 +757,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -836,7 +822,7 @@
           "video_id": "-n8lVNxJaXM"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -857,7 +843,7 @@
           "video_id": "9IdApc6wxaw"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -922,7 +908,7 @@
           "video_id": "9XWx59sMmFo"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -943,7 +929,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -952,7 +938,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -995,7 +981,7 @@
           "video_id": "ho_0YB8IXCo"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -1027,7 +1013,7 @@
           "video_id": "24X19bOBx5Y"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1059,7 +1045,7 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1256,7 +1242,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-18T00:42:26+00:00",
+      "last_ok": "2026-12-18T13:49:19+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1277,7 +1263,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-18T00:42:27+00:00",
+      "last_ok": "2026-12-18T13:49:18+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
