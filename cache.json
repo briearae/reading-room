@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-17T13:54:31+00:00",
-  "refreshed_at_mt": "Dec 17, 2026, 6:54 AM MST",
+  "refreshed_at": "2026-12-18T00:10:32+00:00",
+  "refreshed_at_mt": "Dec 17, 2026, 5:10 PM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -9,14 +9,13 @@
     "0y_Lzs-cosw": false,
     "1ghJHPZ1Ebc": false,
     "24X19bOBx5Y": false,
-    "24wsrt4dCl4": true,
     "377sFNEYZdk": true,
+    "5cKKRss_lwI": false,
     "5hnEcuhIYoY": false,
     "6JDsHqRKfUw": false,
     "7Em5qyZ1kWo": false,
     "7GlXYVg3Z6k": true,
     "7YtyI_nqKPg": false,
-    "7yxVEVfFgWY": false,
     "8GlCMbSznUE": false,
     "8Q_mC9Scimw": true,
     "8YtSy-Bnhbw": false,
@@ -32,7 +31,6 @@
     "E37xudXNWb0": true,
     "EGsUuYKUKYM": false,
     "ERYBvKdEPj4": true,
-    "EUUeq0pvYxY": true,
     "FDbetk-begc": false,
     "GCeypE4s0BI": true,
     "GkaU-Le1aBI": true,
@@ -47,6 +45,7 @@
     "L98PGqmZ7oM": false,
     "MnILv-7qDNI": false,
     "N7S085rF9oE": true,
+    "NERGs6h6_3Y": false,
     "NpeHS16AXMA": true,
     "OIYXkEPrMP4": true,
     "Os-zY5qGnok": true,
@@ -61,17 +60,16 @@
     "Uimw-P1j_4I": false,
     "VK0_URBDa-0": false,
     "VVKfIoIUDms": false,
+    "WD6OVxLrrP8": true,
     "WEGjK2FS89Q": true,
     "Ws7PPuc7tQo": false,
     "X-nwA-qZkt8": false,
     "XSRA0f_qMWk": false,
-    "XZS15FhZaW4": true,
     "Xj3U5Yh4saw": true,
     "Xvp6dw6vFzQ": true,
     "XxMciuJhpcQ": false,
     "Y129I8xMPGc": false,
     "YCLC3dWOD0c": true,
-    "YI3pgfWGf9Q": true,
     "YVulYb17khY": true,
     "ZWrnZMeMdF4": false,
     "_SRmfanmY0M": true,
@@ -80,8 +78,10 @@
     "bVLkJOE_xhU": false,
     "c4qD-NHSBqk": false,
     "cuCA3VhY5BI": true,
+    "cy3JGIr2Jd4": true,
     "d0AGNZO0qyI": true,
     "d4q3W5zEgqY": true,
+    "dWD3jA_0lCI": true,
     "dpEPpgrYAGU": true,
     "eAZDadU_AgM": true,
     "eWD9bxaEJjY": false,
@@ -91,25 +91,26 @@
     "g3pqUvCVf8E": true,
     "gO9Beoa7yOk": true,
     "gqRJa_xLNyU": false,
+    "hcA8z8jy4qY": true,
     "ho_0YB8IXCo": false,
     "hrrm4_qV3V4": false,
     "iBmCiEZahR8": false,
+    "jCD363f8yvk": true,
     "jVo9n6r7028": true,
     "jjOjkUOIY-0": false,
     "jrl0uJlFsDo": false,
     "jylOaIC6EEI": false,
-    "k7mACNQfC7g": true,
     "kmMHWENq4j4": true,
     "lQ7w23Y6zU0": false,
     "lZOtNtF907M": false,
     "lZfFCUhCiak": false,
     "lz_S5FecgFU": false,
+    "mYDMkxrelOk": false,
     "nPLuOOg4laU": false,
     "nipCwTftquc": false,
-    "oDZfPL_cbVY": true,
     "oStNQSZTZis": true,
-    "pCP1-o7QMzA": true,
     "pWMC1Nd1oAo": false,
+    "pbfMP_Rvd6Q": false,
     "pjFZDcuvlbo": false,
     "pmODBjrZaZ4": false,
     "prMWgyXqbOU": false,
@@ -124,10 +125,10 @@
     "uNVsdXQ7eeM": true,
     "uQ9bfWxvsQ8": false,
     "v3TJK8bSAdU": true,
+    "wLTlYWRYs4s": false,
     "xAL_3ZubT6Q": false,
     "xdmyig8UChM": false,
     "yEew9kPEVTs": false,
-    "yKe1vbiJcJ8": true,
     "yTAw0n7e9xs": false,
     "ybKm1dX-jGg": false,
     "z-khGQmgh6o": false
@@ -136,6 +137,17 @@
     "yt:theconfessionalspodcast": {
       "status": "ok",
       "items": [
+        {
+          "source": "The Confessionals",
+          "source_key": "yt:theconfessionalspodcast",
+          "type": "youtube",
+          "title": "UFO Drop 9, AI Says The Moon Landing Was Fake & Kanye Kneels to a 10-Foot Idol | Slingshot Nation",
+          "date": "2026-12-17T19:36:15+00:00",
+          "url": "https://www.youtube.com/watch?v=wLTlYWRYs4s",
+          "thumbnail": "https://i.ytimg.com/vi/wLTlYWRYs4s/hqdefault.jpg",
+          "excerpt": "In 1952, a two-star Air Force general stood in front of the Washington press corps and admitted he couldn't explain what pilots and radar crews were seeing over the nation's capital. Today on Slingshot Nation, we dig into Government UFO Drop 9: the newly released Samford press conference audio, the raw 1952 D.C. case…",
+          "video_id": "wLTlYWRYs4s"
+        },
         {
           "source": "The Confessionals",
           "source_key": "yt:theconfessionalspodcast",
@@ -170,7 +182,7 @@
           "video_id": "VK0_URBDa-0"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -213,7 +225,7 @@
           "video_id": "5hnEcuhIYoY"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -234,7 +246,7 @@
           "video_id": "ZWrnZMeMdF4"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -243,7 +255,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -305,7 +317,7 @@
           "video_id": "S2dbWxw8MvA"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -370,7 +382,7 @@
           "video_id": "Uimw-P1j_4I"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -379,6 +391,17 @@
     "yt:jenniferrowley": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jennifer Rowley",
+          "source_key": "yt:jenniferrowley",
+          "type": "youtube",
+          "title": "The Secret to Better High Notes? - Jennifer Rowley, soprano",
+          "date": "2026-12-17T14:42:14+00:00",
+          "url": "https://www.youtube.com/watch?v=5cKKRss_lwI",
+          "thumbnail": "https://i.ytimg.com/vi/5cKKRss_lwI/hqdefault.jpg",
+          "excerpt": "Who says pelvic floor connection is just for sopranos?! 😂 ALL voice types need to coordinate their instruments with a connection to that deep core support and an anchored larynx. Watch baritone, Dante Mireles and I get together for a masterclass at Aria Bootcamp this past summer. And wait until you hear the connection…",
+          "video_id": "5cKKRss_lwI"
+        },
         {
           "source": "Jennifer Rowley",
           "source_key": "yt:jenniferrowley",
@@ -422,20 +445,9 @@
           "thumbnail": "https://i.ytimg.com/vi/jylOaIC6EEI/hqdefault.jpg",
           "excerpt": "Using squats to help singers connect to the deep core?! Absolutely! Just ask young mezzo-soprano, likely soprano, Liv Moya! She and Jennifer Rowley get together for a masterclass at Texoma NATS to work on Non più mesta from Rossini’s La Cenerentola! Thank you for the love on the short - now here’s the whole session!…",
           "video_id": "jylOaIC6EEI"
-        },
-        {
-          "source": "Jennifer Rowley",
-          "source_key": "yt:jenniferrowley",
-          "type": "youtube",
-          "title": "Try THIS to connect your support! - Jennifer Rowley, soprano",
-          "date": "2026-12-04T14:31:45+00:00",
-          "url": "https://www.youtube.com/watch?v=UVOLV5ghbYA",
-          "thumbnail": "https://i.ytimg.com/vi/UVOLV5ghbYA/hqdefault.jpg",
-          "excerpt": "What if a simple training tool could get you so connected to your support, that it frees your sound and even allows you to better access the character? Mezzo-soprano Gyobin Park and Jennifer Rowley get together for a masterclass at the Korean Nation Opera Studio to work on Carmen’s Habanera! Thank you for the love on…",
-          "video_id": "UVOLV5ghbYA"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -444,6 +456,17 @@
     "yt:lady.of.the.library": {
       "status": "ok",
       "items": [
+        {
+          "source": "Lady of the Library",
+          "source_key": "yt:lady.of.the.library",
+          "type": "youtube",
+          "title": "Plan Your Intellectual Life for 2027",
+          "date": "2026-12-17T17:00:37+00:00",
+          "url": "https://www.youtube.com/watch?v=mYDMkxrelOk",
+          "thumbnail": "https://i.ytimg.com/vi/mYDMkxrelOk/hqdefault.jpg",
+          "excerpt": "Head to https://squarespace.com/ladyofthelibrary to save 10% off your first purchase of a website or domain using code LADYOFTHELIBRARY What would your ideal intellectual life look like next year? Do you want to read more widely, explore unfamiliar subjects, develop your own ideas, and build a life that revolves…",
+          "video_id": "mYDMkxrelOk"
+        },
         {
           "source": "Lady of the Library",
           "source_key": "yt:lady.of.the.library",
@@ -467,7 +490,7 @@
           "video_id": "nipCwTftquc"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -476,7 +499,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -485,7 +508,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -550,7 +573,7 @@
           "video_id": "yEew9kPEVTs"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -615,7 +638,7 @@
           "video_id": "prMWgyXqbOU"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -624,7 +647,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:30+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -689,7 +712,7 @@
           "video_id": "eWD9bxaEJjY"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -721,7 +744,7 @@
           "video_id": "Y129I8xMPGc"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -730,7 +753,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -739,7 +762,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -748,7 +771,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -813,7 +836,7 @@
           "video_id": "-n8lVNxJaXM"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -845,7 +868,7 @@
           "video_id": "IFkEv5d7Qn8"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -910,7 +933,7 @@
           "video_id": "9XWx59sMmFo"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -931,7 +954,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:31+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -940,7 +963,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -949,6 +972,17 @@
     "yt:socratesinthecity": {
       "status": "ok",
       "items": [
+        {
+          "source": "Socrates in the City",
+          "source_key": "yt:socratesinthecity",
+          "type": "youtube",
+          "title": "The Communist Strategy to Take Over the West | James Lindsay",
+          "date": "2026-12-17T19:57:38+00:00",
+          "url": "https://www.youtube.com/watch?v=NERGs6h6_3Y",
+          "thumbnail": "https://i.ytimg.com/vi/NERGs6h6_3Y/hqdefault.jpg",
+          "excerpt": "Subscribe to Socrates in the City https://www.youtube.com/@socratesinthecity?sub_confirmation=1 Interested in attending a Socrates in the City event? Sign up for our newsletter https://socratesinthecity.com/sign-up/ What happens when an ideology becomes more than a political theory and begins to take on the qualities…",
+          "video_id": "NERGs6h6_3Y"
+        },
         {
           "source": "Socrates in the City",
           "source_key": "yt:socratesinthecity",
@@ -970,20 +1004,9 @@
           "thumbnail": "https://i.ytimg.com/vi/ho_0YB8IXCo/hqdefault.jpg",
           "excerpt": "Subscribe to Socrates in the City https://www.youtube.com/@socratesinthecity?sub_confirmation=1 Interested in attending a Socrates in the City event? Sign up for our newsletter https://socratesinthecity.com/sign-up/ In an era of declining birth rates and growing uncertainty about the future of family life, what does…",
           "video_id": "ho_0YB8IXCo"
-        },
-        {
-          "source": "Socrates in the City",
-          "source_key": "yt:socratesinthecity",
-          "type": "youtube",
-          "title": "Henry Knox and the Grit That Built America",
-          "date": "2026-12-03T17:03:55+00:00",
-          "url": "https://www.youtube.com/watch?v=CA1PWii1748",
-          "thumbnail": "https://i.ytimg.com/vi/CA1PWii1748/hqdefault.jpg",
-          "excerpt": "Subscribe to Socrates in the City https://www.youtube.com/@socratesinthecity?sub_confirmation=1 Interested in attending a Socrates in the City event? Sign up for our newsletter https://socratesinthecity.com/sign-up/ In this episode of Socrates in the City's The Revolution, host Eric Metaxas is joined by author William…",
-          "video_id": "CA1PWii1748"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -1015,7 +1038,7 @@
           "video_id": "24X19bOBx5Y"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1028,7 +1051,18 @@
           "source": "Nathan Reynolds (The Linen Railroad)",
           "source_key": "yt:nathanreynolds",
           "type": "youtube",
-          "title": "Why You've Got No Bullets! (In The War of The Ages)",
+          "title": "Nathan Breaks His 21 Day Fast",
+          "date": "2026-12-17T17:59:18+00:00",
+          "url": "https://www.youtube.com/watch?v=pbfMP_Rvd6Q",
+          "thumbnail": "https://i.ytimg.com/vi/pbfMP_Rvd6Q/hqdefault.jpg",
+          "excerpt": "Come along as Nathan Breaks his 21 Day fast from food with a fried egg. For the FULL LENGTH Video about fasting check out his recent video \"Why You've Got No Bullets! (Fast or Die)\" https://youtu.be/DsSuRVFIMIc?is=haTsDq93mxEu6kms Epidemic sound credits MUSIC CREDITS: ROYALTY FREE MUSIC HIDDEN FIELDS/CLARENCE…",
+          "video_id": "pbfMP_Rvd6Q"
+        },
+        {
+          "source": "Nathan Reynolds (The Linen Railroad)",
+          "source_key": "yt:nathanreynolds",
+          "type": "youtube",
+          "title": "Why You've Got No Bullets! (Fast or Die)",
           "date": "2026-12-14T02:00:06+00:00",
           "url": "https://www.youtube.com/watch?v=DsSuRVFIMIc",
           "thumbnail": "https://i.ytimg.com/vi/DsSuRVFIMIc/hqdefault.jpg",
@@ -1036,26 +1070,113 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
       "handle": "nathanreynolds"
     },
     "ss:thehilarylayne": {
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "items": [],
-      "last_ok": "2026-12-09T00:02:40+00:00",
-      "stale": true,
+      "status": "ok",
+      "items": [
+        {
+          "source": "thehilarylayne",
+          "source_key": "ss:thehilarylayne",
+          "type": "substack",
+          "title": "Ugliness Is Oppression - The Deliberate Destruction of Beauty",
+          "date": "2026-12-17T03:52:32+00:00",
+          "url": "https://www.hilarylayne.com/p/ugliness-is-oppression-the-deliberate-df9",
+          "thumbnail": null,
+          "excerpt": "Anyone can see that beauty has become “problematic”, and that it’s quickly disappearing from all aspects of society: art, stories, characters, architecture, actors and actresses, clothing, etc.",
+          "video_id": null
+        },
+        {
+          "source": "thehilarylayne",
+          "source_key": "ss:thehilarylayne",
+          "type": "substack",
+          "title": "The Dystopian Novel No One Remembers",
+          "date": "2026-12-17T03:45:21+00:00",
+          "url": "https://www.hilarylayne.com/p/the-dystopian-novel-no-one-remembers-dcf",
+          "thumbnail": null,
+          "excerpt": "We all know about Orwell’s dystopian masterwork 1984, but there’s a forgotten dystopian novel that adds a great deal to the discussion.",
+          "video_id": null
+        },
+        {
+          "source": "thehilarylayne",
+          "source_key": "ss:thehilarylayne",
+          "type": "substack",
+          "title": "Men Should Not Be Raised By Women - Mishima, Fight Club, and Fatherless Society",
+          "date": "2026-12-16T02:18:59+00:00",
+          "url": "https://www.hilarylayne.com/p/men-should-not-be-raised-by-women-354",
+          "thumbnail": null,
+          "excerpt": "The fruits of three generations of fatherlessness (or as Fight Club said, of “men raised by women”) are visible today to anyone willing to look.",
+          "video_id": null
+        },
+        {
+          "source": "thehilarylayne",
+          "source_key": "ss:thehilarylayne",
+          "type": "substack",
+          "title": "The Book That Predicted the Destruction of Society – Analyzing The Catcher In the Rye",
+          "date": "2026-12-16T02:14:25+00:00",
+          "url": "https://www.hilarylayne.com/p/the-book-that-predicted-the-destruction-253",
+          "thumbnail": null,
+          "excerpt": "The Catcher In the Rye is one of the most divisive books in the American canon of literature.",
+          "video_id": null
+        },
+        {
+          "source": "thehilarylayne",
+          "source_key": "ss:thehilarylayne",
+          "type": "substack",
+          "title": "Your Brain On Fiction - How the Content You Consume Changes You",
+          "date": "2026-12-15T02:56:49+00:00",
+          "url": "https://www.hilarylayne.com/p/your-brain-on-fiction-how-the-content-59e",
+          "thumbnail": null,
+          "excerpt": "If you’re interested in joining my book club, you can find more information here. I hope you can join us!",
+          "video_id": null
+        }
+      ],
+      "last_ok": "2026-12-18T00:10:32+00:00",
+      "error": null,
       "title": "thehilarylayne",
       "kind": "substack",
       "handle": "thehilarylayne"
     },
     "ss:culturist": {
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "status": "ok",
       "items": [
+        {
+          "source": "culturist",
+          "source_key": "ss:culturist",
+          "type": "substack",
+          "title": "The Only Revolution That Lasts...",
+          "date": "2026-12-15T17:02:15+00:00",
+          "url": "https://www.theculturist.io/p/the-only-revolution-that-lasts",
+          "thumbnail": null,
+          "excerpt": "The Everlasting Man, Week 4",
+          "video_id": null
+        },
+        {
+          "source": "culturist",
+          "source_key": "ss:culturist",
+          "type": "substack",
+          "title": "Can Love Lead You to Evil?",
+          "date": "2026-12-12T15:43:31+00:00",
+          "url": "https://www.theculturist.io/p/can-love-lead-you-to-evil",
+          "thumbnail": null,
+          "excerpt": "St. Augustine & Agatha Christie on ordered love",
+          "video_id": null
+        },
+        {
+          "source": "culturist",
+          "source_key": "ss:culturist",
+          "type": "substack",
+          "title": "Why Your Soul Needs Hierarchy",
+          "date": "2026-12-09T15:43:31+00:00",
+          "url": "https://www.theculturist.io/p/why-your-soul-needs-hierarchy",
+          "thumbnail": null,
+          "excerpt": "The ancient world saw order as the foundation of freedom",
+          "video_id": null
+        },
         {
           "source": "culturist",
           "source_key": "ss:culturist",
@@ -1079,8 +1200,8 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-09T00:02:40+00:00",
-      "stale": true,
+      "last_ok": "2026-12-18T00:10:32+00:00",
+      "error": null,
       "title": "culturist",
       "kind": "substack",
       "handle": "culturist"
@@ -1144,7 +1265,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-17T13:54:26+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1165,16 +1286,26 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-17T13:54:27+00:00",
+      "last_ok": "2026-12-18T00:10:32+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
       "handle": "alilybit"
     },
     "ss:paulkingsnorth": {
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "status": "ok",
       "items": [
+        {
+          "source": "The Abbey of Misrule",
+          "source_key": "ss:paulkingsnorth",
+          "type": "substack",
+          "title": "The Advent Salon",
+          "date": "2026-12-13T11:34:47+00:00",
+          "url": "https://paulkingsnorth.substack.com/p/the-advent-salon-932",
+          "thumbnail": null,
+          "excerpt": "Have a happy, human Christmas!",
+          "video_id": null
+        },
         {
           "source": "The Abbey of Misrule",
           "source_key": "ss:paulkingsnorth",
@@ -1187,8 +1318,8 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-09T00:02:40+00:00",
-      "stale": true,
+      "last_ok": "2026-12-18T00:10:32+00:00",
+      "error": null,
       "title": "The Abbey of Misrule",
       "kind": "substack",
       "handle": "paulkingsnorth"
