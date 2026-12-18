@@ -381,12 +381,21 @@ def video_card(item, featured=False):
         button = '<img src="%s" alt="" loading="%s" decoding="async">' % (esc(item.get("thumbnail") or ""), loading)
     link = external(item.get("url") or "https://www.youtube.com/", "Watch on YouTube →")
     cls = "video-card featured" if featured else "video-card"
+    footer = link
+    if not featured:
+        anchor += ' data-video-id="%s"' % esc(vid)
+        if vid:
+            footer = (
+                '<div class="card-foot">%s'
+                '<button type="button" class="hide-video" data-hide-video="%s" aria-label="%s">Hide</button>'
+                '</div>'
+            ) % (link, esc(vid), esc("Hide " + title))
     return (
         '<article class="%s"%s>'
         '<div class="thumb">%s</div>'
         '<div class="card-body"><p class="kicker">%s</p><h3>%s</h3>'
         '<p class="when">%s</p>%s</div></article>'
-    ) % (cls, anchor, button, esc(kicker), esc(title), esc(fmt_date(item["date"])), link)
+    ) % (cls, anchor, button, esc(kicker), esc(title), esc(fmt_date(item["date"])), footer)
 
 
 def essay_card(item, anchor):
@@ -425,6 +434,35 @@ def social_card(entry):
         '<p class="handle">@%s</p><hr class="hairline">'
         '<p class="social-note">%s</p><p class="when">Profile link only</p>%s</article>'
     ) % (esc(kicker), esc(entry.get("title") or entry.get("handle")), esc(entry.get("handle")), esc(blurb), external(entry.get("profile_url") or "#", label))
+
+
+NOTEBOOK_HTML = """<div class="notebook" id="notebook-app">
+        <noscript><p class="empty notebook-noscript">The notebook needs JavaScript to save your writing in this browser.</p></noscript>
+        <aside class="nb-index" aria-label="Notebook entries">
+          <div class="nb-index-head">
+            <p class="kicker">Entries</p>
+            <button type="button" class="nb-link nb-new" id="nb-new">+ New entry</button>
+          </div>
+          <ol class="nb-list" id="nb-list"></ol>
+        </aside>
+        <div class="nb-page">
+          <div class="nb-page-head">
+            <label class="sr-only" for="nb-title">Entry title</label>
+            <input class="nb-title" id="nb-title" type="text" maxlength="160" autocomplete="off" spellcheck="true" placeholder="Untitled entry">
+            <p class="nb-date" id="nb-date"></p>
+          </div>
+          <label class="sr-only" for="nb-text">Notebook page</label>
+          <textarea class="nb-text" id="nb-text" rows="14" spellcheck="true" placeholder="Begin writing\u2026"></textarea>
+          <div class="nb-foot">
+            <p class="nb-status" id="nb-status" aria-live="polite">Saved locally in this browser.</p>
+            <div class="nb-tools">
+              <button type="button" class="nb-link" id="nb-copy">Copy</button>
+              <button type="button" class="nb-link" id="nb-download">Download .md</button>
+              <button type="button" class="nb-link nb-delete" id="nb-delete">Delete entry</button>
+            </div>
+          </div>
+        </div>
+      </div>"""
 
 
 def section_head(eyebrow, title, description, title_id):
@@ -478,7 +516,8 @@ def render(sources, cache):
         new_parts.append('<p class="empty">Nothing new in the last %d days.</p>' % DAYS)
 
     youtube_body = (
-        '<div class="cards videos">' + "".join(video_html) + "</div>"
+        '<div class="cards videos" data-rows="3">' + "".join(video_html) + "</div>"
+        '<p class="yt-status" id="yt-status" aria-live="polite"></p>'
         if video_html
         else '<p class="empty">No new videos in the last %d days.</p>' % DAYS
     )
@@ -543,6 +582,7 @@ def render(sources, cache):
       <a href="#youtube">YouTube</a>
       <a href="#substack">Substack</a>
       <a href="#socials">Socials</a>
+      <a href="#notebook">Notebook</a>
     </nav>
   </div>
 </header>
@@ -582,6 +622,12 @@ def render(sources, cache):
       __SO_BODY__
     </div>
   </section>
+  <section class="band band-dark" id="notebook" aria-labelledby="notebook-title">
+    <div class="wrap">
+      __NB_HEAD__
+      __NB_BODY__
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -597,6 +643,7 @@ def render(sources, cache):
           <li><a href="#youtube">YouTube</a></li>
           <li><a href="#substack">Substack</a></li>
           <li><a href="#socials">Socials</a></li>
+          <li><a href="#notebook">Notebook</a></li>
         </ul>
       </nav>
       <div class="sources">
@@ -646,6 +693,13 @@ def render(sources, cache):
             "socials-title",
         ),
         "__SO_BODY__": social_body,
+        "__NB_HEAD__": section_head(
+            "V · The writing desk",
+            "Notebook",
+            "An open notebook for thoughts, quotes and notes while you watch and read. It saves itself as you write.",
+            "notebook-title",
+        ),
+        "__NB_BODY__": NOTEBOOK_HTML,
         "__YT_FOOTER__": esc(youtube_footer(sources)),
         "__SS_FOOTER__": esc(substack_names),
         "__X_FOOTER__": esc(x_handles),
