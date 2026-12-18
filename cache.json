@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-18T00:10:32+00:00",
-  "refreshed_at_mt": "Dec 17, 2026, 5:10 PM MST",
+  "refreshed_at": "2026-12-18T00:42:31+00:00",
+  "refreshed_at_mt": "Dec 17, 2026, 5:42 PM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -24,7 +24,6 @@
     "9XWx59sMmFo": false,
     "AMghaWLptvw": true,
     "BOuK9E4JjDg": false,
-    "CA1PWii1748": false,
     "CZElhP0xkfM": false,
     "DLVaXZh0Pvc": false,
     "DsSuRVFIMIc": false,
@@ -49,6 +48,7 @@
     "NpeHS16AXMA": true,
     "OIYXkEPrMP4": true,
     "Os-zY5qGnok": true,
+    "PM9WnIoBUDk": false,
     "PfvLJFOiG7M": true,
     "QVG-uJnJ34I": false,
     "RcIsooGZTHw": true,
@@ -182,7 +182,7 @@
           "video_id": "VK0_URBDa-0"
         }
       ],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -191,6 +191,17 @@
     "yt:occultsymbolism": {
       "status": "ok",
       "items": [
+        {
+          "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
+          "source_key": "yt:occultsymbolism",
+          "type": "youtube",
+          "title": "2026 Wrap Up Show: Predictions, Top Conspiracy & Pop Culture, Best & Worst Films, Celeb Deaths",
+          "date": "2026-12-18T00:11:02+00:00",
+          "url": "https://www.youtube.com/watch?v=PM9WnIoBUDk",
+          "thumbnail": "https://i.ytimg.com/vi/PM9WnIoBUDk/hqdefault.jpg",
+          "excerpt": "On today’s episode of the Occult Symbolism and Pop Culture with Isaac Weishaupt podcast we have the much anticipated annual wrap up show for 2026! Today we’re going to recap some of the biggest pop culture and conspiracy moments of the year- some personal highs and lows, best films, and the highly anticipated results…",
+          "video_id": "PM9WnIoBUDk"
+        },
         {
           "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
           "source_key": "yt:occultsymbolism",
@@ -212,20 +223,9 @@
           "thumbnail": "https://i.ytimg.com/vi/EGsUuYKUKYM/hqdefault.jpg",
           "excerpt": "https://www.patreon.com/illuminatiwatcher/posts/tupac-tapes-fbi-177758056?pr=true (*Unlock full 1 hr 20 min episode- plus hundreds of other bonus episodes, ad-free with early access!) On today's episode of the Occult Symbolism and Pop Culture with Isaac Weishaupt podcast we’ve got the December BONUS episode for the…",
           "video_id": "EGsUuYKUKYM"
-        },
-        {
-          "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
-          "source_key": "yt:occultsymbolism",
-          "type": "youtube",
-          "title": "CARRIE Explained: MKULTRA, Witchcraft and the Alchemy of Red King & White Queen!",
-          "date": "2026-12-07T23:00:29+00:00",
-          "url": "https://www.youtube.com/watch?v=5hnEcuhIYoY",
-          "thumbnail": "https://i.ytimg.com/vi/5hnEcuhIYoY/hqdefault.jpg",
-          "excerpt": "https://www.patreon.com/illuminatiwatcher/posts/carrie-explained-177441265?pr=true (*go ad-free early access with 100s of bonus monthly shows!) YouTube unlocks 12/7 6pm EST (*except for YT Members Arnold and higher who have early access) On today's episode of the Occult Symbolism and Pop Culture with Isaac Weishaupt…",
-          "video_id": "5hnEcuhIYoY"
         }
       ],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -246,7 +246,7 @@
           "video_id": "ZWrnZMeMdF4"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:25+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -255,7 +255,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:25+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -317,7 +317,7 @@
           "video_id": "S2dbWxw8MvA"
         }
       ],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:25+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -382,7 +382,7 @@
           "video_id": "Uimw-P1j_4I"
         }
       ],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:25+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -447,7 +447,7 @@
           "video_id": "jylOaIC6EEI"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -490,7 +490,7 @@
           "video_id": "nipCwTftquc"
         }
       ],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -499,7 +499,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:25+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -508,7 +508,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:25+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -573,7 +573,7 @@
           "video_id": "yEew9kPEVTs"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -638,7 +638,7 @@
           "video_id": "prMWgyXqbOU"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -647,7 +647,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:30+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -712,7 +712,7 @@
           "video_id": "eWD9bxaEJjY"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -744,7 +744,7 @@
           "video_id": "Y129I8xMPGc"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -753,7 +753,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -762,7 +762,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -771,7 +771,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -836,7 +836,7 @@
           "video_id": "-n8lVNxJaXM"
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -855,20 +855,9 @@
           "thumbnail": "https://i.ytimg.com/vi/9IdApc6wxaw/hqdefault.jpg",
           "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
           "video_id": "9IdApc6wxaw"
-        },
-        {
-          "source": "Storm Chaser Brandon Copic",
-          "source_key": "yt:brandoncopicwx",
-          "type": "youtube",
-          "title": "TX/LA Enhanced Risk - Live Stream Archive",
-          "date": "2026-12-04T00:26:16+00:00",
-          "url": "https://www.youtube.com/watch?v=IFkEv5d7Qn8",
-          "thumbnail": "https://i.ytimg.com/vi/IFkEv5d7Qn8/hqdefault.jpg",
-          "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
-          "video_id": "IFkEv5d7Qn8"
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -933,7 +922,7 @@
           "video_id": "9XWx59sMmFo"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -954,7 +943,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-18T00:10:31+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -963,7 +952,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -1006,7 +995,7 @@
           "video_id": "ho_0YB8IXCo"
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -1038,7 +1027,7 @@
           "video_id": "24X19bOBx5Y"
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1070,14 +1059,15 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
       "handle": "nathanreynolds"
     },
     "ss:thehilarylayne": {
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "items": [
         {
           "source": "thehilarylayne",
@@ -1136,13 +1126,14 @@
         }
       ],
       "last_ok": "2026-12-18T00:10:32+00:00",
-      "error": null,
+      "stale": true,
       "title": "thehilarylayne",
       "kind": "substack",
       "handle": "thehilarylayne"
     },
     "ss:culturist": {
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "items": [
         {
           "source": "culturist",
@@ -1201,7 +1192,7 @@
         }
       ],
       "last_ok": "2026-12-18T00:10:32+00:00",
-      "error": null,
+      "stale": true,
       "title": "culturist",
       "kind": "substack",
       "handle": "culturist"
@@ -1265,7 +1256,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:26+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1286,14 +1277,15 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-18T00:10:32+00:00",
+      "last_ok": "2026-12-18T00:42:27+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
       "handle": "alilybit"
     },
     "ss:paulkingsnorth": {
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "items": [
         {
           "source": "The Abbey of Misrule",
@@ -1319,7 +1311,7 @@
         }
       ],
       "last_ok": "2026-12-18T00:10:32+00:00",
-      "error": null,
+      "stale": true,
       "title": "The Abbey of Misrule",
       "kind": "substack",
       "handle": "paulkingsnorth"
