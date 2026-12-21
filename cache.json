@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-20T13:50:08+00:00",
-  "refreshed_at_mt": "Dec 20, 2026, 6:50 AM MST",
+  "refreshed_at": "2026-12-21T13:57:43+00:00",
+  "refreshed_at_mt": "Dec 21, 2026, 6:57 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -8,7 +8,6 @@
     "0WBf9Sjl_5A": false,
     "0y_Lzs-cosw": false,
     "1ghJHPZ1Ebc": false,
-    "24X19bOBx5Y": false,
     "2oVM77dGj3Y": true,
     "377sFNEYZdk": true,
     "3oXpAdHYdk0": false,
@@ -18,13 +17,13 @@
     "7GlXYVg3Z6k": true,
     "7YtyI_nqKPg": false,
     "8GlCMbSznUE": false,
-    "8Q_mC9Scimw": true,
     "8YtSy-Bnhbw": false,
     "8j2tYSzz80g": true,
-    "9IdApc6wxaw": false,
+    "8zcLS5sHz6Q": false,
     "9UEr3dDx9yc": true,
-    "9XWx59sMmFo": false,
+    "A8pVy3oxfsE": true,
     "AMghaWLptvw": true,
+    "B0hxhmR9Sok": false,
     "BOuK9E4JjDg": false,
     "CZElhP0xkfM": false,
     "DLVaXZh0Pvc": false,
@@ -60,18 +59,17 @@
     "SLRC6JCVWsA": false,
     "U6uFy43YXWI": false,
     "Uimw-P1j_4I": false,
-    "VK0_URBDa-0": false,
     "VVKfIoIUDms": false,
     "WD6OVxLrrP8": true,
     "WEGjK2FS89Q": true,
     "Ws7PPuc7tQo": false,
     "X-nwA-qZkt8": false,
+    "X90BYVH07WE": true,
     "XSRA0f_qMWk": false,
     "Xj3U5Yh4saw": true,
     "Xvp6dw6vFzQ": true,
     "XxMciuJhpcQ": false,
     "Y129I8xMPGc": false,
-    "YCLC3dWOD0c": true,
     "ZWrnZMeMdF4": false,
     "_7_f31z4jbc": false,
     "a1_-2-jO_No": false,
@@ -96,11 +94,11 @@
     "hrrm4_qV3V4": false,
     "iBmCiEZahR8": false,
     "iI52qJU4vxo": true,
+    "iLUgPapEaCg": true,
+    "id9zNEAd3vY": false,
     "jCD363f8yvk": true,
     "jVo9n6r7028": true,
     "jjOjkUOIY-0": false,
-    "jrl0uJlFsDo": false,
-    "jylOaIC6EEI": false,
     "kmMHWENq4j4": true,
     "lNt81l6eMSg": true,
     "lQ7w23Y6zU0": false,
@@ -108,7 +106,6 @@
     "lZfFCUhCiak": false,
     "lz_S5FecgFU": false,
     "mYDMkxrelOk": false,
-    "nPLuOOg4laU": false,
     "nipCwTftquc": false,
     "oStNQSZTZis": true,
     "pWMC1Nd1oAo": false,
@@ -116,12 +113,11 @@
     "pdYfuXwdSIU": true,
     "pmODBjrZaZ4": false,
     "prMWgyXqbOU": false,
-    "qFkU7iHRoZQ": true,
     "q_r0nQy220Y": true,
     "qujqhYdwqAg": false,
     "r_Oysqcr2IU": true,
-    "sHRxJFi8V6o": false,
     "sVxuiCm2_jg": false,
+    "szQ1OxfyJuE": true,
     "tRVtzNrpiQg": true,
     "uFz7g7ya0ek": true,
     "uQ9bfWxvsQ8": false,
@@ -153,7 +149,7 @@
           "source": "The Confessionals",
           "source_key": "yt:theconfessionalspodcast",
           "type": "youtube",
-          "title": "Dark Side of Psychic Mediums (tarot, dead loved ones, & Dolly Parton's reincarnation) w/Jenn Nizza",
+          "title": "Something That Looked Like a Man Kept Showing Up in This Psychic's House w/ Jenn Nizza",
           "date": "2026-12-15T17:00:06+00:00",
           "url": "https://www.youtube.com/watch?v=SLRC6JCVWsA",
           "thumbnail": "https://i.ytimg.com/vi/SLRC6JCVWsA/hqdefault.jpg",
@@ -172,7 +168,7 @@
           "video_id": "yTAw0n7e9xs"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -215,7 +211,7 @@
           "video_id": "EGsUuYKUKYM"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -236,7 +232,7 @@
           "video_id": "ZWrnZMeMdF4"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -245,7 +241,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -262,6 +258,17 @@
     "yt:calnewportmedia": {
       "status": "ok",
       "items": [
+        {
+          "source": "Cal Newport",
+          "source_key": "yt:calnewportmedia",
+          "type": "youtube",
+          "title": "The Hidden Lesson of Warren Buffet’s Life",
+          "date": "2026-12-21T11:00:16+00:00",
+          "url": "https://www.youtube.com/watch?v=8zcLS5sHz6Q",
+          "thumbnail": "https://i.ytimg.com/vi/8zcLS5sHz6Q/hqdefault.jpg",
+          "excerpt": "On Warren Buffet and Deep Work The famed investor Warren Buffet recently died at the age of 96. Buffet is often put forward as an exemplar deep work, in that he lived a purposeful simplified and humble life, allowing him to focus intensely on doing one thing very well. But as revealed in the press surrounding his…",
+          "video_id": "8zcLS5sHz6Q"
+        },
         {
           "source": "Cal Newport",
           "source_key": "yt:calnewportmedia",
@@ -283,20 +290,9 @@
           "thumbnail": "https://i.ytimg.com/vi/sVxuiCm2_jg/hqdefault.jpg",
           "excerpt": "An overlooked storyline of the last six months is the growing movements of college students demanding that their schools force them to take tests without any possibility of consulting AI. They are resisting the sugar-high of cognitive offload that these tools offer to instead do the hard work of becoming smarter. In…",
           "video_id": "sVxuiCm2_jg"
-        },
-        {
-          "source": "Cal Newport",
-          "source_key": "yt:calnewportmedia",
-          "type": "youtube",
-          "title": "The Lost Art of Brainstorming on Paper",
-          "date": "2026-12-07T11:00:01+00:00",
-          "url": "https://www.youtube.com/watch?v=X-nwA-qZkt8",
-          "thumbnail": "https://i.ytimg.com/vi/X-nwA-qZkt8/hqdefault.jpg",
-          "excerpt": "When was the last time you brainstormed about something important using paper and pencil? This used to be a ubiquitous activity, but now more and more people outsource such conversations to LLM-powered chatbots. In this episode, Cal explains why this is a problem, arguing that paper combined with the human brain and…",
-          "video_id": "X-nwA-qZkt8"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -305,6 +301,17 @@
     "yt:jaydyer": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jay Dyer",
+          "source_key": "yt:jaydyer",
+          "type": "youtube",
+          "title": "OPEN DEBATE! Hindu Jesus, Dune 3, WEIRD Piers Morgan Panel & CRAZY NONSENSE!",
+          "date": "2026-12-21T02:13:22+00:00",
+          "url": "https://www.youtube.com/watch?v=id9zNEAd3vY",
+          "thumbnail": "https://i.ytimg.com/vi/id9zNEAd3vY/hqdefault.jpg",
+          "excerpt": "Today open debate reruns! we cover the real issue with Hindu Jesus, review the Piers Morgan panel, analyze Dune 3 & MORE! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch https://dyermerch.store Join…",
+          "video_id": "id9zNEAd3vY"
+        },
         {
           "source": "Jay Dyer",
           "source_key": "yt:jaydyer",
@@ -348,20 +355,9 @@
           "thumbnail": "https://i.ytimg.com/vi/8YtSy-Bnhbw/hqdefault.jpg",
           "excerpt": "Today we delve deeper into crazy things. Reels, Clips, MK ULTRA, Ai cyber pandemic and MORE! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch https://dyermerch.store Join this channel to get access to…",
           "video_id": "8YtSy-Bnhbw"
-        },
-        {
-          "source": "Jay Dyer",
-          "source_key": "yt:jaydyer",
-          "type": "youtube",
-          "title": "WHY US Political Parties ALWAYS FAIL (By Design)",
-          "date": "2026-12-11T19:26:21+00:00",
-          "url": "https://www.youtube.com/watch?v=Uimw-P1j_4I",
-          "thumbnail": "https://i.ytimg.com/vi/Uimw-P1j_4I/hqdefault.jpg",
-          "excerpt": "The final episode covers why US politics is a rigged game by design. Pavel is here https://www.youtube.com/@Pshchelin Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch https://dyermerch.store Join this…",
-          "video_id": "Uimw-P1j_4I"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -426,7 +422,7 @@
           "video_id": "SCl0KPO3Tv8"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -480,7 +476,7 @@
           "video_id": "nipCwTftquc"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -489,7 +485,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -498,7 +494,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -563,7 +559,7 @@
           "video_id": "ampBH-e5kgc"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -572,6 +568,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "Solar Control of Drought, Length of a Day | S0 News Dec.21.2026",
+          "date": "2026-12-21T12:21:47+00:00",
+          "url": "https://www.youtube.com/watch?v=B0hxhmR9Sok",
+          "thumbnail": "https://i.ytimg.com/vi/B0hxhmR9Sok/hqdefault.jpg",
+          "excerpt": "LIVE EVENTS: Jan 08-10 SEDONA https://theexperiencearizona.com Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES https://observerranch.ticketspice.com/poleshift2 May 01-02 DENVER [CRA2027] https://observerranch.ticketspice.com/cra2027…",
+          "video_id": "B0hxhmR9Sok"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -615,20 +622,9 @@
           "thumbnail": "https://i.ytimg.com/vi/MITLYfNQ7yE/hqdefault.jpg",
           "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest…",
           "video_id": "MITLYfNQ7yE"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Galactic Magnetic Reversal, Super Thunderstorm | S0 News Dec.17.2026",
-          "date": "2026-12-17T12:41:04+00:00",
-          "url": "https://www.youtube.com/watch?v=QVG-uJnJ34I",
-          "thumbnail": "https://i.ytimg.com/vi/QVG-uJnJ34I/hqdefault.jpg",
-          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews 10% OFF with Promo Code: SOLAR Heavens Harvest: https://heavensharvest.com/solar LIVE EVENTS: Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES…",
-          "video_id": "QVG-uJnJ34I"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -637,7 +633,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -702,7 +698,7 @@
           "video_id": "xdmyig8UChM"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -734,7 +730,7 @@
           "video_id": "Y129I8xMPGc"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -743,7 +739,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -752,7 +748,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -761,7 +757,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:04+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -813,20 +809,9 @@
           "thumbnail": "https://i.ytimg.com/vi/DLVaXZh0Pvc/hqdefault.jpg",
           "excerpt": "@doenutfactory is back to discuss the biggest media event of the year with the release of Grand Theft Auto 6 and the immersive alchemical black magic ritual that turns players into digital archons of a gnostic world through carnage and chaos magic and the conflating of moral principles that leads to serious psychosis…",
           "video_id": "DLVaXZh0Pvc"
-        },
-        {
-          "source": "Jamie Hanshaw Dyer",
-          "source_key": "yt:jamiehanshaw4378",
-          "type": "youtube",
-          "title": "The Gaia Deception",
-          "date": "2026-12-07T04:49:31+00:00",
-          "url": "https://www.youtube.com/watch?v=-n8lVNxJaXM",
-          "thumbnail": "https://i.ytimg.com/vi/-n8lVNxJaXM/hqdefault.jpg",
-          "excerpt": "Mother Gaia is the \"Big Brother\" of the New World Order, however there has never been a purely matriarchal civilization. Historically, worship of a goddess did not improve circumstances for human woman at any level. Actual practices involved forced prostitution, human trafficking, ritual sacrifice of human and animal…",
-          "video_id": "-n8lVNxJaXM"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -835,7 +820,7 @@
     "yt:brandoncopicwx": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -900,7 +885,7 @@
           "video_id": "jjOjkUOIY-0"
         }
       ],
-      "last_ok": "2026-12-20T13:50:04+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -921,7 +906,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -930,7 +915,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -973,7 +958,7 @@
           "video_id": "ho_0YB8IXCo"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -1005,7 +990,7 @@
           "video_id": "XxMciuJhpcQ"
         }
       ],
-      "last_ok": "2026-12-20T13:50:03+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1037,7 +1022,7 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-20T13:50:04+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1223,7 +1208,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-20T13:50:04+00:00",
+      "last_ok": "2026-12-21T13:57:38+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1236,15 +1221,15 @@
           "source": "A Lily Bit",
           "source_key": "ss:alilybit",
           "type": "substack",
-          "title": "The Dignity of a Broom",
-          "date": "2026-12-06T15:15:31+00:00",
-          "url": "https://www.alilybit.com/p/the-dignity-of-a-broom-aa7",
+          "title": "Replacing Idiots with Idiots",
+          "date": "2026-12-20T13:51:06+00:00",
+          "url": "https://www.alilybit.com/p/replacing-idiots-with-idiots",
           "thumbnail": null,
-          "excerpt": "Nobody can tell whether anyone is inside the machine, including the people who build it. Two futures, one old answer, and what I do in the meantime.",
+          "excerpt": "Our leaders are useless. The people who'd replace them are too.",
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-20T13:50:04+00:00",
+      "last_ok": "2026-12-21T13:57:39+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
