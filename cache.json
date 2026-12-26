@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-25T13:51:23+00:00",
-  "refreshed_at_mt": "Dec 25, 2026, 6:51 AM MST",
+  "refreshed_at": "2026-12-26T13:41:59+00:00",
+  "refreshed_at_mt": "Dec 26, 2026, 6:41 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -21,8 +21,6 @@
     "6JDsHqRKfUw": false,
     "6eBSxqFUMaY": true,
     "7YtyI_nqKPg": false,
-    "8GlCMbSznUE": false,
-    "8YtSy-Bnhbw": false,
     "8j2tYSzz80g": true,
     "8zcLS5sHz6Q": false,
     "9UEr3dDx9yc": true,
@@ -38,16 +36,15 @@
     "E37xudXNWb0": true,
     "EsqiyE2A74U": false,
     "FDbetk-begc": false,
-    "H4TKZq5nbpI": true,
     "Hd9FCv36QYQ": false,
     "Hi-pl3wbMnQ": false,
     "Hj1EB9zEuK8": false,
     "Hj8cjQFXkQ0": false,
     "IQti2ZUQf3E": true,
     "Iu0xH6gq1A0": false,
-    "JyoGKWhBPh0": false,
     "KKge5acmYzk": false,
     "Ks6mUyK1DEQ": true,
+    "KzmTnY5xnmE": false,
     "L55jQSun2Kk": false,
     "L98PGqmZ7oM": false,
     "LbYCB-bdsZk": false,
@@ -65,14 +62,13 @@
     "SLRC6JCVWsA": false,
     "TKv791CRN7Q": false,
     "U6uFy43YXWI": false,
-    "Uimw-P1j_4I": false,
+    "VPrS-ncp8Kw": true,
     "VVKfIoIUDms": false,
     "WD6OVxLrrP8": true,
     "WEGjK2FS89Q": true,
     "WtX1XIicpmQ": false,
     "X90BYVH07WE": true,
     "Xj3U5Yh4saw": true,
-    "Xvp6dw6vFzQ": true,
     "XxMciuJhpcQ": false,
     "Y0e6WgE2lGQ": false,
     "YRvbEWiyX2A": true,
@@ -87,11 +83,9 @@
     "dWD3jA_0lCI": true,
     "dk245UIdZP8": true,
     "dpEPpgrYAGU": true,
-    "fveukX3p5qo": true,
     "g3pqUvCVf8E": true,
     "gpZGWyeM0_E": true,
     "hcA8z8jy4qY": true,
-    "ho_0YB8IXCo": false,
     "iI52qJU4vxo": true,
     "iLUgPapEaCg": true,
     "id9zNEAd3vY": false,
@@ -99,7 +93,6 @@
     "kcrUyzDpsLw": true,
     "kmMHWENq4j4": true,
     "lNt81l6eMSg": true,
-    "lZfFCUhCiak": false,
     "lz_S5FecgFU": false,
     "mYDMkxrelOk": false,
     "n0XdqvcI0cw": false,
@@ -110,9 +103,11 @@
     "pbfMP_Rvd6Q": false,
     "pdYfuXwdSIU": true,
     "pmODBjrZaZ4": false,
+    "pqgUYAZz31g": true,
     "q_r0nQy220Y": true,
     "qujqhYdwqAg": false,
     "r398Ez9gTrQ": true,
+    "rHp-QfVN6M0": false,
     "r_Oysqcr2IU": true,
     "sn9VgzNeNu8": true,
     "szQ1OxfyJuE": true,
@@ -121,7 +116,6 @@
     "wLTlYWRYs4s": false,
     "xw07Vn2AlHk": true,
     "ybKm1dX-jGg": false,
-    "z-khGQmgh6o": false,
     "zVKRcu4Z4Nw": false
   },
   "sources": {
@@ -173,7 +167,7 @@
           "video_id": "SLRC6JCVWsA"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -216,7 +210,7 @@
           "video_id": "bVLkJOE_xhU"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -237,7 +231,7 @@
           "video_id": "ZWrnZMeMdF4"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -246,7 +240,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -286,7 +280,7 @@
           "video_id": "uQ9bfWxvsQ8"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -295,17 +289,6 @@
     "yt:jaydyer": {
       "status": "ok",
       "items": [
-        {
-          "source": "Jay Dyer",
-          "source_key": "yt:jaydyer",
-          "type": "youtube",
-          "title": "Resident Evil Requiem Christmas PARTY STREAM -Jay Dyer",
-          "date": "2026-12-25T09:56:48+00:00",
-          "url": "https://www.youtube.com/watch?v=0XYIKmSShJs",
-          "thumbnail": "https://i.ytimg.com/vi/0XYIKmSShJs/hqdefault.jpg",
-          "excerpt": "It's that time again - the yearly Christmas gaming stream and like last year many requested RE Requiem - here you go Wygzantiums. Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch…",
-          "video_id": "0XYIKmSShJs"
-        },
         {
           "source": "Jay Dyer",
           "source_key": "yt:jaydyer",
@@ -349,9 +332,20 @@
           "thumbnail": "https://i.ytimg.com/vi/CZElhP0xkfM/hqdefault.jpg",
           "excerpt": "Simon Dixon finally joins and brings one of the most intense, academic, intelligent interviews we've ever done on the channel. We cover IT ALL in the mind blowing discussion! Follow Simon here https://www.youtube.com/@SimonDixon21 His site: https://www.simondixon.com His X is here https://x.com/SimonDixonTwitt…",
           "video_id": "CZElhP0xkfM"
+        },
+        {
+          "source": "Jay Dyer",
+          "source_key": "yt:jaydyer",
+          "type": "youtube",
+          "title": "IT's FINALLY HAPPENING....",
+          "date": "2026-12-14T04:56:23+00:00",
+          "url": "https://www.youtube.com/watch?v=pWMC1Nd1oAo",
+          "thumbnail": "https://i.ytimg.com/vi/pWMC1Nd1oAo/hqdefault.jpg",
+          "excerpt": "Tonight we delve deeper into deep things - and you questions. CRAZIER Reels, Clips, MK ULTRA, Ai cyber pandemic and MORE! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch https://dyermerch.store Join…",
+          "video_id": "pWMC1Nd1oAo"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -416,7 +410,7 @@
           "video_id": "7YtyI_nqKPg"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -448,7 +442,7 @@
           "video_id": "mYDMkxrelOk"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -457,7 +451,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -466,7 +460,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -531,7 +525,7 @@
           "video_id": "VVKfIoIUDms"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -540,6 +534,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "The Sun is Waking Up, Electric Biology World Record | S0 News Dec.26.2026",
+          "date": "2026-12-26T12:44:34+00:00",
+          "url": "https://www.youtube.com/watch?v=KzmTnY5xnmE",
+          "thumbnail": "https://i.ytimg.com/vi/KzmTnY5xnmE/hqdefault.jpg",
+          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest…",
+          "video_id": "KzmTnY5xnmE"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -583,20 +588,9 @@
           "thumbnail": "https://i.ytimg.com/vi/Y0e6WgE2lGQ/hqdefault.jpg",
           "excerpt": "11:11 Pole Shift Summary https://youtu.be/NFXQa0lQ_Yw ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code…",
           "video_id": "Y0e6WgE2lGQ"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "A 6000 Year Cycle is Ending",
-          "date": "2026-12-23T03:18:40+00:00",
-          "url": "https://www.youtube.com/watch?v=NFXQa0lQ_Yw",
-          "thumbnail": "https://i.ytimg.com/vi/NFXQa0lQ_Yw/hqdefault.jpg",
-          "excerpt": "SURVIVAL COURSE - The ROADMAP: https://observercourses.podia.com/the-roadmap Jan 8-10 THE EXPERIENCE: https://theexperiencearizona.com Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES https://observerranch.ticketspice.com/poleshift2…",
-          "video_id": "NFXQa0lQ_Yw"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -605,7 +599,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -614,6 +608,17 @@
     "yt:whatlurksbeneath": {
       "status": "ok",
       "items": [
+        {
+          "source": "What Lurks Beneath",
+          "source_key": "yt:whatlurksbeneath",
+          "type": "youtube",
+          "title": "Something HUGE Could Happen In 2027",
+          "date": "2026-12-26T01:00:38+00:00",
+          "url": "https://www.youtube.com/watch?v=rHp-QfVN6M0",
+          "thumbnail": "https://i.ytimg.com/vi/rHp-QfVN6M0/hqdefault.jpg",
+          "excerpt": "https://www.youtube.com/watch?v=bcZoDB5sGZY — Watch Phil’s full interview on Mysteries Unknown A big thank you to my friend at Mysteries Unknown for letting me share part of his conversation with Phil. Go show him some love and check out his other interviews. https://www.youtube.com/@MysteriesUnknownpodcast What if…",
+          "video_id": "rHp-QfVN6M0"
+        },
         {
           "source": "What Lurks Beneath",
           "source_key": "yt:whatlurksbeneath",
@@ -657,20 +662,9 @@
           "thumbnail": "https://i.ytimg.com/vi/lz_S5FecgFU/hqdefault.jpg",
           "excerpt": "This video is sponsored by Coveron. Learn more at https://coveron.com/whatlurksbeneath Nearly twenty years before Skinwalker Ranch became famous, a family on a Colorado cattle ranch reported strange lights, unexplained livestock deaths, and encounters they couldn’t explain. Today, we’re looking at the story of…",
           "video_id": "lz_S5FecgFU"
-        },
-        {
-          "source": "What Lurks Beneath",
-          "source_key": "yt:whatlurksbeneath",
-          "type": "youtube",
-          "title": "I Investigated Mexico’s Viral “Pterodactyl” Videos",
-          "date": "2026-12-15T01:27:42+00:00",
-          "url": "https://www.youtube.com/watch?v=L98PGqmZ7oM",
-          "thumbnail": "https://i.ytimg.com/vi/L98PGqmZ7oM/hqdefault.jpg",
-          "excerpt": "Ready to be seen this year? 💪 Go to my sponsor https://zocdoc.com/beneath to take back control of your healthcare journey. It’s fast, easy, and free. 🥸 Papa Lurks (My Dad) Channel: https://www.youtube.com/channel/UC5wpvX82-n8s3MTkd2zF4hw 👉SUBSCRIBE https://bit.ly/Subscribe-To-WLB 👉SUBMIT YOUR STORIES TO…",
-          "video_id": "L98PGqmZ7oM"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -691,7 +685,7 @@
           "video_id": "6JDsHqRKfUw"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -700,7 +694,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -709,7 +703,7 @@
     "yt:freetherabbits": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -718,7 +712,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -761,7 +755,7 @@
           "video_id": "BOuK9E4JjDg"
         }
       ],
-      "last_ok": "2026-12-25T13:51:21+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -782,7 +776,7 @@
           "video_id": "53ypEvZ_6L0"
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -834,20 +828,9 @@
           "thumbnail": "https://i.ytimg.com/vi/0y_Lzs-cosw/hqdefault.jpg",
           "excerpt": "I learned how to win your 20s, but you won't like it. If you're in your 20s right now, you feel behind. Everyone looks further along, and your phone makes sure you see it every day. This is 5 moves that will still matter when you're my age — with a kid and a mortgage. No hustle hype. Real life lessons forged in…",
           "video_id": "0y_Lzs-cosw"
-        },
-        {
-          "source": "Lost Art Ranch",
-          "source_key": "yt:lostartranch",
-          "type": "youtube",
-          "title": "Is the Economy Collapsing? That Anxiety You're Having, Jesus Used a Word For It...",
-          "date": "2026-12-12T13:00:05+00:00",
-          "url": "https://www.youtube.com/watch?v=1ghJHPZ1Ebc",
-          "thumbnail": "https://i.ytimg.com/vi/1ghJHPZ1Ebc/hqdefault.jpg",
-          "excerpt": "Is the economy collapsing? I don't know. And anyone who tells you with 100% certainty they know is probably selling something. But you feel it. Paycheck gone by Sunday. Gas, groceries, insurance up. Video after video saying the stock market is going to crash, housing is going to crash, 2027 is going to be the worst…",
-          "video_id": "1ghJHPZ1Ebc"
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:55+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -879,7 +862,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:55+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -888,7 +871,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -931,7 +914,7 @@
           "video_id": "pmODBjrZaZ4"
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -974,7 +957,7 @@
           "video_id": "XxMciuJhpcQ"
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:54+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1006,14 +989,15 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-25T13:51:23+00:00",
+      "last_ok": "2026-12-26T13:41:55+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
       "handle": "nathanreynolds"
     },
     "ss:thehilarylayne": {
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "items": [
         {
           "source": "thehilarylayne",
@@ -1072,13 +1056,14 @@
         }
       ],
       "last_ok": "2026-12-25T13:51:22+00:00",
-      "error": null,
+      "stale": true,
       "title": "thehilarylayne",
       "kind": "substack",
       "handle": "thehilarylayne"
     },
     "ss:culturist": {
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "items": [
         {
           "source": "culturist",
@@ -1137,7 +1122,7 @@
         }
       ],
       "last_ok": "2026-12-25T13:51:22+00:00",
-      "error": null,
+      "stale": true,
       "title": "culturist",
       "kind": "substack",
       "handle": "culturist"
@@ -1145,6 +1130,17 @@
     "ss:thewisewolf": {
       "status": "ok",
       "items": [
+        {
+          "source": "The Wise Wolf",
+          "source_key": "ss:thewisewolf",
+          "type": "substack",
+          "title": "The Weird Origins of Christmas",
+          "date": "2026-12-25T13:59:12+00:00",
+          "url": "https://www.thewisewolf.club/p/the-weird-origins-of-christmas",
+          "thumbnail": null,
+          "excerpt": "Jesus Was Not Born in December and Other Oddities",
+          "video_id": null
+        },
         {
           "source": "The Wise Wolf",
           "source_key": "ss:thewisewolf",
@@ -1188,20 +1184,9 @@
           "thumbnail": null,
           "excerpt": "I’m Checking Myself Into a Mental Hospital",
           "video_id": null
-        },
-        {
-          "source": "The Wise Wolf",
-          "source_key": "ss:thewisewolf",
-          "type": "substack",
-          "title": "Meanwhile...",
-          "date": "2026-12-11T23:01:25+00:00",
-          "url": "https://www.thewisewolf.club/p/meanwhile",
-          "thumbnail": null,
-          "excerpt": "Your Worst Day Wouldn’t Crack the Top Ten in a Gaza Tent",
-          "video_id": null
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:55+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1222,14 +1207,15 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
+      "last_ok": "2026-12-26T13:41:55+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
       "handle": "alilybit"
     },
     "ss:paulkingsnorth": {
-      "status": "ok",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "items": [
         {
           "source": "The Abbey of Misrule",
@@ -1244,7 +1230,7 @@
         }
       ],
       "last_ok": "2026-12-25T13:51:22+00:00",
-      "error": null,
+      "stale": true,
       "title": "The Abbey of Misrule",
       "kind": "substack",
       "handle": "paulkingsnorth"
