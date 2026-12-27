@@ -1,14 +1,12 @@
 {
-  "refreshed_at": "2026-12-26T13:41:59+00:00",
-  "refreshed_at_mt": "Dec 26, 2026, 6:41 AM MST",
+  "refreshed_at": "2026-12-27T13:43:28+00:00",
+  "refreshed_at_mt": "Dec 27, 2026, 6:43 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
     "0IhyMjL4qVY": true,
     "0WBf9Sjl_5A": false,
-    "0XYIKmSShJs": false,
     "0y_Lzs-cosw": false,
-    "1ghJHPZ1Ebc": false,
     "2oVM77dGj3Y": true,
     "33B6j-9wtog": true,
     "39BV1MQENfM": false,
@@ -20,12 +18,11 @@
     "6G8Ee7pu4WI": false,
     "6JDsHqRKfUw": false,
     "6eBSxqFUMaY": true,
+    "6pSWBrRH7us": true,
     "7YtyI_nqKPg": false,
-    "8j2tYSzz80g": true,
     "8zcLS5sHz6Q": false,
     "9UEr3dDx9yc": true,
     "A8pVy3oxfsE": true,
-    "AMghaWLptvw": true,
     "B0hxhmR9Sok": false,
     "BOuK9E4JjDg": false,
     "BfI2lHvKjaQ": false,
@@ -38,8 +35,8 @@
     "FDbetk-begc": false,
     "Hd9FCv36QYQ": false,
     "Hi-pl3wbMnQ": false,
-    "Hj1EB9zEuK8": false,
     "Hj8cjQFXkQ0": false,
+    "Hps9w_q6Qe8": true,
     "IQti2ZUQf3E": true,
     "Iu0xH6gq1A0": false,
     "KKge5acmYzk": false,
@@ -72,6 +69,7 @@
     "XxMciuJhpcQ": false,
     "Y0e6WgE2lGQ": false,
     "YRvbEWiyX2A": true,
+    "Z-AeS8mtb8E": false,
     "ZWrnZMeMdF4": false,
     "_7_f31z4jbc": false,
     "a1_-2-jO_No": false,
@@ -80,22 +78,27 @@
     "cDsT4s4lDZs": false,
     "cy3JGIr2Jd4": true,
     "d0AGNZO0qyI": true,
+    "d93NY1aflrI": false,
     "dWD3jA_0lCI": true,
     "dk245UIdZP8": true,
     "dpEPpgrYAGU": true,
+    "fFAms2MVnW8": false,
+    "fMPM-tMdt3A": false,
     "g3pqUvCVf8E": true,
     "gpZGWyeM0_E": true,
+    "hEXY9YP--JI": true,
     "hcA8z8jy4qY": true,
     "iI52qJU4vxo": true,
     "iLUgPapEaCg": true,
     "id9zNEAd3vY": false,
     "jCD363f8yvk": true,
+    "kbCZmlZV5A0": false,
     "kcrUyzDpsLw": true,
-    "kmMHWENq4j4": true,
     "lNt81l6eMSg": true,
     "lz_S5FecgFU": false,
     "mYDMkxrelOk": false,
     "n0XdqvcI0cw": false,
+    "nN_yocWBA08": false,
     "nSqF2mGsAKs": false,
     "opdUZsGVm6w": true,
     "pK4cm9qPV7U": false,
@@ -104,6 +107,7 @@
     "pdYfuXwdSIU": true,
     "pmODBjrZaZ4": false,
     "pqgUYAZz31g": true,
+    "qY_W5gcCvyc": false,
     "q_r0nQy220Y": true,
     "qujqhYdwqAg": false,
     "r398Ez9gTrQ": true,
@@ -154,20 +158,9 @@
           "thumbnail": "https://i.ytimg.com/vi/wLTlYWRYs4s/hqdefault.jpg",
           "excerpt": "In 1952, a two-star Air Force general stood in front of the Washington press corps and admitted he couldn't explain what pilots and radar crews were seeing over the nation's capital. Today on Slingshot Nation, we dig into Government UFO Drop 9: the newly released Samford press conference audio, the raw 1952 D.C. case…",
           "video_id": "wLTlYWRYs4s"
-        },
-        {
-          "source": "The Confessionals",
-          "source_key": "yt:theconfessionalspodcast",
-          "type": "youtube",
-          "title": "Something That Looked Like a Man Kept Showing Up in This Psychic's House w/ Jenn Nizza",
-          "date": "2026-12-15T17:00:06+00:00",
-          "url": "https://www.youtube.com/watch?v=SLRC6JCVWsA",
-          "thumbnail": "https://i.ytimg.com/vi/SLRC6JCVWsA/hqdefault.jpg",
-          "excerpt": "What if the loved one who seems to speak through a psychic is really a demon wearing a familiar mask? Tony Merkel sits down with Jenn Nizza, a former professional psychic medium and author of Darkness in Disguise, to unpack her 25 years in divination. It starts at a tarot party her mom hosts, where a stranger with a…",
-          "video_id": "SLRC6JCVWsA"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -210,7 +203,7 @@
           "video_id": "bVLkJOE_xhU"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -218,20 +211,8 @@
     },
     "yt:busoffwithjosie": {
       "status": "ok",
-      "items": [
-        {
-          "source": "Bus Off with Josie",
-          "source_key": "yt:busoffwithjosie",
-          "type": "youtube",
-          "title": "I drove my Tiny home to one of the most Remote Places on Earth!",
-          "date": "2026-12-13T12:30:28+00:00",
-          "url": "https://www.youtube.com/watch?v=ZWrnZMeMdF4",
-          "thumbnail": "https://i.ytimg.com/vi/ZWrnZMeMdF4/hqdefault.jpg",
-          "excerpt": "🌿 Use my link to join the Ffern ledger and receive a complimentary candle along with your fragrance: https://go.ffern.co/@busoffwithjosie A big thank you to Ffern for kindly sponsoring this film. 🙌 Well, apparently I live in a desert now… In this episode of my big road trip around Australia we’re heading into the…",
-          "video_id": "ZWrnZMeMdF4"
-        }
-      ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "items": [],
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -240,7 +221,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -280,7 +261,7 @@
           "video_id": "uQ9bfWxvsQ8"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -289,6 +270,17 @@
     "yt:jaydyer": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jay Dyer",
+          "source_key": "yt:jaydyer",
+          "type": "youtube",
+          "title": "They Invoked IT! Occult Cyberpocalypse PsyOP, Ye & Inanna & MORE!",
+          "date": "2026-12-27T02:34:17+00:00",
+          "url": "https://www.youtube.com/watch?v=fFAms2MVnW8",
+          "thumbnail": "https://i.ytimg.com/vi/fFAms2MVnW8/hqdefault.jpg",
+          "excerpt": "Today we analyze the craziest headlines that are playing out EXACTLY as we predicted, as we decode the hidden symbolic depths: Jamie joins me to cover the ye wedding symbology. Jamie is here https://www.youtube.com/@jamiehanshaw4378 Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq…",
+          "video_id": "fFAms2MVnW8"
+        },
         {
           "source": "Jay Dyer",
           "source_key": "yt:jaydyer",
@@ -332,20 +324,9 @@
           "thumbnail": "https://i.ytimg.com/vi/CZElhP0xkfM/hqdefault.jpg",
           "excerpt": "Simon Dixon finally joins and brings one of the most intense, academic, intelligent interviews we've ever done on the channel. We cover IT ALL in the mind blowing discussion! Follow Simon here https://www.youtube.com/@SimonDixon21 His site: https://www.simondixon.com His X is here https://x.com/SimonDixonTwitt…",
           "video_id": "CZElhP0xkfM"
-        },
-        {
-          "source": "Jay Dyer",
-          "source_key": "yt:jaydyer",
-          "type": "youtube",
-          "title": "IT's FINALLY HAPPENING....",
-          "date": "2026-12-14T04:56:23+00:00",
-          "url": "https://www.youtube.com/watch?v=pWMC1Nd1oAo",
-          "thumbnail": "https://i.ytimg.com/vi/pWMC1Nd1oAo/hqdefault.jpg",
-          "excerpt": "Tonight we delve deeper into deep things - and you questions. CRAZIER Reels, Clips, MK ULTRA, Ai cyber pandemic and MORE! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch https://dyermerch.store Join…",
-          "video_id": "pWMC1Nd1oAo"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -397,20 +378,9 @@
           "thumbnail": "https://i.ytimg.com/vi/5cKKRss_lwI/hqdefault.jpg",
           "excerpt": "Who says pelvic floor connection is just for sopranos?! 😂 ALL voice types need to coordinate their instruments with a connection to that deep core support and an anchored larynx. Watch baritone, Dante Mireles and I get together for a masterclass at Aria Bootcamp this past summer. And wait until you hear the connection…",
           "video_id": "5cKKRss_lwI"
-        },
-        {
-          "source": "Jennifer Rowley",
-          "source_key": "yt:jenniferrowley",
-          "type": "youtube",
-          "title": "This voice left me SPEECHLESS! - Jennifer Rowley, soprano",
-          "date": "2026-12-12T22:21:58+00:00",
-          "url": "https://www.youtube.com/watch?v=7YtyI_nqKPg",
-          "thumbnail": "https://i.ytimg.com/vi/7YtyI_nqKPg/hqdefault.jpg",
-          "excerpt": "If you have been watching my videos for a while, you know that I am not often speechless! LOL! But a tenor from the Philippines did just that in a masterclass recently! Watch Nomher Nival and I get together for a masterclass in Manila with the Lyric Opera of the Philippines! You will not believe his Nessun Dorma from…",
-          "video_id": "7YtyI_nqKPg"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -442,7 +412,7 @@
           "video_id": "mYDMkxrelOk"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -451,7 +421,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -460,7 +430,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -525,7 +495,7 @@
           "video_id": "VVKfIoIUDms"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -534,6 +504,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "The Sky Is Falling & THEY Blame The Pole Shift | S0 News Dec.27.2026",
+          "date": "2026-12-27T12:34:53+00:00",
+          "url": "https://www.youtube.com/watch?v=Z-AeS8mtb8E",
+          "thumbnail": "https://i.ytimg.com/vi/Z-AeS8mtb8E/hqdefault.jpg",
+          "excerpt": "Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES https://observerranch.ticketspice.com/poleshift2 May 01 DENVER [CRA2027] https://observerranch.ticketspice.com/cra2027 ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME…",
+          "video_id": "Z-AeS8mtb8E"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -577,20 +558,9 @@
           "thumbnail": "https://i.ytimg.com/vi/n0XdqvcI0cw/hqdefault.jpg",
           "excerpt": "The Roadmap: https://observercourses.podia.com/the-roadmap 10% OFF Code: SOLAR https://heavensharvest.com/solar ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap…",
           "video_id": "n0XdqvcI0cw"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Gamma Ray Magnetic Crochet, Coronal Hole Impact | S0 News Dec.23.2026",
-          "date": "2026-12-23T13:05:48+00:00",
-          "url": "https://www.youtube.com/watch?v=Y0e6WgE2lGQ",
-          "thumbnail": "https://i.ytimg.com/vi/Y0e6WgE2lGQ/hqdefault.jpg",
-          "excerpt": "11:11 Pole Shift Summary https://youtu.be/NFXQa0lQ_Yw ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code…",
-          "video_id": "Y0e6WgE2lGQ"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -599,7 +569,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -664,7 +634,7 @@
           "video_id": "lz_S5FecgFU"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -685,7 +655,7 @@
           "video_id": "6JDsHqRKfUw"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -694,7 +664,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -702,8 +672,20 @@
     },
     "yt:freetherabbits": {
       "status": "ok",
-      "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "items": [
+        {
+          "source": "Free The Rabbits",
+          "source_key": "yt:freetherabbits",
+          "type": "youtube",
+          "title": "Avengers Doomsday & The Occult Secrets of the Cosmic Egg",
+          "date": "2026-12-26T17:13:33+00:00",
+          "url": "https://www.youtube.com/watch?v=kbCZmlZV5A0",
+          "thumbnail": "https://i.ytimg.com/vi/kbCZmlZV5A0/hqdefault.jpg",
+          "excerpt": "What connects Avengers Doomsday, ancient alien encounters, Aleister Crowley and the occult symbolism of New Year's Day? The Cosmic Egg. On the fourth installment of Isaac & Joel’s Kwarter Kwell, Joel Thomas and Isaac Weishaupt explore the mysteries of the Cosmic Egg, from the Dogon Nommos and Sirius to egg-shaped…",
+          "video_id": "kbCZmlZV5A0"
+        }
+      ],
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -712,7 +694,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -755,7 +737,7 @@
           "video_id": "BOuK9E4JjDg"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -776,7 +758,7 @@
           "video_id": "53ypEvZ_6L0"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -830,7 +812,7 @@
           "video_id": "0y_Lzs-cosw"
         }
       ],
-      "last_ok": "2026-12-26T13:41:55+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -862,7 +844,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-26T13:41:55+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -871,7 +853,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -914,7 +896,7 @@
           "video_id": "pmODBjrZaZ4"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -923,6 +905,39 @@
     "yt:thewaronbeauty": {
       "status": "ok",
       "items": [
+        {
+          "source": "The War on Beauty",
+          "source_key": "yt:thewaronbeauty",
+          "type": "youtube",
+          "title": "Weekly Rosary - 12/26/26",
+          "date": "2026-12-27T01:54:10+00:00",
+          "url": "https://www.youtube.com/watch?v=nN_yocWBA08",
+          "thumbnail": "https://i.ytimg.com/vi/nN_yocWBA08/hqdefault.jpg",
+          "excerpt": "Weekly Rosary- Joyful Mysteries with Divine Mercy Chaplet",
+          "video_id": "nN_yocWBA08"
+        },
+        {
+          "source": "The War on Beauty",
+          "source_key": "yt:thewaronbeauty",
+          "type": "youtube",
+          "title": "Weekly Rosary - 12/26/26",
+          "date": "2026-12-27T01:46:23+00:00",
+          "url": "https://www.youtube.com/watch?v=qY_W5gcCvyc",
+          "thumbnail": "https://i.ytimg.com/vi/qY_W5gcCvyc/hqdefault.jpg",
+          "excerpt": "Weekly Rosary- Joyful Mysteries with Divine Mercy Chaplet",
+          "video_id": "qY_W5gcCvyc"
+        },
+        {
+          "source": "The War on Beauty",
+          "source_key": "yt:thewaronbeauty",
+          "type": "youtube",
+          "title": "Culture is downstream of the Catholic Church",
+          "date": "2026-12-26T22:08:49+00:00",
+          "url": "https://www.youtube.com/watch?v=d93NY1aflrI",
+          "thumbnail": "https://i.ytimg.com/vi/d93NY1aflrI/hqdefault.jpg",
+          "excerpt": "A follow up to the video on leaving American Martyr's Christmas Eve Mass. Please watch to the end of video for the call to action. Also, please excuse the sped up parts, I was talking so slow gathering my thoughts! Stay tuned, more to come. Previous video: https://youtu.be/WtX1XIicpmQ?si=kjpqkzUdSPV8fPoW",
+          "video_id": "d93NY1aflrI"
+        },
         {
           "source": "The War on Beauty",
           "source_key": "yt:thewaronbeauty",
@@ -944,20 +959,9 @@
           "thumbnail": "https://i.ytimg.com/vi/qujqhYdwqAg/hqdefault.jpg",
           "excerpt": "Weekly Rosary- Sorrowful Mysteries with Divine Mercy Chaplet",
           "video_id": "qujqhYdwqAg"
-        },
-        {
-          "source": "The War on Beauty",
-          "source_key": "yt:thewaronbeauty",
-          "type": "youtube",
-          "title": "Weekly Rosary - 12/11/26",
-          "date": "2026-12-12T14:22:29+00:00",
-          "url": "https://www.youtube.com/watch?v=XxMciuJhpcQ",
-          "thumbnail": "https://i.ytimg.com/vi/XxMciuJhpcQ/hqdefault.jpg",
-          "excerpt": "Weekly Rosary- Sorrowful Mysteries with Divine Mercy Chaplet",
-          "video_id": "XxMciuJhpcQ"
         }
       ],
-      "last_ok": "2026-12-26T13:41:54+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -966,6 +970,17 @@
     "yt:nathanreynolds": {
       "status": "ok",
       "items": [
+        {
+          "source": "Nathan Reynolds (The Linen Railroad)",
+          "source_key": "yt:nathanreynolds",
+          "type": "youtube",
+          "title": "MEET WINNIE! MY GREEN CHEEK CONURE",
+          "date": "2026-12-26T22:18:13+00:00",
+          "url": "https://www.youtube.com/watch?v=fMPM-tMdt3A",
+          "thumbnail": "https://i.ytimg.com/vi/fMPM-tMdt3A/hqdefault.jpg",
+          "excerpt": "We would love to introduce to you our newest member of the family and Chelsea's beautiful parrot companion, meet Winnifred Louise A.K.A. WINNIE. She is a Cinnamon Green Cheek Conure full of personality and has filled our home with joy, amazement, and laughter. Chelsea's had a love of birds for many years and raising…",
+          "video_id": "fMPM-tMdt3A"
+        },
         {
           "source": "Nathan Reynolds (The Linen Railroad)",
           "source_key": "yt:nathanreynolds",
@@ -989,7 +1004,7 @@
           "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-26T13:41:55+00:00",
+      "last_ok": "2026-12-27T13:43:23+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1134,6 +1149,17 @@
           "source": "The Wise Wolf",
           "source_key": "ss:thewisewolf",
           "type": "substack",
+          "title": "Grandmas Are the Reason for the Season",
+          "date": "2026-12-26T13:53:15+00:00",
+          "url": "https://www.thewisewolf.club/p/grandmas-are-the-reason-for-the-season",
+          "thumbnail": null,
+          "excerpt": "Jesus gets top billing, obviously. In my family it was Gram who got everybody on a plane every December. Now I’d give anything for one more Christmas at her cottage on the lake.",
+          "video_id": null
+        },
+        {
+          "source": "The Wise Wolf",
+          "source_key": "ss:thewisewolf",
+          "type": "substack",
           "title": "The Weird Origins of Christmas",
           "date": "2026-12-25T13:59:12+00:00",
           "url": "https://www.thewisewolf.club/p/the-weird-origins-of-christmas",
@@ -1173,20 +1199,9 @@
           "thumbnail": null,
           "excerpt": "You know that sick little feeling when you realize somebody already made a decision about your life months ago, and only told you once it was too late to stop it?",
           "video_id": null
-        },
-        {
-          "source": "The Wise Wolf",
-          "source_key": "ss:thewisewolf",
-          "type": "substack",
-          "title": "I’m Going Sane in a Crazy World",
-          "date": "2026-12-13T17:04:31+00:00",
-          "url": "https://www.thewisewolf.club/p/im-going-sane-in-a-crazy-world",
-          "thumbnail": null,
-          "excerpt": "I’m Checking Myself Into a Mental Hospital",
-          "video_id": null
         }
       ],
-      "last_ok": "2026-12-26T13:41:55+00:00",
+      "last_ok": "2026-12-27T13:43:24+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1207,7 +1222,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-26T13:41:55+00:00",
+      "last_ok": "2026-12-27T13:43:24+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
@@ -1216,19 +1231,7 @@
     "ss:paulkingsnorth": {
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "items": [
-        {
-          "source": "The Abbey of Misrule",
-          "source_key": "ss:paulkingsnorth",
-          "type": "substack",
-          "title": "The Advent Salon",
-          "date": "2026-12-13T11:34:47+00:00",
-          "url": "https://paulkingsnorth.substack.com/p/the-advent-salon-932",
-          "thumbnail": null,
-          "excerpt": "Have a happy, human Christmas!",
-          "video_id": null
-        }
-      ],
+      "items": [],
       "last_ok": "2026-12-25T13:51:22+00:00",
       "stale": true,
       "title": "The Abbey of Misrule",
