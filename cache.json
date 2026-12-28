@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-27T13:43:28+00:00",
-  "refreshed_at_mt": "Dec 27, 2026, 6:43 AM MST",
+  "refreshed_at": "2026-12-28T14:00:16+00:00",
+  "refreshed_at_mt": "Dec 28, 2026, 7:00 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
@@ -14,16 +14,17 @@
     "3oXpAdHYdk0": false,
     "53ypEvZ_6L0": false,
     "5TalgF66Etc": false,
+    "5_v401YpJik": false,
     "5cKKRss_lwI": false,
     "6G8Ee7pu4WI": false,
     "6JDsHqRKfUw": false,
     "6eBSxqFUMaY": true,
     "6pSWBrRH7us": true,
-    "7YtyI_nqKPg": false,
     "8zcLS5sHz6Q": false,
     "9UEr3dDx9yc": true,
     "A8pVy3oxfsE": true,
     "B0hxhmR9Sok": false,
+    "BJdmtPN_4Ck": false,
     "BOuK9E4JjDg": false,
     "BfI2lHvKjaQ": false,
     "C0wRdoLCipY": false,
@@ -50,13 +51,12 @@
     "NERGs6h6_3Y": false,
     "NFXQa0lQ_Yw": false,
     "NpdMH1m1hN0": true,
+    "OvyQkSiB8wY": false,
     "P1JFpZ0QS-s": false,
     "P3U7SuLiaSE": true,
     "PM9WnIoBUDk": false,
     "Q9Q0fhjWaXQ": false,
-    "QVG-uJnJ34I": false,
     "R2tJU8eVKg0": false,
-    "SLRC6JCVWsA": false,
     "TKv791CRN7Q": false,
     "U6uFy43YXWI": false,
     "VPrS-ncp8Kw": true,
@@ -66,25 +66,23 @@
     "WtX1XIicpmQ": false,
     "X90BYVH07WE": true,
     "Xj3U5Yh4saw": true,
-    "XxMciuJhpcQ": false,
     "Y0e6WgE2lGQ": false,
     "YRvbEWiyX2A": true,
     "Z-AeS8mtb8E": false,
-    "ZWrnZMeMdF4": false,
     "_7_f31z4jbc": false,
+    "_qfvjz5HKfo": false,
+    "a02WrgZm1GQ": false,
     "a1_-2-jO_No": false,
     "a7FW4PDuA10": false,
     "bVLkJOE_xhU": false,
     "cDsT4s4lDZs": false,
     "cy3JGIr2Jd4": true,
-    "d0AGNZO0qyI": true,
     "d93NY1aflrI": false,
     "dWD3jA_0lCI": true,
     "dk245UIdZP8": true,
     "dpEPpgrYAGU": true,
     "fFAms2MVnW8": false,
     "fMPM-tMdt3A": false,
-    "g3pqUvCVf8E": true,
     "gpZGWyeM0_E": true,
     "hEXY9YP--JI": true,
     "hcA8z8jy4qY": true,
@@ -100,9 +98,9 @@
     "n0XdqvcI0cw": false,
     "nN_yocWBA08": false,
     "nSqF2mGsAKs": false,
+    "o7hymF5BpA4": false,
     "opdUZsGVm6w": true,
     "pK4cm9qPV7U": false,
-    "pWMC1Nd1oAo": false,
     "pbfMP_Rvd6Q": false,
     "pdYfuXwdSIU": true,
     "pmODBjrZaZ4": false,
@@ -117,6 +115,7 @@
     "szQ1OxfyJuE": true,
     "sznxHQ0_Na4": false,
     "uQ9bfWxvsQ8": false,
+    "v2gHLlvXtng": false,
     "wLTlYWRYs4s": false,
     "xw07Vn2AlHk": true,
     "ybKm1dX-jGg": false,
@@ -160,7 +159,7 @@
           "video_id": "wLTlYWRYs4s"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -203,7 +202,7 @@
           "video_id": "bVLkJOE_xhU"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -212,7 +211,7 @@
     "yt:busoffwithjosie": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -221,7 +220,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -242,26 +241,26 @@
           "source": "Cal Newport",
           "source_key": "yt:calnewportmedia",
           "type": "youtube",
+          "title": "Listen to the Critic AI Doomers Take Seriously",
+          "date": "2026-12-28T11:00:27+00:00",
+          "url": "https://www.youtube.com/watch?v=BJdmtPN_4Ck",
+          "thumbnail": "https://i.ytimg.com/vi/BJdmtPN_4Ck/hqdefault.jpg",
+          "excerpt": "Predictions of AI doom seem to be everywhere at that moment. But when we look closer at these arguments, do they hold up? To explore this question, Cal talks to David Thorstad, a philosophy professor at Vanderbilt University who worked alongside some of the biggest thinkers in AI doom and came away unimpressed by some…",
+          "video_id": "BJdmtPN_4Ck"
+        },
+        {
+          "source": "Cal Newport",
+          "source_key": "yt:calnewportmedia",
+          "type": "youtube",
           "title": "The Hidden Lesson of Warren Buffet’s Life",
           "date": "2026-12-21T11:00:16+00:00",
           "url": "https://www.youtube.com/watch?v=8zcLS5sHz6Q",
           "thumbnail": "https://i.ytimg.com/vi/8zcLS5sHz6Q/hqdefault.jpg",
           "excerpt": "On Warren Buffet and Deep Work The famed investor Warren Buffet recently died at the age of 96. Buffet is often put forward as an exemplar deep work, in that he lived a purposeful simplified and humble life, allowing him to focus intensely on doing one thing very well. But as revealed in the press surrounding his…",
           "video_id": "8zcLS5sHz6Q"
-        },
-        {
-          "source": "Cal Newport",
-          "source_key": "yt:calnewportmedia",
-          "type": "youtube",
-          "title": "The Real Reason The Internet Is Dying",
-          "date": "2026-12-14T11:00:15+00:00",
-          "url": "https://www.youtube.com/watch?v=uQ9bfWxvsQ8",
-          "thumbnail": "https://i.ytimg.com/vi/uQ9bfWxvsQ8/hqdefault.jpg",
-          "excerpt": "Fifteen years ago the computer scientist and techno-philosopher Jaron Lanier published an eccentric manifesto titled “You Are Not a Gadget.” In it, Lanier laid out a description of what was happening in the world of digital technology that has proven surprisingly prescient. In his manifesto, he also reveals the seeds…",
-          "video_id": "uQ9bfWxvsQ8"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -326,7 +325,7 @@
           "video_id": "CZElhP0xkfM"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -335,6 +334,17 @@
     "yt:jenniferrowley": {
       "status": "ok",
       "items": [
+        {
+          "source": "Jennifer Rowley",
+          "source_key": "yt:jenniferrowley",
+          "type": "youtube",
+          "title": "Try this exercise to connect your back to your support! - Jennifer Rowley, soprano",
+          "date": "2026-12-27T14:53:11+00:00",
+          "url": "https://www.youtube.com/watch?v=OvyQkSiB8wY",
+          "thumbnail": "https://i.ytimg.com/vi/OvyQkSiB8wY/hqdefault.jpg",
+          "excerpt": "What does your BACK have to do with your singing voice? More than you might think! In this Aria Bootcamp masterclass, I worked with baritone Adam Bell on an exercise designed to help him connect his back to his vocal technique and develop a stronger awareness of how the body supports the voice. In this video, I…",
+          "video_id": "OvyQkSiB8wY"
+        },
         {
           "source": "Jennifer Rowley",
           "source_key": "yt:jenniferrowley",
@@ -380,7 +390,7 @@
           "video_id": "5cKKRss_lwI"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -412,7 +422,7 @@
           "video_id": "mYDMkxrelOk"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -421,7 +431,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -430,7 +440,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -495,7 +505,7 @@
           "video_id": "VVKfIoIUDms"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -504,6 +514,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "Magnetic Pole Shift Tilts the Earth | S0 News Dec.28.2026",
+          "date": "2026-12-28T11:57:22+00:00",
+          "url": "https://www.youtube.com/watch?v=5_v401YpJik",
+          "thumbnail": "https://i.ytimg.com/vi/5_v401YpJik/hqdefault.jpg",
+          "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest…",
+          "video_id": "5_v401YpJik"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -547,20 +568,9 @@
           "thumbnail": "https://i.ytimg.com/vi/sznxHQ0_Na4/hqdefault.jpg",
           "excerpt": "Research Link: https://zenodo.org/records/25610248 ALL LINKS: https://linktr.ee/spaceweathernews",
           "video_id": "sznxHQ0_Na4"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "Planet X, Major Solar Blast, Titan Life? | S0 News Dec.24.2026",
-          "date": "2026-12-24T12:36:07+00:00",
-          "url": "https://www.youtube.com/watch?v=n0XdqvcI0cw",
-          "thumbnail": "https://i.ytimg.com/vi/n0XdqvcI0cw/hqdefault.jpg",
-          "excerpt": "The Roadmap: https://observercourses.podia.com/the-roadmap 10% OFF Code: SOLAR https://heavensharvest.com/solar ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap…",
-          "video_id": "n0XdqvcI0cw"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -569,7 +579,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -634,7 +644,7 @@
           "video_id": "lz_S5FecgFU"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -647,7 +657,18 @@
           "source": "Collative Learning",
           "source_key": "yt:collativelearning",
           "type": "youtube",
-          "title": "The terrible writing of GTA 6. Part 1. If Jason had guts. Game analysis Grand Theft Auto. Rob Ager.",
+          "title": "Terrible writing of GTA 6. Part 2. Lucia is a weak, selfish, liar. And Mandy is demonized. Rob Ager",
+          "date": "2026-12-27T23:28:17+00:00",
+          "url": "https://www.youtube.com/watch?v=o7hymF5BpA4",
+          "thumbnail": "https://i.ytimg.com/vi/o7hymF5BpA4/hqdefault.jpg",
+          "excerpt": "GTA 6 deep dive, detailed breakdown, including how the game's story and characters could have been written much better. This episode focusing on the artificiality of Lucia's \"strong\" woman depiction, revealing her instead to be selfish, weak and a liar. Jason's weak persona is explored further, as well as the more…",
+          "video_id": "o7hymF5BpA4"
+        },
+        {
+          "source": "Collative Learning",
+          "source_key": "yt:collativelearning",
+          "type": "youtube",
+          "title": "Terrible writing of GTA 6. Part 1. If Jason had guts. Game analysis Grand Theft Auto. Rob Ager.",
           "date": "2026-12-17T11:51:37+00:00",
           "url": "https://www.youtube.com/watch?v=6JDsHqRKfUw",
           "thumbnail": "https://i.ytimg.com/vi/6JDsHqRKfUw/hqdefault.jpg",
@@ -655,7 +676,7 @@
           "video_id": "6JDsHqRKfUw"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -664,7 +685,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:10+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -685,7 +706,7 @@
           "video_id": "kbCZmlZV5A0"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -694,7 +715,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -737,7 +758,7 @@
           "video_id": "BOuK9E4JjDg"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -758,7 +779,7 @@
           "video_id": "53ypEvZ_6L0"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -767,6 +788,28 @@
     "yt:lostartranch": {
       "status": "ok",
       "items": [
+        {
+          "source": "Lost Art Ranch",
+          "source_key": "yt:lostartranch",
+          "type": "youtube",
+          "title": "🔴Morning Prayer🔴Holy Spirit Hit 12.28",
+          "date": "2026-12-28T13:59:39+00:00",
+          "url": "https://www.youtube.com/watch?v=_qfvjz5HKfo",
+          "thumbnail": "https://i.ytimg.com/vi/_qfvjz5HKfo/hqdefault.jpg",
+          "excerpt": "👉BRAND NEW WEBSITE w/ FRESH MERCH: https://www.lostartranch.com/ Patreon: https://www.patreon.com/cw/LostArtRanch Join us every morning for a live time of prayer, praises, and encouragement! Submit your prayer requests and share your praises as we lift them up together. We’ll also explore a short, uplifting Bible…",
+          "video_id": "_qfvjz5HKfo"
+        },
+        {
+          "source": "Lost Art Ranch",
+          "source_key": "yt:lostartranch",
+          "type": "youtube",
+          "title": "You Can't Stop What's Coming. But You Can Do These 4 Things.",
+          "date": "2026-12-28T13:00:27+00:00",
+          "url": "https://www.youtube.com/watch?v=a02WrgZm1GQ",
+          "thumbnail": "https://i.ytimg.com/vi/a02WrgZm1GQ/hqdefault.jpg",
+          "excerpt": "You can't stop what's coming. Layoffs, prices, bad news on your phone, trouble at home. It keeps rolling in, and it's easy to carry it right to the supper table. So where did the first wave come from? We follow that question from a stadium full of people, to the wind in Wyoming, to Jesus asleep in the back of a boat…",
+          "video_id": "a02WrgZm1GQ"
+        },
         {
           "source": "Lost Art Ranch",
           "source_key": "yt:lostartranch",
@@ -799,20 +842,9 @@
           "thumbnail": "https://i.ytimg.com/vi/FDbetk-begc/hqdefault.jpg",
           "excerpt": "I prayed for her son yesterday morning. Last night, he knocked on her door in tears. If you've ever prayed for restoration, a job, provision for your family, or a loved one to come home — and all you got was silence, or an answer that looked different than what you asked for — this video is for you. In our live…",
           "video_id": "FDbetk-begc"
-        },
-        {
-          "source": "Lost Art Ranch",
-          "source_key": "yt:lostartranch",
-          "type": "youtube",
-          "title": "You Can Win Your 20s, But You Won't Like It",
-          "date": "2026-12-15T13:00:12+00:00",
-          "url": "https://www.youtube.com/watch?v=0y_Lzs-cosw",
-          "thumbnail": "https://i.ytimg.com/vi/0y_Lzs-cosw/hqdefault.jpg",
-          "excerpt": "I learned how to win your 20s, but you won't like it. If you're in your 20s right now, you feel behind. Everyone looks further along, and your phone makes sure you see it every day. This is 5 moves that will still matter when you're my age — with a kid and a mortgage. No hustle hype. Real life lessons forged in…",
-          "video_id": "0y_Lzs-cosw"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -844,7 +876,7 @@
           "video_id": "U6uFy43YXWI"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -853,7 +885,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -896,7 +928,7 @@
           "video_id": "pmODBjrZaZ4"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -905,6 +937,17 @@
     "yt:thewaronbeauty": {
       "status": "ok",
       "items": [
+        {
+          "source": "The War on Beauty",
+          "source_key": "yt:thewaronbeauty",
+          "type": "youtube",
+          "title": "Why are women preaching homilies during Mass at American Martyrs Church?",
+          "date": "2026-12-27T18:26:22+00:00",
+          "url": "https://www.youtube.com/watch?v=v2gHLlvXtng",
+          "thumbnail": "https://i.ytimg.com/vi/v2gHLlvXtng/hqdefault.jpg",
+          "excerpt": "Sources: Discerning Deacons- https://discerningdeacons.org/you-can-make-a-difference-for-a-church-that-lifts-up-womens-voices/ Washington Post Article- https://www.washingtonpost.com/news/acts-of-faith/wp/2017/04/28/if-it-doesnt-stem-its-decline-mainline-protestantism-has-just-23-easters-left/",
+          "video_id": "v2gHLlvXtng"
+        },
         {
           "source": "The War on Beauty",
           "source_key": "yt:thewaronbeauty",
@@ -948,20 +991,9 @@
           "thumbnail": "https://i.ytimg.com/vi/WtX1XIicpmQ/hqdefault.jpg",
           "excerpt": "An AI video in lieu of a homily during Christmas Eve Mass at American Martyrs. A total abomination counter to everything the Mass, Christmas, and the Church are about.",
           "video_id": "WtX1XIicpmQ"
-        },
-        {
-          "source": "The War on Beauty",
-          "source_key": "yt:thewaronbeauty",
-          "type": "youtube",
-          "title": "Weekly Rosary - 12/18/26",
-          "date": "2026-12-19T14:05:32+00:00",
-          "url": "https://www.youtube.com/watch?v=qujqhYdwqAg",
-          "thumbnail": "https://i.ytimg.com/vi/qujqhYdwqAg/hqdefault.jpg",
-          "excerpt": "Weekly Rosary- Sorrowful Mysteries with Divine Mercy Chaplet",
-          "video_id": "qujqhYdwqAg"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -991,20 +1023,9 @@
           "thumbnail": "https://i.ytimg.com/vi/pbfMP_Rvd6Q/hqdefault.jpg",
           "excerpt": "Come along as Nathan Breaks his 21 Day fast from food with a fried egg. For the FULL LENGTH Video about fasting check out his recent video \"Why You've Got No Bullets! (Fast or Die)\" https://youtu.be/DsSuRVFIMIc?is=haTsDq93mxEu6kms Epidemic sound credits MUSIC CREDITS: ROYALTY FREE MUSIC HIDDEN FIELDS/CLARENCE…",
           "video_id": "pbfMP_Rvd6Q"
-        },
-        {
-          "source": "Nathan Reynolds (The Linen Railroad)",
-          "source_key": "yt:nathanreynolds",
-          "type": "youtube",
-          "title": "Why You've Got No Bullets! (Fast or Die)",
-          "date": "2026-12-14T02:00:06+00:00",
-          "url": "https://www.youtube.com/watch?v=DsSuRVFIMIc",
-          "thumbnail": "https://i.ytimg.com/vi/DsSuRVFIMIc/hqdefault.jpg",
-          "excerpt": "#NathanReynolds What if all our lives we've been neglecting to use one of the most critical weapons we've been entrusted? Our Mighty Creator has freely given to all mankind a tool which can free us from the scourges of sickness, disease and despair. But it one which requires the rewriting of our lives. After many…",
-          "video_id": "DsSuRVFIMIc"
         }
       ],
-      "last_ok": "2026-12-27T13:43:23+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
@@ -1201,7 +1222,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-27T13:43:24+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1222,7 +1243,7 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-27T13:43:24+00:00",
+      "last_ok": "2026-12-28T14:00:11+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
