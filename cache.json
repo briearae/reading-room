@@ -1,11 +1,12 @@
 {
-  "refreshed_at": "2026-12-30T13:56:27+00:00",
-  "refreshed_at_mt": "Dec 30, 2026, 6:56 AM MST",
+  "refreshed_at": "2026-12-31T13:56:48+00:00",
+  "refreshed_at_mt": "Dec 31, 2026, 6:56 AM MST",
   "days": 14,
   "max_per_source": 5,
   "shorts": {
     "0IhyMjL4qVY": true,
     "0WBf9Sjl_5A": false,
+    "1kzE0AWBf9M": false,
     "2oVM77dGj3Y": true,
     "33B6j-9wtog": true,
     "39BV1MQENfM": false,
@@ -13,7 +14,6 @@
     "53ypEvZ_6L0": false,
     "5TalgF66Etc": false,
     "5_v401YpJik": false,
-    "5cKKRss_lwI": false,
     "5nt5LqJwb7Y": true,
     "6G8Ee7pu4WI": false,
     "6JDsHqRKfUw": false,
@@ -29,10 +29,9 @@
     "BJdmtPN_4Ck": false,
     "BfI2lHvKjaQ": false,
     "C0wRdoLCipY": false,
-    "CZElhP0xkfM": false,
+    "CwCt-9flDmM": true,
     "DeMGA-dRJdo": false,
     "E0ctvky_u3E": false,
-    "E37xudXNWb0": true,
     "EsqiyE2A74U": false,
     "FDbetk-begc": false,
     "Hd9FCv36QYQ": false,
@@ -57,6 +56,7 @@
     "PM9WnIoBUDk": false,
     "Q9Q0fhjWaXQ": false,
     "R2tJU8eVKg0": false,
+    "SqUyvhzTeow": true,
     "Suk4bEFcu4Y": false,
     "Sz_DrfAtOHw": false,
     "TKv791CRN7Q": false,
@@ -69,10 +69,11 @@
     "Z-AeS8mtb8E": false,
     "_7_f31z4jbc": false,
     "a02WrgZm1GQ": false,
-    "a7FW4PDuA10": false,
     "bFeBjtpoWbA": true,
     "bVLkJOE_xhU": false,
+    "cBYrSA85Mo8": true,
     "cDsT4s4lDZs": false,
+    "cMvfatlnJCE": false,
     "d93NY1aflrI": false,
     "dWD3jA_0lCI": true,
     "dk245UIdZP8": true,
@@ -85,9 +86,9 @@
     "iI52qJU4vxo": true,
     "iLUgPapEaCg": true,
     "id9zNEAd3vY": false,
-    "jCD363f8yvk": true,
     "kbCZmlZV5A0": false,
     "kcrUyzDpsLw": true,
+    "l9iDV-CDWMI": true,
     "lNt81l6eMSg": true,
     "lz_S5FecgFU": false,
     "mYDMkxrelOk": false,
@@ -155,7 +156,7 @@
           "video_id": "BfI2lHvKjaQ"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "The Confessionals",
       "kind": "youtube",
@@ -196,20 +197,9 @@
           "thumbnail": "https://i.ytimg.com/vi/Hd9FCv36QYQ/hqdefault.jpg",
           "excerpt": "https://www.patreon.com/IlluminatiWatcher (*Unlock 100's of episodes from the archive on Patreon!) Here's a video from June 7, 2016, from the Low-T Isaac Archives! Due to requests I receive I'll be uploading some of these oldies to the channel (*they were previously torched on one of my two channels). AD-FREE, EARLY…",
           "video_id": "Hd9FCv36QYQ"
-        },
-        {
-          "source": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
-          "source_key": "yt:occultsymbolism",
-          "type": "youtube",
-          "title": "AI Portals to Hell? Aleister Crowley, Sex Magick & the Tunnels of Set!",
-          "date": "2026-12-16T23:00:33+00:00",
-          "url": "https://www.youtube.com/watch?v=bVLkJOE_xhU",
-          "thumbnail": "https://i.ytimg.com/vi/bVLkJOE_xhU/hqdefault.jpg",
-          "excerpt": "On today's episode of the Occult Symbolism and Pop Culture with Isaac Weishaupt podcast we look at a controversial claim: People are saying the AI company logos are all depicting buttholes but they don’t even know the half of it- because this is one of the most provocative secrets in all of occultism. Today I’m going…",
-          "video_id": "bVLkJOE_xhU"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "Occult Symbolism & Pop Culture w/ Isaac Weishaupt",
       "kind": "youtube",
@@ -218,7 +208,7 @@
     "yt:busoffwithjosie": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "Bus Off with Josie",
       "kind": "youtube",
@@ -227,7 +217,7 @@
     "yt:1940scooking": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "1940s cooking and stories",
       "kind": "youtube",
@@ -267,7 +257,7 @@
           "video_id": "8zcLS5sHz6Q"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "Cal Newport",
       "kind": "youtube",
@@ -319,20 +309,9 @@
           "thumbnail": "https://i.ytimg.com/vi/id9zNEAd3vY/hqdefault.jpg",
           "excerpt": "Today open debate reruns! we cover the real issue with Hindu Jesus, review the Piers Morgan panel, analyze Dune 3 & MORE! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount code JAY53 for 53% off now https://choq.com Merch https://dyermerch.store Join…",
           "video_id": "id9zNEAd3vY"
-        },
-        {
-          "source": "Jay Dyer",
-          "source_key": "yt:jaydyer",
-          "type": "youtube",
-          "title": "THE DEVIL GODS Have RETURNED!",
-          "date": "2026-12-17T05:33:37+00:00",
-          "url": "https://www.youtube.com/watch?v=L55jQSun2Kk",
-          "thumbnail": "https://i.ytimg.com/vi/L55jQSun2Kk/hqdefault.jpg",
-          "excerpt": "Tonight we delve deeper into deep things - I will be live at 830PM CST tonight covering my new Piers Morgan debate, Hindu / \"Christian\" ecumenism, cyberscamdemic, AND OVERALL INSANE SH*T!!! tune in! Superchats at any time here: https://streamlabs.com/jaydyer/tip Set up recurring Choq subscription with the discount…",
-          "video_id": "L55jQSun2Kk"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Jay Dyer",
       "kind": "youtube",
@@ -384,20 +363,9 @@
           "thumbnail": "https://i.ytimg.com/vi/Iu0xH6gq1A0/hqdefault.jpg",
           "excerpt": "“Justice, justice! Sire!…Maudit soit, maudit” duet and quartet from Act IV of Verdi’s Don Carlos Recorded live in performance at the Korean National Opera in Seoul, Korea. December 5, 2026 Jennifer Rowley, soprano (Elizabeth de Valois - Role Debut) Paul Byungwoo Gong, baritone (Rodrigo) Julie Robard-Gendre, mezzo…",
           "video_id": "Iu0xH6gq1A0"
-        },
-        {
-          "source": "Jennifer Rowley",
-          "source_key": "yt:jenniferrowley",
-          "type": "youtube",
-          "title": "“Toi qui sus le néant” from Verdi’s, Don Carlos - Jennifer Rowley, soprano",
-          "date": "2026-12-18T14:06:20+00:00",
-          "url": "https://www.youtube.com/watch?v=P1JFpZ0QS-s",
-          "thumbnail": "https://i.ytimg.com/vi/P1JFpZ0QS-s/hqdefault.jpg",
-          "excerpt": "“Toi qui sus le néant” from Verdi’s Don Carlos Recorded live in performance at the Korean National Opera in Seoul, Korea. December 5, 2026 Jennifer Rowley, soprano (Elizabeth de Valois - Role Debut) Valerie Galli, conductor",
-          "video_id": "P1JFpZ0QS-s"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "Jennifer Rowley",
       "kind": "youtube",
@@ -429,7 +397,7 @@
           "video_id": "mYDMkxrelOk"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "Lady of the Library",
       "kind": "youtube",
@@ -438,7 +406,7 @@
     "yt:ofthewildside": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Of The Wildside",
       "kind": "youtube",
@@ -447,7 +415,7 @@
     "yt:oscarpatel": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Oscar Patel",
       "kind": "youtube",
@@ -488,20 +456,9 @@
           "thumbnail": "https://i.ytimg.com/vi/0WBf9Sjl_5A/hqdefault.jpg",
           "excerpt": "Investigative researcher Steve Mera joins Christian and Sabrina to discuss the aspects of Quantum Consciousness, the simulated reality and the E8 Lattice in association with the videoing of UAP and quantum image extraction analysis. Can we ever begin to understand how we perceive the reality we see and how such…",
           "video_id": "0WBf9Sjl_5A"
-        },
-        {
-          "source": "Steve Mera Official",
-          "source_key": "yt:stevemeraofficial2024",
-          "type": "youtube",
-          "title": "Paranormal Seance to NHI Communication",
-          "date": "2026-12-16T18:30:29+00:00",
-          "url": "https://www.youtube.com/watch?v=ybKm1dX-jGg",
-          "thumbnail": "https://i.ytimg.com/vi/ybKm1dX-jGg/hqdefault.jpg",
-          "excerpt": "Investigative researcher Steve Mera discusses experiments in paranormal séances, communication with non-human intelligence (NHI), the mechanisms and capabilities of UAP, and the deceptive nature of these mysterious beings. Special thanks to John - UFO Hunter.",
-          "video_id": "ybKm1dX-jGg"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "Steve Mera Official",
       "kind": "youtube",
@@ -510,6 +467,17 @@
     "yt:spaceweathernewsS0s": {
       "status": "ok",
       "items": [
+        {
+          "source": "SpaceWeatherNews (S0)",
+          "source_key": "yt:spaceweathernewsS0s",
+          "type": "youtube",
+          "title": "Record Breaking Earth Rotation Speed Glitch | S0 News Dec.31.2026",
+          "date": "2026-12-31T12:35:29+00:00",
+          "url": "https://www.youtube.com/watch?v=1kzE0AWBf9M",
+          "thumbnail": "https://i.ytimg.com/vi/1kzE0AWBf9M/hqdefault.jpg",
+          "excerpt": "The Roadmap: https://observercourses.podia.com/the-roadmap ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo…",
+          "video_id": "1kzE0AWBf9M"
+        },
         {
           "source": "SpaceWeatherNews (S0)",
           "source_key": "yt:spaceweathernewsS0s",
@@ -553,20 +521,9 @@
           "thumbnail": "https://i.ytimg.com/vi/5_v401YpJik/hqdefault.jpg",
           "excerpt": "ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME INFORMED Easy Version: https://youtu.be/_o14caQGCMA Hard Version: https://youtu.be/levsYok2ttw STEP 2: STRATEGY The Roadmap: https://observercourses.podia.com/the-roadmap STEP 3: 10% OFF with Promo Code: SOLAR Heavens Harvest…",
           "video_id": "5_v401YpJik"
-        },
-        {
-          "source": "SpaceWeatherNews (S0)",
-          "source_key": "yt:spaceweathernewsS0s",
-          "type": "youtube",
-          "title": "The Sky Is Falling & THEY Blame The Pole Shift | S0 News Dec.27.2026",
-          "date": "2026-12-27T12:34:53+00:00",
-          "url": "https://www.youtube.com/watch?v=Z-AeS8mtb8E",
-          "thumbnail": "https://i.ytimg.com/vi/Z-AeS8mtb8E/hqdefault.jpg",
-          "excerpt": "Jan 23 PHOENIX https://observerranch.ticketspice.com/state-of-the-earth-before-after--ben-davidson--jimmy-corsetti- Feb 20 LOS ANGELES https://observerranch.ticketspice.com/poleshift2 May 01 DENVER [CRA2027] https://observerranch.ticketspice.com/cra2027 ALL LINKS: https://linktr.ee/spaceweathernews STEP 1: BECOME…",
-          "video_id": "Z-AeS8mtb8E"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "SpaceWeatherNews (S0)",
       "kind": "youtube",
@@ -575,7 +532,7 @@
     "yt:hilarylayne": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:46+00:00",
       "error": null,
       "title": "The Second Story",
       "kind": "youtube",
@@ -627,20 +584,9 @@
           "thumbnail": "https://i.ytimg.com/vi/_7_f31z4jbc/hqdefault.jpg",
           "excerpt": "Additional $5 off at https://auraframes.com/sf/WLB. Promo Code WLB. 🥸 Papa Lurks (My Dad) Channel: https://www.youtube.com/channel/UC5wpvX82-n8s3MTkd2zF4hw 👉SUBSCRIBE https://bit.ly/Subscribe-To-WLB 👉SUBMIT YOUR STORIES TO: stories@whatlurksbeneath.com 🎙️WHAT LURKS BENEATH PODCAST (Interviews w/ Experts & Witnesses)…",
           "video_id": "_7_f31z4jbc"
-        },
-        {
-          "source": "What Lurks Beneath",
-          "source_key": "yt:whatlurksbeneath",
-          "type": "youtube",
-          "title": "Worse Than Skinwalker Ranch?",
-          "date": "2026-12-16T23:20:09+00:00",
-          "url": "https://www.youtube.com/watch?v=lz_S5FecgFU",
-          "thumbnail": "https://i.ytimg.com/vi/lz_S5FecgFU/hqdefault.jpg",
-          "excerpt": "This video is sponsored by Coveron. Learn more at https://coveron.com/whatlurksbeneath Nearly twenty years before Skinwalker Ranch became famous, a family on a Colorado cattle ranch reported strange lights, unexplained livestock deaths, and encounters they couldn’t explain. Today, we’re looking at the story of…",
-          "video_id": "lz_S5FecgFU"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "What Lurks Beneath",
       "kind": "youtube",
@@ -659,20 +605,9 @@
           "thumbnail": "https://i.ytimg.com/vi/o7hymF5BpA4/hqdefault.jpg",
           "excerpt": "GTA 6 deep dive, detailed breakdown, including how the game's story and characters could have been written much better. This episode focusing on the artificiality of Lucia's \"strong\" woman depiction, revealing her instead to be selfish, weak and a liar. Jason's weak persona is explored further, as well as the more…",
           "video_id": "o7hymF5BpA4"
-        },
-        {
-          "source": "Collative Learning",
-          "source_key": "yt:collativelearning",
-          "type": "youtube",
-          "title": "Terrible writing of GTA 6. Part 1. If Jason had guts. Game analysis Grand Theft Auto. Rob Ager.",
-          "date": "2026-12-17T11:51:37+00:00",
-          "url": "https://www.youtube.com/watch?v=6JDsHqRKfUw",
-          "thumbnail": "https://i.ytimg.com/vi/6JDsHqRKfUw/hqdefault.jpg",
-          "excerpt": "GTA 6 deep dive, detailed breakdown, including how the game's story and characters could have been written much better. Especially Jason, the weakest and dumbest \"lead\" character of the franchise. Also exploring contradictions against the so-called \"realism\" and \"maturity\" touted by critics. Suggestions for better…",
-          "video_id": "6JDsHqRKfUw"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Collative Learning",
       "kind": "youtube",
@@ -681,7 +616,7 @@
     "yt:malamalife": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Malama Life",
       "kind": "youtube",
@@ -702,7 +637,7 @@
           "video_id": "kbCZmlZV5A0"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Free The Rabbits",
       "kind": "youtube",
@@ -711,7 +646,7 @@
     "yt:deathinthegarden": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Death in The Garden",
       "kind": "youtube",
@@ -743,7 +678,7 @@
           "video_id": "Hj8cjQFXkQ0"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Jamie Hanshaw Dyer",
       "kind": "youtube",
@@ -752,6 +687,28 @@
     "yt:brandoncopicwx": {
       "status": "ok",
       "items": [
+        {
+          "source": "Storm Chaser Brandon Copic",
+          "source_key": "yt:brandoncopicwx",
+          "type": "youtube",
+          "title": "Donner Pass Blizzard Day 2 - Live Stream Archive",
+          "date": "2026-12-31T04:17:52+00:00",
+          "url": "https://www.youtube.com/watch?v=pix1UVYsBe8",
+          "thumbnail": "https://i.ytimg.com/vi/pix1UVYsBe8/hqdefault.jpg",
+          "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
+          "video_id": "pix1UVYsBe8"
+        },
+        {
+          "source": "Storm Chaser Brandon Copic",
+          "source_key": "yt:brandoncopicwx",
+          "type": "youtube",
+          "title": "🔴LIVE – California Blizzard Coverage - LIVE STORM CHASER",
+          "date": "2026-12-31T03:20:19+00:00",
+          "url": "https://www.youtube.com/watch?v=cMvfatlnJCE",
+          "thumbnail": "https://i.ytimg.com/vi/cMvfatlnJCE/hqdefault.jpg",
+          "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
+          "video_id": "cMvfatlnJCE"
+        },
         {
           "source": "Storm Chaser Brandon Copic",
           "source_key": "yt:brandoncopicwx",
@@ -778,17 +735,6 @@
           "source": "Storm Chaser Brandon Copic",
           "source_key": "yt:brandoncopicwx",
           "type": "youtube",
-          "title": "🔴LIVE: Relentless Blizzard Buries California's Sierra Nevada Mountains",
-          "date": "2026-12-29T02:21:58+00:00",
-          "url": "https://www.youtube.com/watch?v=pix1UVYsBe8",
-          "thumbnail": "https://i.ytimg.com/vi/pix1UVYsBe8/hqdefault.jpg",
-          "excerpt": "Storm Chasing & Live Streaming costs are extensive, I am able to keep my Live Streams free to the public thanks to supporters like you! Interested in donating to help support the extensive cost to keep these live streams free? All support big or small is GREATLY appreciated! Paypal…",
-          "video_id": "pix1UVYsBe8"
-        },
-        {
-          "source": "Storm Chaser Brandon Copic",
-          "source_key": "yt:brandoncopicwx",
-          "type": "youtube",
           "title": "🔴LIVE - Blizzard Slams Iowa | Des Moines Blizzard Warning",
           "date": "2026-12-24T00:23:54+00:00",
           "url": "https://www.youtube.com/watch?v=53ypEvZ_6L0",
@@ -797,7 +743,7 @@
           "video_id": "53ypEvZ_6L0"
         }
       ],
-      "last_ok": "2026-12-30T13:56:21+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Storm Chaser Brandon Copic",
       "kind": "youtube",
@@ -810,7 +756,7 @@
           "source": "Lost Art Ranch",
           "source_key": "yt:lostartranch",
           "type": "youtube",
-          "title": "When Your Kid's Life Falls Apart, You'll Be The Last To Know.",
+          "title": "You Can't Stop Worrying About Your Kids. Jesus Let It Happen.",
           "date": "2026-12-30T13:00:10+00:00",
           "url": "https://www.youtube.com/watch?v=xPjM5ZCIQy8",
           "thumbnail": "https://i.ytimg.com/vi/xPjM5ZCIQy8/hqdefault.jpg",
@@ -849,20 +795,9 @@
           "thumbnail": "https://i.ytimg.com/vi/Hi-pl3wbMnQ/hqdefault.jpg",
           "excerpt": "https://www.lostartranch.com/ 2027 is being sold to you as the worst year in the history of the world — and a lot of men are already paying for it before it even starts. I was around in 1999 when we were told everything would collapse at midnight on New Year's Eve. A neighbor of ours believed it so deeply that he took…",
           "video_id": "Hi-pl3wbMnQ"
-        },
-        {
-          "source": "Lost Art Ranch",
-          "source_key": "yt:lostartranch",
-          "type": "youtube",
-          "title": "One Prayer Destroyed Her Son's World. Are You Praying This Way?",
-          "date": "2026-12-17T13:00:20+00:00",
-          "url": "https://www.youtube.com/watch?v=FDbetk-begc",
-          "thumbnail": "https://i.ytimg.com/vi/FDbetk-begc/hqdefault.jpg",
-          "excerpt": "I prayed for her son yesterday morning. Last night, he knocked on her door in tears. If you've ever prayed for restoration, a job, provision for your family, or a loved one to come home — and all you got was silence, or an answer that looked different than what you asked for — this video is for you. In our live…",
-          "video_id": "FDbetk-begc"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Lost Art Ranch",
       "kind": "youtube",
@@ -883,7 +818,7 @@
           "video_id": "39BV1MQENfM"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Haley Post",
       "kind": "youtube",
@@ -892,7 +827,7 @@
     "yt:pkingsnorth": {
       "status": "ok",
       "items": [],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Paul Kingsnorth",
       "kind": "youtube",
@@ -924,7 +859,7 @@
           "video_id": "NERGs6h6_3Y"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Socrates in the City",
       "kind": "youtube",
@@ -989,7 +924,7 @@
           "video_id": "WtX1XIicpmQ"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "The War on Beauty",
       "kind": "youtube",
@@ -1032,15 +967,14 @@
           "video_id": "pbfMP_Rvd6Q"
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "Nathan Reynolds (The Linen Railroad)",
       "kind": "youtube",
       "handle": "nathanreynolds"
     },
     "ss:thehilarylayne": {
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "status": "ok",
       "items": [
         {
           "source": "thehilarylayne",
@@ -1063,40 +997,28 @@
           "thumbnail": null,
           "excerpt": "How To Make Yourself (Or Help Your Children Become) Truly Literate",
           "video_id": null
-        },
-        {
-          "source": "thehilarylayne",
-          "source_key": "ss:thehilarylayne",
-          "type": "substack",
-          "title": "Ugliness Is Oppression - The Deliberate Destruction of Beauty",
-          "date": "2026-12-17T03:52:32+00:00",
-          "url": "https://www.hilarylayne.com/p/ugliness-is-oppression-the-deliberate-df9",
-          "thumbnail": null,
-          "excerpt": "Anyone can see that beauty has become “problematic”, and that it’s quickly disappearing from all aspects of society: art, stories, characters, architecture, actors and actresses, clothing, etc.",
-          "video_id": null
-        },
-        {
-          "source": "thehilarylayne",
-          "source_key": "ss:thehilarylayne",
-          "type": "substack",
-          "title": "The Dystopian Novel No One Remembers",
-          "date": "2026-12-17T03:45:21+00:00",
-          "url": "https://www.hilarylayne.com/p/the-dystopian-novel-no-one-remembers-dcf",
-          "thumbnail": null,
-          "excerpt": "We all know about Orwell’s dystopian masterwork 1984, but there’s a forgotten dystopian novel that adds a great deal to the discussion.",
-          "video_id": null
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
-      "stale": true,
+      "last_ok": "2026-12-31T13:56:47+00:00",
+      "error": null,
       "title": "thehilarylayne",
       "kind": "substack",
       "handle": "thehilarylayne"
     },
     "ss:culturist": {
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "status": "ok",
       "items": [
+        {
+          "source": "culturist",
+          "source_key": "ss:culturist",
+          "type": "substack",
+          "title": "Dostoevsky's Warning About Wisdom",
+          "date": "2026-12-30T15:33:32+00:00",
+          "url": "https://www.theculturist.io/p/dostoevskys-warning-about-wisdom-186",
+          "thumbnail": null,
+          "excerpt": "A lesson on intellect and imagination...",
+          "video_id": null
+        },
         {
           "source": "culturist",
           "source_key": "ss:culturist",
@@ -1142,8 +1064,8 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-25T13:51:22+00:00",
-      "stale": true,
+      "last_ok": "2026-12-31T13:56:47+00:00",
+      "error": null,
       "title": "culturist",
       "kind": "substack",
       "handle": "culturist"
@@ -1151,6 +1073,17 @@
     "ss:thewisewolf": {
       "status": "ok",
       "items": [
+        {
+          "source": "The Wise Wolf",
+          "source_key": "ss:thewisewolf",
+          "type": "substack",
+          "title": "Kratom Lied to Me and It Will Lie to You",
+          "date": "2026-12-30T13:59:01+00:00",
+          "url": "https://www.thewisewolf.club/p/kratom-lied-to-me-and-it-will-lie",
+          "thumbnail": null,
+          "excerpt": "Cheap, natural and over the counter, and it works the same receptor as morphine",
+          "video_id": null
+        },
         {
           "source": "The Wise Wolf",
           "source_key": "ss:thewisewolf",
@@ -1194,20 +1127,9 @@
           "thumbnail": null,
           "excerpt": "Jesus gets top billing, obviously. In my family it was Gram who got everybody on a plane every December. Now I’d give anything for one more Christmas at her cottage on the lake.",
           "video_id": null
-        },
-        {
-          "source": "The Wise Wolf",
-          "source_key": "ss:thewisewolf",
-          "type": "substack",
-          "title": "The Weird Origins of Christmas",
-          "date": "2026-12-25T13:59:12+00:00",
-          "url": "https://www.thewisewolf.club/p/the-weird-origins-of-christmas",
-          "thumbnail": null,
-          "excerpt": "Jesus Was Not Born in December and Other Oddities",
-          "video_id": null
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "The Wise Wolf",
       "kind": "substack",
@@ -1228,18 +1150,17 @@
           "video_id": null
         }
       ],
-      "last_ok": "2026-12-30T13:56:22+00:00",
+      "last_ok": "2026-12-31T13:56:47+00:00",
       "error": null,
       "title": "A Lily Bit",
       "kind": "substack",
       "handle": "alilybit"
     },
     "ss:paulkingsnorth": {
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "status": "ok",
       "items": [],
-      "last_ok": "2026-12-25T13:51:22+00:00",
-      "stale": true,
+      "last_ok": "2026-12-31T13:56:47+00:00",
+      "error": null,
       "title": "The Abbey of Misrule",
       "kind": "substack",
       "handle": "paulkingsnorth"
